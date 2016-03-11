@@ -7,7 +7,7 @@ The **Scientific Evidence and Provenance Information Ontology (SEPIO)** is based
 1. **_Propositions_** are generic, sharable statements of purported truth that are supported by evidence. As truth bearers they are either true or false. They are taken to represent the semantic content of the **assertions
 ** that express them in some natural or artificial language. Note that SEPIO defines Associations as a specific form of proposition (see Figure 2), encoded as tuple linking two (or more) entities through defined relationships to make a statement of purported truth.
 
-2. _**Assertions**_ are particular claims that a particular proposition is true, made by a particular agents on a particular occasions. Assertions express a proposition or association as an acts of speech or text.
+2. _**Assertions**_ are particular claims that a particular proposition is true, made by a particular agents on a particular occasions. Assertions *express* a proposition or association, typically as an act of speech or text.
 
 3. _**Evidence Lines**_ represent evidence for a proposition that is derived from a single line of inquiry. The total evidence for a given proposition may be comprised of many evidence lines, and a given line of evidence may be supported by one or more pieces of data.
 
