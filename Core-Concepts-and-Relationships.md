@@ -9,7 +9,7 @@ The **Scientific Evidence and Provenance Information Ontology (SEPIO)** is based
 
 2. _**Assertions**_ are particular claims that a particular proposition is true, made by a particular agents on a particular occasions. Assertions *express* a proposition or association, typically as an act of speech or text.
 
-3. _**Evidence Lines**_ represent evidence for a proposition that is derived from a single line of inquiry. The total evidence for a given proposition may be comprised of many evidence lines, and a given line of evidence may be supported by one or more pieces of data.
+3. _**Evidence Lines**_ represent evidence for a proposition that is derived from a single line of inquiry. In the SEPIO model, evidence is treated as an entity separate from the particular data artifacts that support it.  A line of evidence is generated through the act of interpretation and evaluation of such data as they pertain to the validity of a particular proposition. The total evidence for a given proposition may be comprised of many evidence lines, and a given line of evidence may be supported by one or more pieces of data.
 
 4. _**Supporting Data**_ are particular information artifacts that are interpreted in evaluating the validity of a proposition. It is through these interpretation and evaluation processes that evidence is created, and this evidence distinct from the supporting data it is based on. Supporting data typically takes the forms of primary experimental or observational data, derived statistical calculations that describe such data (e.g. p-values or z-scores), or artifacts that summarize and draw conclusions based on such data (e.g. publications, figures, or evidence codes).
 
