@@ -1,4 +1,4 @@
-Specific use cases driving SEPO development fall into four categories, and have been evaluated to generate requirements and competency questions to inform the model. 
+Specific use cases driving SEPIO development fall into four categories, and have been evaluated to generate requirements and competency questions to inform the model. 
 
 ### 1. Data Integration
 Biomedical databases provide varying accounts of evidence and provenance metadata to data consumers. The 'Integration' use case requires that the model represent the full diversity of scientific claims,  evidence, and provenance information across  target data sources, and is able to unify them under a coherent and compatible semantic framework. 
