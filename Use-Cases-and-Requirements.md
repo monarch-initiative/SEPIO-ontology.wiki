@@ -26,5 +26,5 @@ In order for researchers to trust and effectively use data, it is critical that 
 ### 4. Attribution
 Linked to the provenance of a scientific claim is the notion of attribution of responsible agents. The 'Attribution' use case requires that the model supports attribution of agents who generate data used as evidence, and interpret it to support an assertion.  It must allow for attribution for the assertion separately from that for supporting data, and that for resources that support generation of data or evidence. It should also support transitive attribution - the capacity to infer a degree credit when data or resources are indirectly contribute to scientific claim.
 
-### 4. Analysis
+### 5. Analysis
 Evidence and provenance metadata can be used to answer questions about the state of our knowledge and drive new cycles of investigation.  For example, we might ask if there are certain factors (data or method types, asserting agents or guidelines) that are common for ‘controversial’ claims subject to conflicting lines evidence in a given field. Or seek to understand what researchers are most widely attributed for methods or data used supporting variant classifications in a given field.  We might also query this metadata to discover variants of uncertain significance where additional data of a given type may be useful in making a definitive classification.  
