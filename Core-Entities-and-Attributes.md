@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [Information Content Entity](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes/_edit#information-content-entity)
+1. [Information Content Entity](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity)
 2. [Assertion](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion)
 3. Evidence Item
 4. Evidence Line
