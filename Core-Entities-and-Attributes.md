@@ -7,9 +7,7 @@
 5. Agent
 6. Planned Process
 7. Contribution
-  
-**TODO:** Create hyperlinks from TOC to section headers
-
+ 
 -------------------
 # `Assertion`
 
