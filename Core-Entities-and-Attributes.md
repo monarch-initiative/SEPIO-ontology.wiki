@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. Information Content Entity
+1. [Information Content Entity](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes/_edit#information-content-entity)
 2. [Assertion](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion)
 3. Evidence Item
 4. Evidence Line
@@ -9,6 +9,33 @@
 7. Contribution
  
 -------------------
+
+# `Information Content Entity`
+
+**Definition:** An `Information Content Entity (ICE)`, aka `Information Resource`, is an abstract entity that is about something.  
+  
+**Examples:** Examples are diverse in their form and content, and include things like data items, assertions, books, images, journal articles, figures or tables in a document, databases, data sets, protocols and other specifications, software. 
+   
+**Description**:  ICEs are abstract (non-physical) entities that represent the information contained in a materialized artifact such as a image, book, or digital storage medium. As a 'generically dependent continuant' (_sensu_ Basic Formal Ontology), a single ICE can be encoded in many different physical or digital mediums.
+  
+**Supertypes:** `Entity` > `Generically Dependent Continuant` 
+  
+**Subtypes:**  examples include `Assertion`, `Data Item`, `Data Set`,  `Evidence Item`, `Evidence Line`,  `Assertion Method`, `Document`
+ 
+### Scope and Usage
+The majority of core concepts in the SEPIO model are Information Content Entities.  It is important to remember that identity criteria for an instance of an ICE include only the information it carries, and not the physical pattern or medium that encodes it.  For example, the same `Assertion` instance can be encoded in the mind of a researcher, a journal article where it is published, and a database where it has been mined and structured by a curator.  
+
+### Attributes
+
+| Property | Value Type| Cardinality | Description |
+|------|---------|---------|---------------------|
+| _is_about_ | Entity | 0..m  | An entity that the information content entity is about. |
+| _source_  | Information Content Entity | 0..m  | A related information resource from which an ICE is  derived (Dublin Core).  |
+| _has_role_  |  Role  | 0..m  | A role describing how an information content entity is used. |
+| _description_  | xsd:string | 0..m  | A free-text description of any entity | 
+
+-------------------
+
 # `Assertion`
 
 **Definition:** An `Assertion`, aka a `Claim`, is a statement of purported truth, as made by a particular agent on a particular occasion.
@@ -17,27 +44,26 @@
    
 **Description**: The identity of a particular assertion is dependent upon (1) what it claims to be true (ie. the 'proposition' it puts forth as being true), (2) the agent asserting it, and (3) the occasion on which the assertion is made. Many agents can make assertions expressing belief in the same proposition - e.g. ENIGMA’s assertion that that BRCA1:2685T>A is pathogenic for breast cancer is a separate instance from ClinGen's assertion of the same underlying proposition. Likewise, a single agent can make more than one assertion of belief in the same proposition on different occasions - e.g. ENIGMA may make a separate assertion of the same proposition that BRCA1:2685T>A is pathogenic for breast cancer at a later date, based on additional evidence.
   
-**Supertypes:** `Information Content Entity` 
+**Supertypes:** `Information Content Entity` (Assertions inherit all attributes of this concept)
   
-**Subtypes:** `Annotation`, `Hypothesis`, and various domain-specific examples such as `Diagnosis` (a clinical assertion about a patient having a disorder), and `Variant Interpretation` (assertion about the pathogenicity of a genetic variant)
+**Subtypes:** examples include `Annotation`, `Hypothesis`, and various domain-specific subtypes, e.g. `Diagnosis` (an  assertion about a disorder borne by a patient), and `Variant Interpretation` (assertion about the pathogenicity of a genetic variant).
  
 ### Scope and Usage
-Assertions can occupy two positions in a SEPIO model.  They anchor an evidence graph as the statements about which provenance is recorded, and against which `Evidence Lines` are evaluated. They can also serve as evidence for or against a different assertion - i.e. as an `Evidence Item` that supports an Evidence Line for this separate assertion. Often, evidence for the assertion serving as an evidence item is also captured, creating a chain of assertions linked by their role as evidence for upstream assertions in an evidence graph.  For an example of this, see the model of Clinical Variant Interpretations in an ACMG-Guideline-based workflow, here. 
+Assertions can occupy two positions in a SEPIO model. They anchor an evidence graph as the statements about which provenance is recorded, and against which `Evidence Lines` are evaluated. They can also serve as evidence for or against a different assertion - i.e. as an `Evidence Item` that supports an Evidence Line for this separate assertion. Often, evidence for the assertion serving as an evidence item is also captured, creating a chain of assertions linked by their role as evidence for upstream assertions in an evidence graph.  For an example of this, see the model of Clinical Variant Interpretations in an ACMG-Guideline-based workflow, here. 
 
 ### Attributes
 
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
 |_asserted_by_| Agent | 1..1  | The agent who made the assertion. If more than one agent involved, consider them collectively as a group or organization. |
-| _date_asserted_   | dataTime  | 1..1  |  The date and time on which the assertion was originally made. |
+| _date_asserted_   | xsd:dateTime  | 1..1  |  The date and time on which the assertion was originally made. |
 | _is_specified_by_  |  Assertion Method |  1..m |  The method (e.g. a protocol, guidelines, rule set) that specifies how the assertion was generated by some agent. This method may describe what types of data may be used as evidence, what weight to give a particular type of evidence, and how to combine different lines of evidence to make a final assertion. |
 | _has_evidence_line_  | Evidence Line  | 1..m  | An evidence line that is used to evaluate the validity of the Proposition put forth by the Assertion. As the focus of  SEPIO is  evidence-based scientific claims,  it is assumed that all assertions will have at least one line of evidence supporting them. |   
-|  _is_about_ |  Entity | 1..m  | An entity that the assertion is about. |   
 | _qualified_contribution_  | Contribution | 1..m  |  A contribution made by a particular agent to the creation, modification, or evaluation of the assertion. Analogous to PROV qualified Attribution - use to capture additional information about the contribution made by an agent, such as a role they played, or organization on behalf of which the contribution was made.  |   
 |  _asserts_  | Proposition  | 1..1  | The proposition that is put forth as true by the assertion. SEPIO recommends that data is captured at the Assertion level, and post-processed as needed to aggregate Assertions making the same claim under a single Proposition using this property. |   
 | _assertion_validated_by_   | Agent  | 0..m  | An agent that validates the quality of an Assertion - typically by reviewing the provenance and interpretation of evidence on which it is based.  Validation is common practice in many assertion pipelines, e.g. clinical variant interpretation performed by ClinGen or CIViC. |   
-| _date_validated_  | dateTime   | 0..m  | The date and time at which the Assertion is validated as meeting some standard of quality or rigor. |   
-| _assertion_confidence_level_  | enum/value set t.b.d.  |  0..1 | A qualitative value assigned to an Assertion that indicates the degree of confidence that the Proposition it puts forth is true. Different data sources often create their own scales or value sets to capture this concept - e.g. [CIViC 'trust ratings](https://civic.genome.wustl.edu/help/evidence/trust-ratings)' are based on a 5-star scale. |   
+| _date_validated_  | xsd:dateTime   | 0..m  | The date and time at which the Assertion is validated as meeting some standard of quality or rigor. |   
+| _assertion_confidence_level_  | (enum/value set, t.b.d.)  |  0..1 | A qualitative value assigned to an Assertion that indicates the degree of confidence that the Proposition it puts forth is true. Different data sources often create their own scales or value sets to capture this concept - e.g. [CIViC 'trust ratings](https://civic.genome.wustl.edu/help/evidence/trust-ratings)' are based on a 5-star scale. |   
 | _assertion_confidence_score_  |  integer or float |  0..1 | A quantitative value that is calculated as an indicator of the degree of confidence that the Proposition put forth by an Assertion is true. Same intent as assertion_confidence_level, but used for quantitative numerical values.  |   
 |  _has_subject_  | Entity  | 0..1  |  When a dataset attempts to formally capture Assertion semantics, this property can be used to indicate its subject (e.g. the first slot of an RDF triple that expresses the Assertion) |   
 |  _has_predicate_ |  Property | 0..1   |  When a dataset attempts to formally capture Assertion semantics, this property can be used to indicate its predicate (e.g. the middle slot of an RDF triple that expresses the Assertion)  |   
