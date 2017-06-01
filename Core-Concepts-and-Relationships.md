@@ -1,3 +1,7 @@
+Will be replaced by [Core Entities and Attributes](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes) page
+
+----------
+
 The **Scientific Evidence and Provenance Information Ontology (SEPIO)** is based on a relatively simple domain model comprised of eight high-level concepts, which are defined below. The relationships SEPIO defines between these concepts, as diagrammed in Figure 1, provide a generic, efficient, and extensible framework that can support rich descriptions of the evidence and provenance behind scientific claims. These eight core concepts are defined below - appreciating the distinctions and relationships between these concepts is critical for understanding and applying of the SEPIO model.
 
 ###Core Concepts
