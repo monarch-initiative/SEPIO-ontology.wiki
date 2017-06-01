@@ -46,7 +46,7 @@ The majority of core concepts in the SEPIO model are Information Content Entitie
    
 **Description**: The identity of a particular assertion is dependent upon (1) what it claims to be true (ie. the 'proposition' it puts forth as being true), (2) the agent asserting it, and (3) the occasion on which the assertion is made. Many agents can make assertions expressing belief in the same proposition - e.g. ENIGMA’s assertion that that BRCA1:2685T>A is pathogenic for breast cancer is a separate instance from ClinGen's assertion of the same underlying proposition. Likewise, a single agent can make more than one assertion of belief in the same proposition on different occasions - e.g. ENIGMA may make a separate assertion of the same proposition that BRCA1:2685T>A is pathogenic for breast cancer at a later date, based on additional evidence.
   
-**Supertypes:** `Information Content Entity` (Assertions inherit all attributes of this concept)
+**Supertypes:** `Information Content Entity`
   
 **Subtypes:** examples include `Annotation`, `Hypothesis`, and various domain-specific subtypes, e.g. `Diagnosis` (an  assertion about a disorder borne by a patient), and `Variant Interpretation` (assertion about the pathogenicity of a genetic variant).
  
@@ -54,6 +54,7 @@ The majority of core concepts in the SEPIO model are Information Content Entitie
 Assertions can occupy two positions in a SEPIO model. They anchor an evidence graph as the statements about which provenance is recorded, and against which `Evidence Lines` are evaluated. They can also serve as evidence for or against a different assertion - i.e. as an `Evidence Item` that supports an Evidence Line for this separate assertion. Often, evidence for the assertion serving as an evidence item is also captured, creating a chain of assertions linked by their role as evidence for upstream assertions in an evidence graph.  For an example of this, see the model of Clinical Variant Interpretations in an ACMG-Guideline-based workflow, here. 
 
 ### Attributes
+Inherits from `Information Content Entity`, and adds the following attributes or constraints:
 
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
