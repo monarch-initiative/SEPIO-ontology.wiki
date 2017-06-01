@@ -23,8 +23,7 @@
 **Subtypes:**  examples include `Assertion`, `Data Item`, `Data Set`,  `Evidence Item`, `Evidence Line`,  `Assertion Method`, `Document`
  
 ### Scope and Usage
-The majority of core concepts in the SEPIO model are Information Content Entities.  It is important to remember that identity criteria for an instance of an ICE include only the information it carries, and not the physical pattern or medium that encodes it.  For example, the same `Assertion` instance can be encoded in the mind of a researcher, a journal article where it is published, and a database where it has been mined and structured by a curator.  
-It is also worth noting here that any type of ICE can be used as evidence (i.e. bear an `Evidence Role`) if it is used to evaluate the validity of some target Proposition.
+The majority of core concepts in the SEPIO model are Information Content Entities.  It is important to remember that identity criteria for an instance of an ICE include only the information it carries, and not the physical pattern or medium that encodes it.  For example, the same `Assertion` instance can be encoded in the mind of a researcher, a journal article where it is published, and a database where it has been mined and structured by a curator. It is also worth noting here that any type of ICE can be used as evidence (i.e. bear an `Evidence Role`) if it is used to evaluate the validity of some target Proposition.
 
 ### Attributes
 
