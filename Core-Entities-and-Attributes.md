@@ -1,7 +1,7 @@
 # Table of Contents
 
 1. Information Content Entity
-2. Assertion
+2. [Assertion](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion)
 3. Evidence Item
 4. Evidence Line
 5. Agent
