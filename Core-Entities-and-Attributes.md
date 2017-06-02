@@ -36,7 +36,7 @@ The majority of core concepts in the SEPIO model are Information Content Entitie
 | _is_output_of_ | Planned Process | 1..1  | The activity that generated the ICE. |
 | _date_ | xsd:dateTime | 1..1 | A date associated with an event in the life-cycle of an Information Resource (_sensu_ Dublin Core) 
 | _source_  | Information Content Entity | 0..m  | A related information resource from which an ICE is derived (Dublin Core). |
-| _qualified_contribution_ | Contribution | 0..m  |  A contribution made by a particular agent to the creation, modification, or evaluation of an entity. Analogous to PROV qualified Attribution - this property reifies the _has_contributor_ relation to allow additional information about the contribution to be captured, such as a role they played, or organization on behalf of which the contribution was made. |
+| _qualified_contribution_ | Contribution | 0..m  |   This property reifies the _has_contributor_ relation as a `Contribution` object to allow additional information about the contribution made by a particular agent to the creation, modification, or evaluation of an entity to be captured (e.g. a role played, or organization on behalf of which the contribution was made. It is similar in this way to the prov:qualifiedAttribution approach. |
    
 -------------------
 
