@@ -2,7 +2,7 @@
 
 1. [Information Content Entity](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity)
 2. [Assertion](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion)
-3. Evidence Item
+3. [Evidence Item](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item)
 4. Evidence Line
 5. Agent
 6. Planned Process
@@ -42,18 +42,18 @@ The majority of core concepts in the SEPIO model are Information Content Entitie
 
 # `Assertion`
 
-**Definition:** An `Assertion`, aka a `Claim`, is a statement of purported truth, as made by a particular agent on a particular occasion.
-  
-**Example:** The ENIGMA consortium’s assertion that _"BRCA1:2685T>A mutation is pathogenic for breast cancer"_.
-   
-**Description**: The identity of a particular assertion is dependent upon (1) what it claims to be true (ie. the 'proposition' it puts forth as being true), (2) the agent asserting it, and (3) the occasion on which the assertion is made. Many agents can make assertions expressing belief in the same proposition - e.g. ENIGMA’s assertion that that BRCA1:2685T>A is pathogenic for breast cancer is a separate instance from ClinGen's assertion of the same underlying proposition. Likewise, a single agent can make more than one assertion of belief in the same proposition on different occasions - e.g. ENIGMA may make a separate assertion of the same proposition that BRCA1:2685T>A is pathogenic for breast cancer at a later date, based on additional evidence.
-  
-**Supertypes:** `Information Content Entity`
-  
-**Subtypes:** examples include `Annotation`, `Hypothesis`, and various domain-specific subtypes, e.g. `Diagnosis` (an  assertion about a disorder borne by a patient), and `Variant Interpretation` (assertion about the pathogenicity of a genetic variant).
+- **Definition:** An `Assertion`, aka a `Claim`, is a statement of purported truth, as made by a particular agent on a particular occasion.
+
+- **Example:** The ENIGMA consortium’s assertion that _"BRCA1:2685T>A mutation is pathogenic for breast cancer"_.
+
+- **Description**: The identity of a particular assertion is dependent upon (1) what it claims to be true (ie. the 'proposition' it puts forth as being true), (2) the agent asserting it, and (3) the occasion on which the assertion is made. Many agents can make assertions expressing belief in the same proposition - e.g. ENIGMA’s assertion that that BRCA1:2685T>A is pathogenic for breast cancer is a separate instance from ClinGen's assertion of the same underlying proposition. Likewise, a single agent can make more than one assertion of belief in the same proposition on different occasions - e.g. ENIGMA may make a separate assertion of the same proposition that BRCA1:2685T>A is pathogenic for breast cancer at a later date, based on additional evidence.
+
+- **Supertypes:** `Information Content Entity`
+
+- **Subtypes:** examples include `Annotation`, `Hypothesis`, and various domain-specific subtypes, e.g. `Diagnosis` (an  assertion about a disorder borne by a patient), and `Variant Interpretation` (assertion about the pathogenicity of a genetic variant).
  
 ### Scope and Usage
-Assertions can occupy two positions in a SEPIO model. They anchor an evidence graph as the statements about which provenance is recorded, and against which `Evidence Lines` are evaluated. They can also serve as evidence for or against a different assertion - i.e. as an `Evidence Item` that supports an Evidence Line for this separate assertion. Often, evidence for the assertion serving as an evidence item is also captured, creating a chain of assertions linked by their role as evidence for upstream assertions in an evidence graph.  For an example of this, see the model of Clinical Variant Interpretations in an ACMG-Guideline-based workflow, here. 
+Assertions can occupy two positions in a SEPIO model. They anchor an evidence graph as the statements about which provenance is recorded, and against which Evidence Lines are evaluated. They can also serve as evidence for or against a different assertion - i.e. as an Evidence Item that supports an Evidence Line for this separate assertion. Often, evidence for the assertion serving as an evidence item is also captured, creating a chain of assertions linked by their role as evidence for upstream assertions in an evidence graph.  For an example of this, see the model of Clinical Variant Interpretations in an ACMG-Guideline-based workflow, here. 
 
 ### Attributes
 Inherits from `Information Content Entity`, and adds the following attributes or constraints:
@@ -72,3 +72,28 @@ Inherits from `Information Content Entity`, and adds the following attributes or
 |  _has_subject_  | Entity  | 0..1  |  When a dataset attempts to formally capture Assertion semantics, this property can be used to indicate its subject (e.g. the first slot of an RDF triple that expresses the Assertion) |   
 |  _has_predicate_ |  Property | 0..1   |  When a dataset attempts to formally capture Assertion semantics, this property can be used to indicate its predicate (e.g. the middle slot of an RDF triple that expresses the Assertion)  |   
 |  _has_object_ | Entity  | 0..1  |   When a dataset attempts to formally capture Assertion semantics, this property can be used to indicate its object (e.g. the third slot of an RDF triple that expresses the Assertion) |   
+
+----------------------------
+# `Evidence Item`
+
+- **Definition:**  An `Evidence Item` is any `Information Content Entity` that is used to evaluate the validity of a proposition (i.e. plays an `Evidence Role`) in the act of making an `Assertion`. 
+
+- **Examples:** For the Assertion made [here](http://www.mousephenotype.org/data/genes/MGI:1339711) that the Myh1 gene contributes to a 'decreased bone mineral density phenotype', documented Evidence Items include: (1) a [.0332 g/cm<sup>2</sup> measurement](http://www.mousephenotype.org/data/charts?accession=MGI:1339711&allele_accession_id=MGI:5617788&zygosity=homozygote&parameter_stable_id=IMPC_DXA_004_001&pipeline_stable_id=JAX_001&phenotyping_center=JAX)  of bone mineral density in a Myh1<sup>tm1b/tmb1</sup> mutant mouse; and (2) a [2.0286E-82 p-value](http://www.mousephenotype.org/data/charts?accession=MGI:1339711&allele_accession_id=MGI:5617788&zygosity=homozygote&parameter_stable_id=IMPC_DXA_004_001&pipeline_stable_id=JAX_001&phenotyping_center=JAX) derived from this measurement data indicating a highly significant difference from wild-type mice.  
+.  
+_(Note that because these Evidence Items contribute to the same argument for this assertion, they support the same Evidence Line for this Claim. More on this below.)_  
+
+- **Description**:  Evidence items are simply Information Content Entities that are used as evidence to evaluate the validity of a Proposition. Any type of ICE can be used as evidence (i.e. bear an Evidence Role). They exist as Information Content Entities independently of their use as evidence to evaluate a Proposition. 
+
+- **Supertypes:** `Information Content Entity`
+ 
+### Scope and Usage
+The Evidence Item and Evidence Role classes are not used in the practice of structuring data - i.e. instances in SEPIO models are not explicitly typed as Evidence Items, or formally assigned an Evidence Role.  Rather, the concept of an Evidence Item is primarily useful in helping to clearly characterize the notion of an Evidence Line as an entity that is separate from the individual Evidence Items that comprise it.
+
+### Attributes
+Inherits from `Information Content Entity`, and adds the following attributes or constraints:
+
+| Property | Value Type| Cardinality | Description |
+|------|---------|---------|---------------------|
+| _has_role_  |  Evidence Role  | 1..1  | Any ICE that qualifies as an Evidence Item bears an Evidence Role.
+
+--------------------------
