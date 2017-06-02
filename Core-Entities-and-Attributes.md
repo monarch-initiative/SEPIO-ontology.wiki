@@ -20,14 +20,15 @@ TO DO: Figure 1: High-Level diagram showing relationships between the core conce
   
 - **Examples:** ICEs are diverse in their form and content, and include things like data items or data sets, images, journal articles, figures or tables, databases, directive specifications such as protocols or software algorithms, and assertions or claims stated in the literature or curated knowledgebases. 
    
-- **Description**:  ICEs are abstract (non-physical) entities that represent the information encoded in physical artifacts such as photographs, books, or digital storage medium. The same abstract ICE can be encoded simultaneously in many different physical or digital mediums and formats - as it is information content, not the physical form, that identifies an ICE instance. For example, consider Dr. Smith's Assertion that _"Lpr1 leptin receptor mutation causes increased blood glucose levels"_. This single ICE can be encoded physically in various mediums, formats, and languages -  in a digital lab notebook, a conference presentation, a journal article, and a curated public database. And each type of encoding may have multiple physical copies (e.g. backups of the lab notebook on different hard drives, or thousands of copies of the printed journal article). But at the ICE level, only one Assertion instance exists.
+- **Description**:  ICEs are abstract (non-physical) entities that represent the information encoded in physical artifacts such as photographs, books, or digital storage medium. The same abstract ICE can be encoded simultaneously in many different physical or digital mediums and formats - as it is _information content_, not the physical form, that identifies an ICE instance.  
+For example, consider Dr. Smith's Assertion that _"Lpr1 leptin receptor mutation causes increased blood glucose levels"_. This single ICE can be encoded physically in various mediums, formats, and languages -  e.g. in a digital lab notebook, a conference presentation, a journal article, and a curated public database. And each type of encoding may have multiple physical copies - e.g. backups of the lab notebook on different hard drives, or thousands of copies of the printed journal article. But at the ICE level, only one Assertion instance exists.
 
 - **Supertypes:** `Entity` > `Generically Dependent Continuant` 
   
 - **Subtypes:**  examples include `Assertion`, `Data Item`, `Data Set`,  `Evidence Item`, `Evidence Line`,  `Assertion Method`, `Document`
  
 ### Scope and Usage
-Most of the core SEPIO concepts are subtypes of Information Content Entity (e.g. Assertions, Evidence Lines, Evidence Items) - so it is important to understand how instances are identified and distinguished in the practice of creating data.  As described above, it is abstract information content, not physical form, that identifies a particular ICE. 
+Most of the core SEPIO concepts are subtypes of Information Content Entity (e.g. Assertions, Evidence Lines, Evidence Items) - so it is important to understand how instances are identified and distinguished in the practice of creating data.  As described above, it is abstract _information content_, not physical form, that identifies a particular ICE. 
 The attributes listed below are generic features that apply to any type of ICE. Specific ICE subtypes defined in SEPIO inherit these generic attributes, and may hold additional attributes as described later in this document.
 
 ### Attributes
