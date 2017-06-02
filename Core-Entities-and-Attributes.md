@@ -1,8 +1,8 @@
 # Table of Contents
 
-1. [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity): an entity that is about something (supertype of Assertion, Evidence Item, and Evidence Line).
-2. [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion): a statement of purported truth, as made by a particular agent on a particular occasion.
-3. [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item): information that is used to evaluate the validity of a proposition put forth by an assertion.
+1. [**Information Content Entity (ICE)**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity): an entity that is about something (supertype of Assertion, Evidence Item, and Evidence Line).
+2. [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion): an ICE representing a statement of purported truth made by a particular agent on a particular occasion.
+3. [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item): an ICE that is used to evaluate the validity of a proposition put forth by an assertion.
 4. Evidence Line
 5. Agent
 6. Planned Process
@@ -16,19 +16,19 @@ TO DO: Figure 1: High-Level diagram showing relationships between the core conce
 ------------------
 # `Information Content Entity`
 
-- **Definition:** An `Information Content Entity (ICE)`, aka `Information Resource`, is an entity that is about something.  
+- **Definition:** An `Information Content Entity (ICE)` is an entity that is about something.  
   
 - **Examples:** ICEs are diverse in their form and content, and include things like data items or data sets, images, journal articles, figures or tables, databases, directive specifications such as protocols or software algorithms, and assertions or claims stated in the literature or curated knowledgebases. 
    
-- **Description**:  ICEs are abstract (non-physical) entities that represent the information contained in a materialized artifact such as a photograph, book, or digital storage medium. As a `Generically Dependent Continuant` (_sensu_ Basic Formal Ontology), a single ICE can be encoded in many different physical or digital mediums and formats. For example, a particular measurement value generated in a research study (e.g. a 548 mg/dl blood glucose level) might get materialized on the hard drives of several computers in the lab, and subsequently in thousands of paper copies of the journal article that publishes the study's findings. Similarly, a single instance of an Assertion ICE (e.g. that _"Lpr1 leptin receptor mutation causes increased blood glucose levels"_) can be encoded in a digital lab notebook, a journal article where it is published, and a curated database where it has been formally structured in tabluar format.   
-What is important to keep in mind here is that identity criteria for an instance of an ICE includes only the information it carries, and not the physical pattern or medium that encodes it. So while only one instance of the Assertion above exists as an ICE, this single ICE can get materialized in different **mediums** (e.g. digitally on a hard drive, physically printed in text), **languages** (e.g. printed in english vs italian versions of Nature), and **formats** (e.g. serialized as structured in xml, rdf, or tsv data). And for each of these many copies may exist (e.g. thousands of printed copies of a journal article expressing it in english text). A deeper dive into this topic can be found [here](http://ontology.buffalo.edu/smith/ppt/IAO/IAO-and-BFO-Oct-2013.pptx).
+- **Description**:  ICEs are abstract (non-physical) entities that represent the information encoded in physical artifacts such as photographs, books, or digital storage medium. The same abstract ICE can be encoded simultaneously in many different physical or digital mediums and formats - as it is information content, not the physical form, that identifies an ICE instance. For example, consider Dr. Smith's Assertion that _"Lpr1 leptin receptor mutation causes increased blood glucose levels"_. This single ICE can be encoded physically in various mediums, formats, and languages -  in a digital lab notebook, a conference presentation, a journal article, and a curated public database. And each type of encoding may have multiple physical copies (e.g. backups of the lab notebook on different hard drives, or thousands of copies of the printed journal article). But at the ICE level, only one Assertion instance exists.
 
 - **Supertypes:** `Entity` > `Generically Dependent Continuant` 
   
 - **Subtypes:**  examples include `Assertion`, `Data Item`, `Data Set`,  `Evidence Item`, `Evidence Line`,  `Assertion Method`, `Document`
  
 ### Scope and Usage
-Most of the core SEPIO concepts are subtypes of Information Content Entity. The attributes listed below describe generic features of all ICEs, including who generated them and when, and what they are about. Specific ICE subtypes described later in this document inherit these generic attributes, and may hold additional properties. 
+Most of the core SEPIO concepts are subtypes of Information Content Entity (e.g. Assertions, Evidence Lines, Evidence Items) - so it is important to understand how instances are identified and distinguished in the practice of creating data.  As described above, it is abstract information content, not physical form, that identifies a particular ICE. 
+The attributes listed below are generic features that apply to any type of ICE. Specific ICE subtypes defined in SEPIO inherit these generic attributes, and may hold additional attributes as described later in this document.
 
 ### Attributes
 
@@ -36,12 +36,12 @@ Most of the core SEPIO concepts are subtypes of Information Content Entity. The 
 |------|---------|---------|---------------------|
 | _description_  | xsd:string | 0..m  | A free-text description of any entity | 
 | _is_about_ | Entity | 1..m  | An entity that the information content entity is about. |
-| _has_contributor_ | Agent | 1..m | An Agent that contributes to the creation,. modification, or evaluation of the ICE.
-| _is_specified_by_  |  Directive Information Entity |  0..m |  A method (e.g. a protocol, recipe, guideline) that specifies how an ICE such as an 'Assertion' or 'Data Item' was generated by some agent. |
+| _has_contributor_ | Agent | 1..m | An Agent that contributes to the creation, modification, or evaluation of the ICE. SEPIO defines sub-properties for these and other specific forms of contribution.
+| _is_specified_by_  |  Directive Information Entity |  0..m |  A method (e.g. protocol, recipe, guideline) that specifies how an ICE such as an 'Assertion' or 'Data Item' is generated. |
 | _is_output_of_ | Planned Process | 1..1  | The activity that generated the ICE. |
-| _date_ | xsd:dateTime | 1..1 | A date associated with an event in the life-cycle of an Information Resource (_sensu_ Dublin Core) 
-| _source_  | Information Content Entity | 0..m  | A related information resource from which an ICE is derived (Dublin Core). |
-| _qualified_contribution_ | Contribution | 0..m  |   This property reifies the _has_contributor_ relation as a `Contribution` object to allow additional information about the contribution made by a particular agent to the creation, modification, or evaluation of an entity to be captured (e.g. a role played, or organization on behalf of which the contribution was made. It is similar in this way to the prov:qualifiedAttribution approach. |
+| _date_ | xsd:dateTime | 1..1 | A date associated with an event in the life-cycle of an ICE (from Dublin Core)
+| _source_  | Information Content Entity | 0..m  | A related information resource from which an ICE is derived (from Dublin Core). |
+| _qualified_contribution_ | Contribution | 0..m  |   This property reifies the _has_contributor_ relation as a `Contribution` object to allow additional information about the contribution made by a particular agent to the creation, modification, or evaluation of an entity to be captured (e.g. a role played, or organization on behalf of which the contribution was made. It is analogous to the prov:qualifiedAttribution approach. |
    
 -------------------
 
@@ -49,16 +49,17 @@ Most of the core SEPIO concepts are subtypes of Information Content Entity. The 
 
 - **Definition:** An `Assertion`, aka a `Claim`, is a statement of purported truth, as made by a particular agent on a particular occasion.
 
-- **Example:** The ENIGMA consortium’s assertion that _"BRCA1:2685T>A mutation is pathogenic for breast cancer"_.
+- **Example:** Dr. Smith's Assertion that _"Lpr1 leptin receptor mutation causes increased blood glucose levels"_.
 
-- **Description**: The identity of a particular Assertion is dependent upon (1) what it claims (ie. the Proposition it puts forth as being true), (2) the agent asserting it, and (3) the occasion on which the Assertion is made. Many agents can make Assertions expressing belief in the same Proposition - e.g. ENIGMA’s Assertion that that BRCA1:2685T>A is pathogenic for breast cancer is a separate instance from ClinGen's Assertion of the same underlying Proposition. Likewise, a single Agent can make more than one Assertion of belief in the same Proposition on different occasions - e.g. ENIGMA may make a separate Assertion of the same Proposition that BRCA1:2685T>A is pathogenic for breast cancer at a later date, based on additional evidence.
+- **Description**: The identity of a particular Assertion is dependent upon (1) what it claims (ie. the Proposition it puts forth as being true), (2) the agent asserting it, and (3) the occasion on which the Assertion is made. Many agents can make Assertions expressing belief in the same Proposition - e.g. Dr. Smith's Assertion that "Lpr1 mutations cause increased blood glucose levels" is a separate instance from Dr. Jones' Assertion of the same underlying Proposition, which may be based on entirely different evidence. Likewise, a single Agent can make more than one Assertion of belief in the same Proposition on different occasions - e.g. Dr. Smith may make a separate Assertion of the same Proposition at a later date, based on additional findings. As noted above, a clear and precise understanding of how instances of ICEs such as Assertions are identified and distinguished is critical when generating SEPIO data.
 
 - **Supertypes:** `Information Content Entity`
 
 - **Subtypes:** examples include `Annotation`, `Hypothesis`, and various domain-specific subtypes, e.g. `Diagnosis` (an  Assertion about a disorder borne by a patient), and `Variant Interpretation` (an Assertion about the pathogenicity of a genetic variant for a particular disease).
  
 ### Scope and Usage
-Assertions can play two roles in a SEPIO evidence graph (Figure 1). First, they anchor the graph as the root statement whose provenance is described, including evidence used to assess its validity. Second, an Assertion can appear deeper in the graph as evidence for a separate root Assertion (i.e. as an `Evidence Item` that supports an `Evidence Line` for the root `Assertion`). We refer to the former as the **'target' Assertion**, and the latter as a **'supporting' Assertion**. Often, a SEPIO evidence graph may include evidence for the supporting Assertion itself - creating a chain of Assertions linked by their capacity as evidence for an upstream Assertion. For an example of this, see the model of Clinical Variant Interpretations in an ACMG-Guideline-based workflow, here. 
+Assertions can play two roles in a SEPIO evidence graph (Figure 1). First, they anchor the graph as the root entity whose evidence and provenance are described. Second, a separate Assertion can appear deeper in the graph as evidence for this  root Assertion . We refer to the former as the **'target' Assertion**, and the latter as a **'supporting' Assertion**. Often, a SEPIO evidence graph may include evidence for the supporting Assertion itself - creating a chain of Assertions linked by `Evidence Lines` that describe how one is used as evidence for another. For an example of this, see the model of Clinical Variant Interpretations in an ACMG-Guideline-based workflow, here. 
+
 
 ### Attributes
 Inherits from `Information Content Entity`, and adds the following attributes or constraints:
@@ -87,12 +88,13 @@ Inherits from `Information Content Entity`, and adds the following attributes or
 .  
 _(Note that because these Evidence Items contribute to the same argument, they support the same Evidence Line for this Assertion. More on this below.)_  
 
-- **Description**: Evidence Items are simply Information Content Entities that play an `Evidence Role`.  A particular ICE exists independently of its use as evidence, and becomes an Evidence Item only if such a role is realized through its use in evaluating the validity of a Proposition. Diverse types of ICEs are used as Evidence Items - including primary measurement data, derived statistical calculations that describe such data (e.g. p-values or z-scores), or artifacts that summarize and draw conclusions based on such data (e.g. publications, figures, or evidence codes).
+- **Description**: Evidence Items are simply Information Content Entities that play an `Evidence Role`.  A particular ICE exists independently of its use as evidence, and becomes an Evidence Item only if such a role is realized through its use in evaluating the validity of a Proposition. Diverse types of ICEs are used as evidence for scientific claims - including primary research data (e.g. experimental measurements or observations), derived statistical calculations (e.g. p-values or z-scores), artifacts that summarize data (e.g. publications, figures, or evidence codes), or assertions based on interpretation of more fundamental data.
 
 - **Supertypes:** `Information Content Entity`
  
 ### Scope and Usage
 In the SEPIO framework, the concept of an Evidence Item is primarily useful in helping to clearly characterize the notion of an Evidence Line as an entity that is separate from the individual Evidence Items that comprise it. ICE instances used as evidence are not asserted as Evidence Items in creating SEPIO-compliant data, but can be inferred as such based on their asserted relationships to Evidence Lines. 
+
 
 ### Attributes
 Inherits from `Information Content Entity`, and adds the following attributes or constraints:
@@ -102,3 +104,8 @@ Inherits from `Information Content Entity`, and adds the following attributes or
 | _has_role_  |  Evidence Role  | 1..1  | Any ICE that qualifies as an Evidence Item bears an Evidence Role.
 
 --------------------------
+
+
+
+As noted above, Assertions can serve as 'evidence Items' that support other assertions
+(i.e. as an `Evidence Item` that supports an `Evidence Line` for the root `Assertion`)
