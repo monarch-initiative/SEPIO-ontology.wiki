@@ -25,7 +25,7 @@
 5. **Activity**: 
 6. **Agent**:
 7. **Contribution**:
-8. Proposition
+8. **Proposition**:
 
 
 ------------------
