@@ -21,7 +21,7 @@
 1. **Information Content Entity (ICE)**: an entity that is about something (supertype of Assertion, Evidence Item, and Evidence Line).
 2. **Assertion**: a statement of purported truth made by a particular agent on a particular occasion.
 3. **Evidence Item**: information used to evaluate the validity of a proposition put forth by an assertion.
-4. **Evidence Line**:  a set of one or more `Evidence Items` interpreted together to provide one independent and meaningful argument for a proposition.
+4. **Evidence Line**:  a set of one or more Evidence Items interpreted together to provide one independent and meaningful argument for a proposition.
 5. **Activity**: 
 6. **Agent**:
 7. **Contribution**:
