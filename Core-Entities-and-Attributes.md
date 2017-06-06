@@ -88,12 +88,12 @@ Listed below are attributes that apply generally to any type of ICE. These are i
 - **Comments**: As abstract informational entities, the general considerations described above for identifying and distinguishing ICE instances apply. In addition, the identity of a particular Assertion is dependent upon (1) what it claims (ie. the Proposition it puts forth as being true), (2) the agent asserting it, and (3) the occasion on which the Assertion is made. Many agents can make Assertions expressing belief in the same Proposition - e.g. Dr. Smith's Assertion that _"Lpr1 mutations cause increased blood glucose levels"_ is a separate instance from Dr. Jones' Assertion of the same underlying Proposition, which may be based on identical, overlapping, or entirely different evidence. Likewise, a single Agent can make more than one Assertion of belief in the same Proposition on different occasions - e.g. Dr. Smith may make a separate Assertion of this Proposition at a later date, based on additional findings. As noted above, a clear and precise understanding of how instances of ICEs such as Assertions are identified and distinguished is critical when modeling real data using SEPIO.
 
 ## Scope and Usage
-Assertions can serve two functions in a SEPIO evidence graph (Figure 1). First, they anchor all graphs as the root entity whose evidence and provenance is described. Second, in some cases a separate Assertion can appear downstream in the graph, where it serves as evidence for this root Assertion. Informally, we refer to the former as the **'target'** Assertion, and the latter as a **'supporting'** Assertion. Notably, if the evidence for the downstream Assertion is described in a given SEPIO model, it plays dual functions as 'supporting' an upstream Assertion, and a 'target' for evidence captured downstream in the graph. In this way chains of Assertions can be created, linked by `Evidence Lines` that describe how one is used as evidence for another. For an example of this, see the model of Clinical Variant Interpretations in an ACMG Guideline-based workflow, [here].
+Assertions can serve two functions in a SEPIO evidence graph (Figure 1). First, they anchor all graphs as the root entity whose evidence and provenance is described. Second, in some cases a separate Assertion can appear downstream in the graph, where it serves as evidence for this root Assertion. Informally, we refer to the former as the **'target'** Assertion, and the latter as a **'supporting'** Assertion. Notably, if the evidence for the downstream Assertion is described in a given SEPIO model, it plays dual functions as 'supporting' an upstream Assertion, and a 'target' for evidence captured downstream in the graph. In this way chains of Assertions can be created, linked by `Evidence Lines` that describe how one is used as evidence for another (see below). For an example of this, see the model of Clinical Variant Interpretations in an ACMG Guideline-based workflow, [here].
   
 A more in depth treatment of Assertions in the SEPIO model can be found [here].
 
 ## Attributes
-Assertion inherits from `Information Content Entity`, and adds the following attributes or constraints:
+Assertion inherits from Information Content Entity, and adds the following attributes or constraints:
 
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
@@ -132,7 +132,7 @@ The Evidence Item class is not intended to be instantiated in SEPIO data models.
 A more in depth consideration of `Evidence Items` and`Evidence Lines` in the SEPIO framework can be found [here].
 
 ## Attributes
-Evidence Item inherits from `Information Content Entity`, and adds the following attributes or constraints:
+Evidence Item inherits from Information Content Entity, and adds the following attributes or constraints:
 
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
@@ -160,7 +160,7 @@ Evidence Lines are more than the sum of their parts - they represent a particula
 A more in depth treatment of `Evidence Lines` in the SEPIO model can be found [here]. A diverse set of examples of how SEPIO Evidence Lines are applied in practice can be found [here]. 
 
 ## Attributes
-Evidence Line inherits from `Information Content Entity`, and adds the following attributes or constraints:
+Evidence Line inherits from Information Content Entity, and adds the following attributes or constraints:
 
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
