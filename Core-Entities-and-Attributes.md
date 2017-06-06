@@ -1,7 +1,7 @@
 # Table of Contents
 1. [**Core Model Diagram**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#core-concepts-and-relationships)
 2. [**Entities and Attributes**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#entities-and-attributes)  
-    a. [**Information Content Entity (ICE)**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity)  
+    a. [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity)  
     b. [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion)  
     c. [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item)  
     d. [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line)  
