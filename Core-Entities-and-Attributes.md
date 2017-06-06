@@ -82,7 +82,7 @@ Listed below are attributes that apply generally to any type of ICE. These are i
  
 - **Examples:** 
     - Dr. Smith's Assertion that _"Lpr1 gene inactivation causes increased blood glucose levels"_. 
-    - Dr. Jones Assertion that _"Lpr1 gene inactivation causes increased blood glucose levels"_. 
+    - Dr. Jones' Assertion that _"Lpr1 gene inactivation causes increased blood glucose levels"_. 
     - Dr. Stanley's Assertion that _"Lpr1 gene inactivation causes decreased blood glucose levels"_.
 
 - **Comments**: As abstract informational entities, the general considerations described above for identifying and distinguishing ICE instances apply. In addition, the identity of a particular Assertion is dependent upon (1) what it claims (ie. the Proposition it puts forth as being true), (2) the agent asserting it, and (3) the occasion on which the Assertion is made. Many agents can make Assertions expressing belief in the same Proposition - e.g. Dr. Smith's Assertion that _"Lpr1 mutations cause increased blood glucose levels"_ is a separate instance from Dr. Jones' Assertion of the same underlying Proposition, which may be based on identical, overlapping, or entirely different evidence. Likewise, a single Agent can make more than one Assertion of belief in the same Proposition on different occasions - e.g. Dr. Smith may make a separate Assertion of this Proposition at a later date, based on additional findings. As noted above, a clear and precise understanding of how instances of ICEs such as Assertions are identified and distinguished is critical when modeling real data using SEPIO.
