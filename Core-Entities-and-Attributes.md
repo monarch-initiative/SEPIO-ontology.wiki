@@ -168,7 +168,7 @@ Evidence Line inherits from Information Content Entity, and adds the following a
 |_has_supporting_information_ | Evidence Item | 1..m | The individual information entities (Evidence Items) that support the argument the Evidence Line represents. |
 |_has_supporting_activity_ | Planned Process | 1..m  |  Activities (studies, assays, computatiton, curation) that generated Evidence Items that comprise the Evidence Line |
 |_has_supporting_reference_ | Publication| 0..m | Citable documents (e.g. journal articles, reports) that describe Evidence Items that comprise the Evidence Line. |
-| _evidence_has_strength_ | Value Set | 0..1  | A qualitative value assigned to an Evidence Line that indicates how strongly it supports or refutes the Proposition made by the target Assertion. Different data sources often create their own value sets to capture this concept - e.g. 'Very Strong', 'Strong', 'Moderate', and 'Supporting'are used by the [2015 ACMG guidelines](http://www.nature.com.liboff.ohsu.edu/gim/journal/v17/n5/abs/gim201530a.html).
+| _evidence_has_strength_ | Value Set | 0..1  | A qualitative value assigned to an Evidence Line that indicates how strongly it supports or refutes an asserted Proposition. Different resources often create their own value sets here. e.g. the [2015 ACMG guidelines](http://www.nature.com.liboff.ohsu.edu/gim/journal/v17/n5/abs/gim201530a.html) use the terms 'Very Strong', 'Strong', 'Moderate', and 'Supporting'. 
 | _evidence_strength_assessed_by_ | Agent  |  0..m  | An Agent who determines the assereted strength of the Evidence Line. |
 | _date_evidence_strength_assessed_ | xsd:dateTime |  0..1  | The data and time on which the asserted strength of the Evidence Line was assessed. |
 
