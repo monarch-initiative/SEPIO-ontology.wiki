@@ -39,9 +39,9 @@
 - **Subtypes:**  examples include `Assertion`, `Data Item`,  `Evidence Item`, `Evidence Line`,  `Assertion Method`, `Document`, `Protocol`, `Figure`, `Data Set`
   
 - **Examples:** 
-    - A _**'548.5 mg/dl' data item**_ representing a measurement of blood glucose in mutant mice.  
+    - A _**'548.5 mg/dl' data item**_ measuring blood glucose in mutant mice.  
     - A _**glucose measurement protocol**_ that describes how the measurement was taken. 
-    - A _**1.3951e-24 p-value statistic**_ indicating a highly significant difference from wild-type mice.  
+    - A _**1.3951e-24 p-value statistic**_ indicating a significant difference from wild-type mice.  
     - An _**assertion**_ that _"Lpr1 leptin receptor mutations cause increased blood glucose levels"_. 
     - A _**journal article**_ that publishes this Assertion.
     - A _**figure**_ or _**table**_ from this publication that describe the relevant data.  
