@@ -1,14 +1,14 @@
 # Table of Contents
-
-1. [**Information Content Entity (ICE)**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity)
-2. [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion)
-3. [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item)
-4. [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line)
-5. Agent
-6. Activity
-7. Contribution
-8. Proposition
- 
+1. [**Core Model Diagram**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#core-concepts-and-relationships)
+2. [**Information Content Entity (ICE)**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity)
+3. [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion)
+4. [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item)
+5. [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line)
+6. [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#activity)
+7. [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#agent)
+8. [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#contribution)
+9. [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#propositon)
+10. [**Terms and Conventions**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#terms-and-conventions)
 
 -------------------
 # Core SEPIO Concepts and Relationships
@@ -274,8 +274,8 @@ A more in depth treatment of `Propositions` in the SEPIO model can be found [her
 |  | |  |  |  | 
 
 --------------------------
-## Terms and conventions used in this document
-
+## Terms and Conventions 
+A  list of terms and conventions used in this document.
 ### Formatting:
 - The first mention of a SEPIO class in a given section is boxed in grey
 - Classes from SEPIO capitalized
