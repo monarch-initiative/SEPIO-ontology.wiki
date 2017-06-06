@@ -109,6 +109,7 @@ Assertion inherits from `Information Content Entity`, and adds the following att
 | _has_evidence_from_source | Publication | 0..m  | A shortcut relation used to directly link an Assertion to a Publication that describes evidence used  to evaluate its validity. |
 
 <sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity) | [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#proposition) </sub>
+
 ----------------------------
 ## `Evidence Item`
 
@@ -139,6 +140,7 @@ Evidence Item inherits from `Information Content Entity`, and adds the following
 
 
 <sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity) | [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#proposition) </sub>
+
 --------------------------
 
 ## `Evidence Line`
@@ -256,6 +258,8 @@ A more in depth treatment of `Contribution` objects in the SEPIO model can be fo
 |------|---------|---------|---------------------|
 |  | |  |  |  | 
 
+<sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity) | [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#proposition) </sub>
+
 --------------------------
 
 ## `Proposition`
@@ -283,6 +287,8 @@ A more in depth treatment of `Propositions` in the SEPIO model can be found [her
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
 |  | |  |  |  | 
+
+<sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity) | [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#proposition) </sub>
 
 --------------------------
 # 3. Terms and Conventions 
