@@ -1,9 +1,9 @@
 # Table of Contents
 
 1. [**Information Content Entity (ICE)**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity): an entity that is about something (supertype of Assertion, Evidence Item, and Evidence Line).
-2. [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion): an ICE representing a statement of purported truth made by a particular agent on a particular occasion.
-3. [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item): an ICE that is used to evaluate the validity of a proposition put forth by an assertion.
-4. Evidence Line
+2. [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion): a statement of purported truth made by a particular agent on a particular occasion.
+3. [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item): information used to evaluate the validity of a proposition put forth by an assertion.
+4. [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line)
 5. Agent
 6. Planned Process
 7. Contribution
@@ -23,9 +23,9 @@ TO DO: Figure 1: High-Level diagram showing relationships between the core conce
 - **Subtypes:**  examples include `Assertion`, `Data Item`,  `Evidence Item`, `Evidence Line`,  `Assertion Method`, `Document`, `Protocol`, `Figure`, `Data Set`
   
 - **Examples:** 
-    - A _**548.5 mg/dl data item**_ representing a measurement of blood glucose in mutant mice. 
+    - A _**'548.5 mg/dl' data item**_ representing a measurement of blood glucose in mutant mice. 
     - A _**glucose measurement protocol**_ that describes how the measurement was taken. 
-    - A _**1.3951E-24 p-value statistic**_ indicating a highly significant difference from wild-type mice.  
+    - A _**1.3951e-24 p-value statistic**_ indicating a highly significant difference from wild-type mice.  
     - A _**assertion**_ that _"Lpr1 leptin receptor mutations cause increased blood glucose levels"_. 
     - A _**journal article**_ that publishes this Assertion.
     - A _**figures**_ or _**tables**_ from this publication that describe the relevant data.  
@@ -118,27 +118,33 @@ Inherits from `Information Content Entity`, and adds the following attributes or
 
 # `Evidence Line`
 
-- **Definition:** An `Evidence Line` is
+- **Definition:** An `Evidence Line` represents a set of one or more `Evidence Items` that are interpreted together as providing one independent and meaningful argument for evaluating the validity of the proposition put forth in an `Assertion`.
   
 - **Supertypes:** `Information Content Entity`
 
-- **Subtypes:** SEPIO draws from the evidence and Conclusion Ontology (ECO) to type instances of Evidence Lines in a given SEPIO data model, thereby considering ECO classes as subtypes of SEPIO Evidence Line.
- 
-- **Example:** `Allele Frequency Evidence`, `Mutant Phenotype Evidence`
+- **Subtypes:** An extensible set of subclasses that are defined largely on the type of data comprising the Evidence Line (e.g. `Allele Frequency Evidence`), or the methodology employed in generating this data (e.g.`Mutant Phenotype Evidence`).
 
-- **Comments**: 
+- **Example:** Consider the target Assertion that _"Mutations in the human Lepr gene cause Diabetes"_. One Evidence Line supporting this claim is comprised of the Evidence Items from the mouse experiment described [above](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item) - which showed that a mouse Lepr gene mutation led to increased blood glucose levels. This Evidence Line would be separate from an Evidence Line comprised of data from a study demonstrating exposure of human cell lines to an Lepr receptor antagonist caused insulin insensitivity. These two Evidence Lines represent separate, independent arguments supporting the validity of the target Assertion.
+
+- **Comments**:  Implicit in the act of formulating an evidence-based assertion is the cognitive task of organizing pertinent information into distinct arguments for or against the Proposition it puts forth. This level of organization is a key function served by Evidence Lines in a SEPIO model, which enable explicit representation of the way in which information is used as evidence for an Assertion. Specifically, Evidence Lines capture the **discrete arguments** to which individual Evidence Items contribute, and provide an anchor  point for describing the **direction** (does it support or refute), and the **strength** (does it provide weak or strong support) each argument makes. These functions of Evidence Lines support critical [Use Cases] related to computational evaluation of Assertions, which rely on an ability to estimate the quantity, quality, diversity, and concordance of evidence supporting them.
 
 ### Scope and Usage
-
+SEPIO supports the extension of the Evidence Line concept with subtypes by specific communities or applications to meet specific use cases and requirements.  We do however seed SEPIO with evidence types from the Evidence and Conclusion Ontology (ECO) - an established standard used in biomedical, biodiversity, and ecological research communities. ECO terms are modeled as subclasses of SEPIO:Evidence Line, and used to type instances of Evidence Lines in a given SEPIO data model.
   
 A more in depth treatment of `Evidence Lines` in the SEPIO model can be found [here].
+See [here] for a diverse set of examples of how SEPIO Evidence Lines are applied in practice. 
 
 ### Attributes
 Inherits from `Information Content Entity`, and adds the following attributes or constraints:
 
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
-| | | | |
+|_has_supporting_information_ | Evidence Item | 1..m | The individual information entities (Evidence Items) that support the argument the Evidence Line represents. |
+|_has_supporting_activity_ | Planned Process | 1..m  |  Activities (studies, assays, computatiton, curation) that generated Evidence Items that comprise the Evidence Line |
+|_has_supporting_reference_ | Document | 0..m | Citable documents (e.g. journal articles, reports) that describe Evidence Items that comprise the Evidence Line. |
+| _evidence_has_strength_ | Value Set | 0..1  | A qualitative value assigned to an Evidence Line that indicates how strongly it supports or refutes the Proposition made by the target Assertion. Different data sources often create their own enumerations or value sets to capture this concept - e.g. The [ACMG guidelines] for variant pathogenicity interpretations uses terms like 'Very Strong', 'Strong', 'Moderate', and 'Supporting'.
+| _evidence_strength_assessed_by_ | Agent  |  0..m  | An Agent who determines the assereted strength of the Evidence Line. |
+| _date_evidence_strength_assessed_ | xsd:dateTime |  0..1  | The data and time on which the asserted strength of the Evidence Line was assessed. |
 
 
 
@@ -161,5 +167,6 @@ As noted above, Assertions can serve as 'evidence Items' that support other asse
 ## Terms: 
 - 'SEPIO model' refers to instance data that uses SEPIO to describe E/P metadata about an Assertion
 
-
+## Miscellaneous
+The phrase "validity of an assertion" is often used as shorthand way of saying "validity of a proposition out for in an assertion"
 
