@@ -14,22 +14,16 @@
 -------------------
 # 1. Core Model Diagram
 
-![wiki](https://cloud.githubusercontent.com/assets/5184212/26815931/03b5bda8-4a44-11e7-8659-ad55b4f9321c.jpg)
+![wiki_006](https://user-images.githubusercontent.com/5184212/26856988-5071a9fc-4adc-11e7-98fd-5d83b9117789.jpg)
 
-**Figure 1:** High-Level diagram highlighting core concepts and relationships in the SEPIO model.  Examples are shown to the right. Brief definitions are given below.
-1. **Assertion**: a statement of purported truth made by a particular agent on a particular occasion.
-2. **Evidence Item**: information used to evaluate the validity of a proposition put forth by an assertion.
-3. **Evidence Line**:  a set of one or more Evidence Items interpreted together to provide one independent and meaningful argument for a proposition.
-4. **Activity**: A process occurring over time that acts upon or with entities.
-5. **Agent**:
-6. **Proposition**:
+**Figure 1:** Diagram highlighting core concepts and relationships in the SEPIO model.  Definitions and examples are shown to the right. 
 
 <sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity) | [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#proposition) </sub>
 
 ------------------
 # 2. Entities and Attributes
 
-## `Information Content Entity`
+# `Information Content Entity`
 
 - **Definition:** An `Information Content Entity (ICE)` is an entity that is about something. ICEs are abstract (non-physical) entities that represent the _information encoded in_ physical artifacts such as photographs, books, or digital storage medium (as opposed to the physical pattern or medium itself).
   
@@ -70,7 +64,7 @@ Listed below are attributes that apply generally to any type of ICE. These are i
 
 -------------------
 
-## `Assertion`
+# `Assertion`
 
 - **Definition:** An `Assertion`, aka a `Claim`, is a statement of purported truth, as made by a particular agent on a particular occasion.
   
@@ -109,7 +103,7 @@ Assertion inherits from Information Content Entity, and adds the following attri
 <sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity) | [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#proposition) </sub>
 
 ----------------------------
-## `Evidence Item`
+# `Evidence Item`
 
 - **Definition:**  An `Evidence Item` is any `Information Content Entity` that is used to evaluate the validity of a `Proposition` put forth by an `Assertion` (i.e. an ICE that plays an `Evidence Role`). 
   
@@ -141,7 +135,7 @@ Evidence Item inherits from Information Content Entity, and adds the following a
 
 --------------------------
 
-## `Evidence Line`
+# `Evidence Line`
 
 - **Definition:** Three proposals: 
 1. As a Collection 
@@ -183,7 +177,7 @@ Evidence Line inherits from Information Content Entity, and adds the following a
 
 --------------------------
 
-## `Activity`
+# `Activity`
 
 - **Definition:** A process occurring over time that acts upon or with entities. Activities can generate, modify, evaluate, or destroy entities, including Assertions, Evidence Lines, and Evidence Items.
   
@@ -207,14 +201,14 @@ While users are free to enhance this with other models to meet their specific ne
 | _date_of_activity_ | xsd:dateTime | 1..1 | The date the activity was performed. If Activity spanned multiple days, it is common to record the end date, or use date_ended and date_started properties. |
 | _has_input_ |  Material Entity or Information Content Entity | 1..m | An entity that is present as input at the beginning of an Activity. |
 | _has_output_ | Information Content Entity | 1..m | An entity output from the activity - given scope of SEPIO this will always be an ICE. |
-| _has_part | Activity | 0..m | A smaller task or process that is part of some larger Activity, e.g. a particular Assay or data processing task performed in a Research Study. |
+| _has_part_ | Activity | 0..m | A smaller task or process that is part of some larger Activity, e.g. a particular Assay or data processing task performed in a Research Study. |
 
 
 <sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity) | [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#proposition) </sub>
 
 --------------------------
 
-## `Agent`
+# `Agent`
 
 - **Definition:** 
   
@@ -241,9 +235,9 @@ While users are free to enhance this with other models to meet their specific ne
 
 --------------------------
 
-## `Contribution`
+# `Contribution`
 
-- **Definition:** The part played by a particular agent in the creation, modification, assessment, or descruction of an artifact.
+- **Definition:** The part played by a particular Agent in the creation, modification, assessment, or destruction of an artifact.
   
 - **Supertypes:** Activity
 
@@ -262,18 +256,16 @@ A more in depth treatment of `Contribution` objects in the SEPIO model can be fo
 
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
-
 | _has_agent_ | Agent | 1..1 | The Agent making the Contribution. |
 | _date_of_contribution_ | xsd:dateTime | 1..1 | The date the Contribution was made. |
 | _realizes_  | Agent Role | 1..m | A role realized in the act of contributing, indicating a specific type of contribution made (e.g. Creator, Validator, Curator). | 
-| _performed_on_behalf_of| Agent | 0..m | A separate Agent, typically an organization, on whose behalf an agent makes a Contribution. |
+| _performed_on_behalf_of_ | Agent | 0..m | A separate Agent, typically an organization, on whose behalf an Agent makes a Contribution. |
  
-
 <sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity) | [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#proposition) </sub>
 
 --------------------------
 
-## `Proposition`
+# `Proposition`
 
 - **Definition:** A `Proposition` is an abstract entity representing the sharable meaning expressed in a particular `Assertion`.
   
