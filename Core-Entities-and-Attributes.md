@@ -16,7 +16,8 @@
 
 ![wiki_007](https://user-images.githubusercontent.com/5184212/26857155-77dee850-4add-11e7-985a-ed9977bf243f.jpg)
 
-**Figure 1:** Diagram highlighting core concepts and relationships in the SEPIO model.  Definitions and examples are shown to the right. 
+**Figure 1:** Diagram highlighting core concepts and relationships in the SEPIO model.  
+Definitions and examples are shown to the right. 
 
 <sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#information-content-entity) | [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#assertion) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#evidence-line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Core-Entities-and-Attributes#proposition) </sub>
 
