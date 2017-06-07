@@ -14,7 +14,7 @@
 -------------------
 # 1. Core Model Diagram
 
-![wiki_006](https://user-images.githubusercontent.com/5184212/26856988-5071a9fc-4adc-11e7-98fd-5d83b9117789.jpg)
+![wiki_007](https://user-images.githubusercontent.com/5184212/26857155-77dee850-4add-11e7-985a-ed9977bf243f.jpg)
 
 **Figure 1:** Diagram highlighting core concepts and relationships in the SEPIO model.  Definitions and examples are shown to the right. 
 
