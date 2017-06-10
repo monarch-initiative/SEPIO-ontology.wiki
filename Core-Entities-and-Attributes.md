@@ -139,10 +139,11 @@ Evidence Item inherits from Information Content Entity, and adds the following a
 # `Evidence Line`
 
 - **Definition:** Three proposals: 
-1. As a Collection 
+1. As a Collection of Evidence Items
     - An `Evidence Line` represents a set of one or more `Evidence Items` interpreted together to provide one independent and meaningful argument for evaluating the validity of the `Proposition` put forth in an `Assertion`.
     - An `Evidence Line` represents a grouping of `Evidence Items` evaluated together to make an independent argument for or against the `Proposition` put forth in an `Assertion`
 2. As an Argument
+    - An independent, evidence-based argument about the validity of a particular `Proposition`.
     - An `Evidence Line` represents an independent and meaningful argument for or against the `Proposition` put forth in an `Assertion`
 3. As a Relationship
     - An `Evidence Line` describes a relationship between a set of one or more `Evidence Items` and a `Proposition` or  `Assertion`, wherein the `Evidence Items` are interpreted together as one independent and meaningful argument for evaluating the `Proposition` put forth in an `Assertion`
