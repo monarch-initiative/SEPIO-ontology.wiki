@@ -5,7 +5,7 @@
 * [SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Framework)
 * [Community Collaborations and Use](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Community-Collaborations-and-Use)
 
-**Concept Pages**
+### Concept Pages
 * Information (ICE)
 * Assertion
 * Proposition
@@ -16,6 +16,6 @@
 * Contribution
 * Statements
 
-**Data Examples**
+### Data Examples
 
-**Implementation Guides**
+### Implementation Guides
