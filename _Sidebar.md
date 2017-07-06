@@ -24,4 +24,7 @@
 5. ClinGen Variant Interpretations
 6. A publication
 
-### Implementation Guides
+### Implementation Notes
+1. General Implementation Guide
+2. Formats and Syntax 
+3. Modeling 'Statement' Semantics
