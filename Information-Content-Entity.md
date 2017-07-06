@@ -28,13 +28,13 @@ Listed below are attributes that apply generally to any type of ICE. These are i
 
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
-| _description_  | xsd:string | 0..m  | <sub> A free-text description of an entity.</sub> | 
-| _date_ | xsd:dateTime | 1..1 | <sub> A date associated with an event in the life-cycle of an entity (from Dublin Core)</sub>|
-| _is_about_ | Entity | 1..m  |<sub> An entity that the ICE is about (describes, denotes, mentions, specifies, etc). </sub> |
-| _has_contributor_ | Agent | 1..m |<sub> An Agent that contributes to the creation, modification, or evaluation of an entity. SEPIO defines sub-properties for these and other specific forms of contribution.</sub> |
-| _is_output_of_ | Planned Process | 1..1  |<sub> An activity that generated an entity. </sub>|
-| _is_specified_by_  |  Directive Information Entity |  0..m |<sub> A method (e.g. protocol, recipe, guideline) that specifies how an ICE such as an Assertion or Data Item is generated.</sub> |
-| _source_  | Information Content Entity | 0..m  |<sub> An information resource from which an entity is derived, in whole or in part (from Dublin Core).</sub> | 
-| _qualified_contribution_ | Contribution | 0..m  | <sub> This property reifies the _has_contributor_ relation as a `Contribution` object to allow recording of additional information and context (e.g. a role played by the Agent, or organization on behalf of which the contribution was made). It is analogous to the concept of a [qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) in the PROV model.</sub>|
+| _description_  | xsd:string | 0..m  | A free-text description of an entity. | 
+| _date_ | xsd:dateTime | 1..1 | A date associated with an event in the life-cycle of an entity (from Dublin Core) |
+| _is_about_ | Entity | 1..m  | An entity that the ICE is about (describes, denotes, mentions, specifies, etc). |
+| _has_contributor_ | Agent | 1..m | An Agent that contributes to the creation, modification, or evaluation of an entity. SEPIO defines sub-properties for these and other specific forms of contribution. |
+| _is_output_of_ | Planned Process | 1..1  | An activity that generated an entity. |
+| _is_specified_by_  |  Directive Information Entity |  0..m |  A method (e.g. protocol, recipe, guideline) that specifies how an ICE such as an Assertion or Data Item is generated. |
+| _source_  | Information Content Entity | 0..m  | An information resource from which an entity is derived, in whole or in part (from Dublin Core). | 
+| _qualified_contribution_ | Contribution | 0..m  | This property reifies the _has_contributor_ relation to allow recording of additional context (e.g. a role played by the Agent, or organization on behalf of which the contribution was made). It is analogous to a [qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) in PROV-O. |
    
 <sub> **Jump to:** [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Proposition) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Contribution) [**Statement**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Statements)</sub>
