@@ -17,7 +17,7 @@ An Assertion is the root entity in most SEPIO models<sup>*</sup>, which serve to
 <sup> * _SEPIO also supports models rooted at Propositions, which aggregate evidence across all Assertions that express the same Proposition (or directly contradicting Propositions). This gives a picture of the total evidence that exists for or against a particular Proposition, as opposed to all evidence used by one of many Assertions that put it forth. See [here] for more._</sup>
 
 ## Assertions in the SEPIO Model 
-Core terms and relationships in the SEPIO model, with Assertions outlined in red. The red asterisk indicates that Assertions can serve as Evidence Items, as described above.
+Core terms and relationships in the SEPIO model, with Assertion outlined in red. The red asterisk indicates that Assertions can also serve as Evidence Items interpreted to support or refute a primary upstream Assertion, as described above.
 ![sepio core_assertion](https://user-images.githubusercontent.com/5184212/27909101-f1c05a7c-6203-11e7-8ff2-3ba2a67005f4.jpg)
 
 
