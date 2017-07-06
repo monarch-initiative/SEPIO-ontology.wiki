@@ -1,4 +1,4 @@
-**Definition:** An `Assertion`, aka a `Claim`, is a statement of purported truth, as made by a particular agent on a particular occasion.
+**Definition:** An Assertion, aka a Claim, is a statement of purported truth, as made by a particular agent on a particular occasion.
   
 **Supertypes:** `Information Content Entity`
 
