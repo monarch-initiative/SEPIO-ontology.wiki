@@ -1,4 +1,3 @@
-
 **Definition:** An `Information Content Entity (ICE)` is an entity that is about something. ICEs are abstract (non-physical) entities that represent the _information encoded in_ physical artifacts such as photographs, books, or digital storage medium (as opposed to the physical pattern or medium itself).
   
 **Supertypes:** `Entity` > `Generically Dependent Continuant` 
@@ -19,6 +18,10 @@
   
 ## Scope and Usage
 Most of the core SEPIO concepts are subtypes of Information Content Entity (e.g. Assertions, Evidence Lines, Evidence Items). It is therefore important to understand how ICE instances are identified and distinguished in the practice of creating data. Notably, any type of ICE can serve as evidence that support or refute an Assertion. A more in depth treatment of key ICE subtypes in the SEPIO model can be found in this Wiki.
+
+## ICEs in the SEPIO Model 
+Core terms and relationships in the SEPIO model, with ICE subtypes outlined in blue.
+![sepio core](https://user-images.githubusercontent.com/5184212/27908727-21cbd07c-6202-11e7-8411-3e2901937e1b.jpg)
 
 ## Attributes
 Listed below are attributes that apply generally to any type of ICE. These are inherited by all ICE subtypes defined in SEPIO, including the core concepts of an `Assertion`, `Evidence Line`, and `Evidence Item`.
