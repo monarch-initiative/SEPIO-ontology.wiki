@@ -22,8 +22,8 @@
 5. ClinGen Variant Interpretations
 6. Panepinto et al. 2002
 
-### Implementation Notes
+### Implementation
 1. Formats and Syntax 
 2. Modeling Guide
-3. Structured 'Statement' Semantics
-4. SEPIO 'Profiles'
+3. Structuring Statement Semantics
+4. SEPIO Profiles
