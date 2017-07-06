@@ -1,7 +1,7 @@
-![sepio core_proposition_002](https://user-images.githubusercontent.com/5184212/27935087-bfa37dee-625d-11e7-9ef9-6996d9e2abda.jpg)
-
 **Definition:** An abstract entity representing the sharable meaning expressed in a particular Assertion.
   
+![sepio core_proposition_002](https://user-images.githubusercontent.com/5184212/27935087-bfa37dee-625d-11e7-9ef9-6996d9e2abda.jpg)
+ 
 **Supertype(s):** `Entity`
 
 **Subtypes:** `Association` 
