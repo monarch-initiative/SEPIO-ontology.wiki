@@ -1,21 +1,21 @@
-## Information Content Entity (ICE)
-- **Definition:** An `Information Content Entity (ICE)` is an entity that is about something. ICEs are abstract (non-physical) entities that represent the _information encoded in_ physical artifacts such as photographs, books, or digital storage medium (as opposed to the physical pattern or medium itself).
+
+**Definition:** An `Information Content Entity (ICE)` is an entity that is about something. ICEs are abstract (non-physical) entities that represent the _information encoded in_ physical artifacts such as photographs, books, or digital storage medium (as opposed to the physical pattern or medium itself).
   
-- **Supertypes:** `Entity` > `Generically Dependent Continuant` 
+**Supertypes:** `Entity` > `Generically Dependent Continuant` 
   
-- **Subtypes:**  examples include `Assertion`, `Assertion Method`,  `Evidence Line`, `Evidence Item`, `Data Item`,  `Study Finding`, `Journal Article`, `Book`, `Protocol`, `Figure`, `Data Set`
+**Subtypes:**  examples include `Assertion`, `Assertion Method`,  `Evidence Line`, `Evidence Item`, `Data Item`,  `Study Finding`, `Journal Article`, `Book`, `Protocol`, `Figure`, `Data Set`
   
-- **Examples:** 
-    - A _**'548.5 mg/dl' data item**_ measuring blood glucose in mutant mice.  
-    - A _**glucose measurement protocol**_ that describes how the measurement was taken. 
-    - A _**1.3951e-24 p-value statistic**_ indicating a significant difference from wild-type mice.  
-    - An _**assertion**_ that _"Lpr1 leptin receptor mutations cause increased blood glucose levels"_. 
-    - A _**journal article**_ that publishes this Assertion.
-    - A _**figure**_ or _**table**_ from this publication that describe the relevant data.  
-    - A _**text-mining algorithm**_ that mines the literature to identify and extract this claim.
-    - The _**MGI database**_ (Mouse Genome Informatics) that stores the claim as a structured gene-phenotype annotation.
+**Examples:** 
+- A _**'548.5 mg/dl' data item**_ measuring blood glucose in mutant mice.  
+- A _**glucose measurement protocol**_ that describes how the measurement was taken. 
+- A _**1.3951e-24 p-value statistic**_ indicating a significant difference from wild-type mice.  
+- An _**assertion**_ that _"Lpr1 leptin receptor mutations cause increased blood glucose levels"_. 
+- A _**journal article**_ that publishes this Assertion.
+- A _**figure**_ or _**table**_ from this publication that describe the relevant data.  
+- A _**text-mining algorithm**_ that mines the literature to identify and extract this claim.
+- The _**MGI database**_ (Mouse Genome Informatics) that stores the claim as a structured gene-phenotype annotation.
    
-- **Description**: ICEs are abstract entities that convey information about things in the real world. A single ICE instance can be encoded simultaneously in many physical or digital mediums and formats. For example, only one instance of the first edition of "War and Peace" exists at the ICE level, representing abstract information this work conveys.  But many instances of "War and Peace" exist at the level of their concretization and materialization in specific formats and mediums - e.g. encodings in different languages, that get materialized in manifold printed books or digital devices. A deeper account of ICEs as treated by the Basic Formal Ontology (BFO) and Information Artifact Ontology (IAO) can be found [here](http://ontology.buffalo.edu/smith/ppt/IAO/IAO-and-BFO-Oct-2013.pptx).
+**Description**: ICEs are abstract entities that convey information about things in the real world. A single ICE instance can be encoded simultaneously in many physical or digital mediums and formats. For example, only one instance of the first edition of "War and Peace" exists at the ICE level, representing abstract information this work conveys.  But many instances of "War and Peace" exist at the level of their concretization and materialization in specific formats and mediums - e.g. encodings in different languages, that get materialized in manifold printed books or digital devices. A deeper account of ICEs as treated by the Basic Formal Ontology (BFO) and Information Artifact Ontology (IAO) can be found [here](http://ontology.buffalo.edu/smith/ppt/IAO/IAO-and-BFO-Oct-2013.pptx).
  
 ## Scope and Usage
 Most of the core SEPIO concepts are subtypes of Information Content Entity (e.g. Assertions, Evidence Lines, Evidence Items). It is therefore important to understand how ICE instances are identified and distinguished in the practice of creating data. Notably, any type of ICE can serve as evidence that support or refute an Assertion. A more in depth treatment of key ICE subtypes in the SEPIO model can be found in this Wiki.
