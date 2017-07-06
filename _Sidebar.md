@@ -14,7 +14,7 @@
 6. [Activity](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Activity)
 7. [Agent](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Agent)
 8. [Contribution](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Contribution)
-* [Statements](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Statements)
+9. [Statements](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Statements)
 
 ### Data Examples
 1. ZFIN
