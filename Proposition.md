@@ -1,12 +1,14 @@
 ![sepio core_proposition_003](https://user-images.githubusercontent.com/5184212/27935202-6b97978e-625e-11e7-98e3-76d5e209b3b1.jpg)
 
+![sepio core_proposition_002](https://user-images.githubusercontent.com/5184212/27935087-bfa37dee-625d-11e7-9ef9-6996d9e2abda.jpg)
+
 **Definition:** An abstract entity representing the sharable meaning expressed in a particular Assertion.
   
 **Supertype(s):** `Entity`
 
 **Subtypes:** `Association` 
 
-**Description**: Propositions are sharable statements of purported truth. They are are abstract entities that, like numbers, are independent of space and time.  They represent the core fact or meaning that is put forth as true in an Assertion.  They are 'sharable' in that the same Proposition can be expressed in separate Assertions made by different Agents, on different occasions. As truth bearers, Propositions are either true or false. 
+**Description**: Propositions are sharable statements of purported truth. They are abstract entities that, like numbers, are independent of space and time.  They represent the core fact or meaning that is put forth as true in an Assertion.  They are 'sharable' in that the same Proposition can be expressed in separate Assertions made by different Agents, on different occasions. As truth bearers, Propositions are either true or false. 
 
 **Example:** The single Proposition that _"Lepr leptin receptor inactivation contributes to diabetes"_  
 (which can be put forth in separate Assertions made by different Agents)
