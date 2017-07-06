@@ -1,5 +1,3 @@
-![sepio core_proposition_003](https://user-images.githubusercontent.com/5184212/27935202-6b97978e-625e-11e7-98e3-76d5e209b3b1.jpg)
-
 ![sepio core_proposition_002](https://user-images.githubusercontent.com/5184212/27935087-bfa37dee-625d-11e7-9ef9-6996d9e2abda.jpg)
 
 **Definition:** An abstract entity representing the sharable meaning expressed in a particular Assertion.
