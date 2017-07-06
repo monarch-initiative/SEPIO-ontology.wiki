@@ -33,7 +33,7 @@ Assertion inherits from Information Content Entity, and adds the following attri
 |  _asserts_  | Proposition  | 1..1  | The Proposition that is put forth as true by the Assertion. |   
 | _assertion_validated_by_   | Agent  | 0..m  | An Agent who validates the quality of an Assertion.  Validation is common practice in many assertion pipelines, e.g. clinical variant interpretation performed by ClinGen or CIViC. |   
 | _date_validated_  | xsd:dateTime   | 0..m  | The date and time at which the Assertion is validated as meeting a defined standard of quality or rigor. |   
-| _assertion_confidence_level_  | Value Set  |  0..1 | A **qualitative** value assigned to an Assertion that indicates the degree of confidence that the Proposition it puts forth is true. Different data sources often create their own enumerations or value sets to capture this concept - e.g. [CIViC 'trust ratings'](https://civic.genome.wustl.edu/help/evidence/trust-ratings) are based on a 5-star scale. |   
+| _assertion_confidence_level_  | Value Set  |  0..1 | A **qualitative** value assigned to an Assertion that indicates the degree of confidence that the Proposition it puts forth is true. e.g. [CIViC 'trust ratings'](https://civic.genome.wustl.edu/help/evidence/trust-ratings) assign confidence levels based on a 5-star scale. |   
 | _assertion_confidence_score_  |  integer or float |  0..1 | A **quantitative** value that is calculated as an indicator of the degree of confidence that the Proposition put forth by an Assertion is true.|   
 | _has_evidence_from_source_ | Publication | 0..m  | A shortcut relation used to directly link an Assertion to a resource (e.g. a Publication) that describes evidence used to evaluate its validity. |
 
