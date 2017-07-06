@@ -44,3 +44,8 @@ The propositional semantics of a given Assertion (i.e. what is asserted) can be 
 For RDF-based implementations, SEPIO supports established 'reification' vocabularies such as [OBAN](link) that capture Assertion semantics at the level of the Proposition it puts forth. . . 
 
 TO DO - describe RDF modeling of Assertion and proposition semantics . . . 
+
+
+--------------------
+
+<sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Information-Content-Entity) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Proposition) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Contribution) [**Statement**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Statements)</sub>
