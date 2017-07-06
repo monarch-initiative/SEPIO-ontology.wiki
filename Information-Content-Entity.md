@@ -28,7 +28,7 @@ Listed below are attributes that apply generally to any type of ICE. These are i
 
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
-| _description_  | xsd:string | 0..m  | A free-text description of an entity. | 
+| _description_  | xsd:string | 0..m  | <sub> A free-text description of an entity.</sub> | 
 | _date_ | xsd:dateTime | 1..1 | A date associated with an event in the life-cycle of an entity (from Dublin Core)
 | _is_about_ | Entity | 1..m  | An entity that the ICE is about (describes, denotes, mentions, specifies, etc). |
 | _has_contributor_ | Agent | 1..m | An Agent that contributes to the creation, modification, or evaluation of an entity. SEPIO defines sub-properties for these and other specific forms of contribution.
