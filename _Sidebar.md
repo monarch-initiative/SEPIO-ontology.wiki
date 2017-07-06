@@ -1,9 +1,9 @@
 ### Wiki
-* [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
-* [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
-* [Use Cases and Requirements](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases-and-Requirements)
-* [SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Framework)
-* [Community Collaborations and Use](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Community-Collaborations-and-Use)
+1. [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
+2. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
+3. [Use Cases and Requirements](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases-and-Requirements)
+4. [SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Framework)
+5. [Community Collaborations and Use](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Community-Collaborations-and-Use)
 
 ### Concept Pages
 * [Information Content Entity](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Information-Content-Entity)
