@@ -1,9 +1,7 @@
 ### Wiki
 1. [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
 2. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
-3. [Use Cases and Requirements](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases-and-Requirements)
-4. [SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Framework)
-5. [Community Collaborations and Use](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Community-Collaborations-and-Use)
+3. [Community Collaborations and Use](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Community-Collaborations-and-Use)
 
 ### Concept Pages
 1. [Information Content Entity](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Information-Content-Entity)
@@ -22,9 +20,10 @@
 3. ClinVar
 4. CIViC
 5. ClinGen Variant Interpretations
-6. Panepinto et al. 2002 (PMID:12135576)
+6. Panepinto et al. 2002
 
 ### Implementation Notes
-1. General Implementation Guide
-2. Formats and Syntax 
-3. Modeling 'Statement' Semantics
+1. Formats and Syntax 
+2. Modeling Guide
+3. Structured 'Statement' Semantics
+4. SEPIO 'Profiles'
