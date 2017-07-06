@@ -2,20 +2,20 @@
   
 **Supertypes:** `Information Content Entity`
 
-**Subtypes:** examples include `Annotation`, `Hypothesis`, and various domain-specific subtypes, e.g. `Diagnosis` (an  Assertion about a disorder borne by a patient), and `Variant Interpretation` (an Assertion about the pathogenicity of a genetic variant for a particular disease).
+**Subtypes:** `Annotation`, `Hypothesis`, `Diagnosis`, `Variant Interpretation`, ...
  
-**Description**: As abstract informational entities, the general considerations described above for identifying and distinguishing ICE instances apply. In addition, the identity of a particular Assertion is dependent upon (1) what it claims (ie. the Proposition it puts forth as being true), (2) the agent asserting it, and (3) the occasion on which the Assertion is made. Many agents can make Assertions expressing belief in the same Proposition - e.g. Dr. Smith's Assertion that _"Lpr1 mutations cause increased blood glucose levels"_ is a separate instance from Dr. Jones' Assertion of the same underlying Proposition, which may be based on identical, overlapping, or entirely different evidence. Likewise, a single Agent can make more than one Assertion of belief in the same Proposition on different occasions - e.g. Dr. Smith may make a separate Assertion of this Proposition at a later date, based on additional findings. As noted above, a clear and precise understanding of how instances of ICEs such as Assertions are identified and distinguished is critical when modeling real data using SEPIO.
+**Description**: The identity of a particular Assertion is dependent upon (1) what it claims (ie. the Proposition it puts forth as being true), (2) the Agent asserting it, and (3) the occasion on which the Assertion is made. Many Agents can make Assertions expressing belief in the same Proposition - e.g. Dr. Smith's Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_ is a separate instance from Dr. Jones' Assertion of the same underlying Proposition, which may be based on identical, overlapping, or entirely different evidence. Likewise, a single Agent can make more than one Assertion of belief in the same Proposition on different occasions - e.g. Dr. Smith may make a separate Assertion of this Proposition at a later date, based on new evidence. 
   
 **Examples:**   
-    - Dr. Smith's Assertion that _"Lpr1 gene inactivation causes increased blood glucose levels"_.   
-    - Dr. Jones' Assertion that _"Lpr1 gene inactivation causes increased blood glucose levels"_.  
-    - Dr. Stanley's Assertion that _"Lpr1 gene inactivation causes decreased blood glucose levels"_.  
+- Dr. Smith's Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_.   
+- Dr. Jones' Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_.  
+- Dr. Stanley's Assertion that _"Lepr leptin receptor inactivation **does not** contribute to diabetes"_.  
   
 ## Scope and Usage
-Assertions can serve two functions in a SEPIO evidence graph (Figure 1). First, they anchor all graphs as the root entity whose evidence and provenance is described. Second, in some cases a separate Assertion can appear downstream in the graph, where it serves as evidence for this root Assertion. Informally, we refer to the former as the **'target'** Assertion, and the latter as a **'supporting'** Assertion. Notably, if the evidence for the downstream Assertion is described in a given SEPIO model, it plays dual functions as 'supporting' an upstream Assertion, and a 'target' for evidence captured downstream in the graph. In this way chains of Assertions can be created, linked by `Evidence Lines` that describe how one is used as evidence for another (see below). For an example of this, see the model of Clinical Variant Interpretations in an ACMG Guideline-based workflow, [here].
-  
+An Assertion is the root entity in most SEPIO models*, which serve to describe the provenance of the Assertion and the evidence and reasoning supporting it. However, an Assertion can also serve as an Evidence Item for some upstream Assertion in the model. These are informally referred to as 'prior Assertions'. A key feature of the SEPIO model is that it can be extended arbitrarily many times to support the description of the provenance and evidence of such prior Assertions. In this way chains of Assertions can be created, linked by `Evidence Lines` that describe how one is used as evidence for another. For an example, see the two-tiered ClinGen/ACMG Variant Interpretation example [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation).
+    
 ## Assertions in the SEPIO Model 
-Core terms and relationships in the SEPIO model, with Assertions outlined in blue. Asterisk indicates that Assertions can serve as Evidence Items as well.
+Core terms and relationships in the SEPIO model, with Assertions outlined in red. The red asterisk indicates that Assertions can serve as Evidence Items, as described above.
 ![sepio core_assertion](https://user-images.githubusercontent.com/5184212/27909101-f1c05a7c-6203-11e7-8ff2-3ba2a67005f4.jpg)
 
 
@@ -34,3 +34,11 @@ Assertion inherits from Information Content Entity, and adds the following attri
 | _assertion_confidence_level_  | Value Set  |  0..1 | A qualitative value assigned to an Assertion that indicates the degree of confidence that the Proposition it puts forth is true. Different data sources often create their own enumerations or value sets to capture this concept - e.g. [CIViC 'trust ratings](https://civic.genome.wustl.edu/help/evidence/trust-ratings)' are based on a 5-star scale. |   
 | _assertion_confidence_score_  |  integer or float |  0..1 | A quantitative value that is calculated as an indicator of the degree of confidence that the Proposition put forth by an Assertion is true. Same intent as assertion_confidence_level, but used for quantitative numerical values. |   
 | _has_evidence_from_source_ | Publication | 0..m  | A shortcut relation used to directly link an Assertion to a Publication that describes evidence used  to evaluate its validity. |
+
+
+## Additional Notes
+The propositional semantics of a given Assertion (i.e. what is asserted) can be captured informally in a free text description hanging from the Assertion itself, or more formally by hanging structured metadata from the Assertion itself to approximate its intended meaning. For example, Variant Interpretations captured in the ClinGen data source are Assertions about the pathogenicity of a genetic variant for a particular disease, whose meaning is approximated using designated properties that link these Assertion to structured representations of their relevant variant, disease, and pathogenicity call. 
+  
+For RDF-based implementations, SEPIO supports established 'reification' vocabularies such as [OBAN](link) that capture Assertion semantics at the level of the Proposition it puts forth. . . 
+
+TO DO - describe RDF modeling of Assertion and proposition semantics . . . 
