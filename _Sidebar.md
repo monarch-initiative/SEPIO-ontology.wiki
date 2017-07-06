@@ -22,7 +22,7 @@
 3. ClinVar
 4. CIViC
 5. ClinGen Variant Interpretations
-6. A publication
+6. Panepinto et al. 2002 (PMID:12135576)
 
 ### Implementation Notes
 1. General Implementation Guide
