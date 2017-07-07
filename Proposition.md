@@ -2,14 +2,14 @@
   
 **Definition:** An abstract entity representing the sharable meaning expressed in a particular Assertion. 
   
-**Supertype(s):** `Entity`
-
-**Subtypes:** `Association`
-
 **Description**: Propositions are sharable statements of purported truth. They are abstract entities that, like numbers, are independent of space and time.  They represent the core fact or meaning that is put forth as true in an Assertion.  They are 'sharable' in that the same Proposition can be expressed in separate Assertions made by different Agents, on different occasions. As truth bearers, Propositions are either true or false. 
 
 **Example:** The single Proposition that _"Lepr leptin receptor inactivation contributes to diabetes"_  
 (which can be put forth in separate Assertions made by different Agents)
+  
+**Supertype(s):** `Entity`
+
+**Subtypes:** `Association`
   
 ## Scope and Usage
 SEPIO supports description of evidence and provenance information at the level of Assertions or Propositions.  Assertion-level models separately describe the provenance of individual Assertions, including the lines of evidence used by each. Many SEPIO implementations are at this level, where there is no need to explicitly represent Propositions. Proposition-level models describe the total evidence that exists across all Assertions that Propositions level - providing views that coalesce all evidence relevant to particular Proposition, across all Assertions that accept or reject its validity. The SEPIO Framework will offer automated support for post-processing Assertion-level data to aggregate evidence information at the Propositions level - so Assertion-level data can be automatically transformed into Proposition level view that presents all relevant supporting or disputing evidence. For more on this topic, see [here].
