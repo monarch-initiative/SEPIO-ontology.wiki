@@ -1,3 +1,7 @@
+![sepio core_assertion](https://user-images.githubusercontent.com/5184212/27939136-abeb4ca4-6277-11e7-9e28-d99231a9cace.jpg)
+
+<sup> * Red asterisk indicates that Assertions can also serve as Evidence Items when they are interpreted as evidence supporting or refuting an 'upstream' Assertion. See further discussion below.</sup>
+  
 **Definition:** A statement of purported truth, as made by a particular agent on a particular occasion. Also known as a 'Claim'.
  
 **Description**: The identity of a particular Assertion is dependent upon (1) what it claims (ie. the Proposition it puts forth as being true), (2) the Agent asserting it, and (3) the occasion on which the Assertion is made. Many Agents can make Assertions expressing belief in the same Proposition - e.g. Dr. Smith's Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_ is a separate instance from Dr. Jones' Assertion of the same underlying Proposition, which may be based on identical, overlapping, or entirely different evidence. Likewise, a single Agent can make more than one Assertion of belief in the same Proposition on different occasions - e.g. Dr. Smith may make a separate Assertion of this Proposition at a later date, based on new evidence. 
@@ -15,11 +19,6 @@
 An Assertion is the root entity in most SEPIO models<sup>*</sup>, which serve to describe the provenance of the Assertion and the evidence and reasoning supporting it. However, an Assertion can also serve as an Evidence Item for some upstream Assertion in the model. These are informally referred to as 'prior Assertions'. A key feature of the SEPIO model is that it can be extended arbitrarily many times to support the description of the provenance and evidence of such prior Assertions. In this way chains of Assertions can be created, linked by Evidence Lines that describe how one is used as evidence for another. For an example, see the two-tiered ClinGen/ACMG Variant Interpretation example [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation).
     
 <sup> * _SEPIO also supports models rooted at Propositions, which aggregate evidence across all Assertions that express the same Proposition (or directly contradicting Propositions). This gives a picture of the total evidence that exists for or against a particular Proposition, as opposed to all evidence used by one of many Assertions that put it forth. See [here] for more._</sup>
-
-## Assertions in the SEPIO Model 
-Core terms and relationships in the SEPIO model, with Assertion outlined in red. The red asterisk indicates that Assertions can also serve as Evidence Items interpreted to support or refute a primary upstream Assertion, as described above.
-![sepio core_assertion](https://user-images.githubusercontent.com/5184212/27909101-f1c05a7c-6203-11e7-8ff2-3ba2a67005f4.jpg)
-
 
 ## Attributes
 Assertion inherits from Information Content Entity, and adds the following attributes or constraints:
@@ -43,7 +42,8 @@ The propositional semantics of a given Assertion (i.e. what is asserted) can be 
   
 For RDF-based implementations, SEPIO supports established 'reification' vocabularies such as [OBAN](link) that capture Assertion semantics at the level of the Proposition it puts forth. . . 
 
-TO DO - describe RDF modeling of Assertion and proposition semantics . . . 
+**TO DO:** 
+- describe RDF modeling of Assertion and proposition semantics . . . 
 
 
 --------------------
