@@ -1,6 +1,4 @@
-![sepio core_assertion](https://user-images.githubusercontent.com/5184212/27939136-abeb4ca4-6277-11e7-9e28-d99231a9cace.jpg)
-
-<sup> * Red asterisk indicates that Assertions can also serve as Evidence Items when they are interpreted as evidence supporting or refuting an 'upstream' Assertion. See further discussion below.</sup>
+![sepio core_assertion_003](https://user-images.githubusercontent.com/5184212/27939309-c41bf8a4-6278-11e7-8ffb-9125ec71acf6.jpg)
   
 **Definition:** A statement of purported truth, as made by a particular agent on a particular occasion. Also known as a 'Claim'.
  
@@ -13,7 +11,7 @@
   
 **Supertypes:** `Information Content Entity`
 
-**Subtypes:** `Annotation`, `Hypothesis`, `Diagnosis`, `Variant Interpretation`, ...
+**Subtypes:** `Annotation`, `Hypothesis`, `Diagnosis`, `Variant Interpretation`, . . .
   
 ## Scope and Usage
 An Assertion is the root entity in most SEPIO models<sup>*</sup>, which serve to describe the provenance of the Assertion and the evidence and reasoning supporting it. However, an Assertion can also serve as an Evidence Item for some upstream Assertion in the model. These are informally referred to as 'prior Assertions'. A key feature of the SEPIO model is that it can be extended arbitrarily many times to support the description of the provenance and evidence of such prior Assertions. In this way chains of Assertions can be created, linked by Evidence Lines that describe how one is used as evidence for another. For an example, see the two-tiered ClinGen/ACMG Variant Interpretation example [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation).
@@ -43,7 +41,7 @@ The propositional semantics of a given Assertion (i.e. what is asserted) can be 
 For RDF-based implementations, SEPIO supports established 'reification' vocabularies such as [OBAN](link) that capture Assertion semantics at the level of the Proposition it puts forth. . . 
 
 **TO DO:** 
-- describe RDF modeling of Assertion and proposition semantics . . . 
+- describe RDF modeling of Assertion and proposition semantics . . . (coordinate with text on 'Propositions' page)
 
 
 --------------------
