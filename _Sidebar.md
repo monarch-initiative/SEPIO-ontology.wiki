@@ -15,15 +15,15 @@
 9. [Statements](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Statements)
 
 ### Data Examples
-1. ZFIN
-2. IMPC
-3. ClinVar
-4. CIViC
-5. ClinGen Variant Interpretations
-6. Panepinto et al. 2002
+1. [ZFIN G2P Associations]
+2. [IMPC G2P Associations]
+3. [ClinVar Variant Interpretations]
+4. [CIViC Variant Interpretations]
+5. [ClinGen Variant Interpretations]
+6. [Panepinto et al. 2002 Article]
 
 ### Implementation
-1. Formats and Syntax 
-2. Modeling Guide
-3. Structuring Statement Semantics
-4. SEPIO Profiles
+1. [Formats and Syntax]
+2. [Modeling Guide]
+3. [Structuring Statement Semantics]
+4. [SEPIO Profiles]
