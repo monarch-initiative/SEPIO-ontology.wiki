@@ -1,10 +1,10 @@
-![sepio core_proposition_002](https://user-images.githubusercontent.com/5184212/27935087-bfa37dee-625d-11e7-9ef9-6996d9e2abda.jpg)
+![sepio core_proposition_004](https://user-images.githubusercontent.com/5184212/27938745-de74644c-6274-11e7-9f58-70b6d4be7e71.jpg)
   
 **Definition:** An abstract entity representing the sharable meaning expressed in a particular Assertion. 
   
 **Supertype(s):** `Entity`
 
-**Subtypes:** `Association` 
+**Subtypes:** `Association` ([OBAN](https://github.com/EBISPOT/OBAN))
 
 **Description**: Propositions are sharable statements of purported truth. They are abstract entities that, like numbers, are independent of space and time.  They represent the core fact or meaning that is put forth as true in an Assertion.  They are 'sharable' in that the same Proposition can be expressed in separate Assertions made by different Agents, on different occasions. As truth bearers, Propositions are either true or false. 
 
@@ -12,7 +12,7 @@
 (which can be put forth in separate Assertions made by different Agents)
   
 ## Scope and Usage
-Typically,  primary data collection occurs at the level of Assertions - i.e. separately collect metadata about the evidence for individual Assertions, even where there may be many Assertions that put forth the same Proposition. The SEPIO Framework will offer automated support for post-processing Assertion-level data to aggregate evidence information at the Propositions level - providing views that coalesce all evidence relevant to particular Proposition, across all Assertions that accept or reject its validity. For more, see [here].
+SEPIO supports description of evidence and provenance information at the level of Assertions or Propositions.  Assertion-level models separately describe the provenance of individual Assertions, including the lines of evidence used by each.   Proposition-level models describe the total evidence that exists across all Assertions that Propositions level - providing views that coalesce all evidence relevant to particular Proposition, across all Assertions that accept or reject its validity. The SEPIO Framework will offer automated support for post-processing Assertion-level data to aggregate evidence information at the Propositions level - so Assertion-level data can be automatically transformed into Proposition level view that presents all relevant supporting or disputing evidence. For more on this topic, see [here].
 
 ## Attributes
 
