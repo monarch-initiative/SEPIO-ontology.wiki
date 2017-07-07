@@ -17,7 +17,7 @@
 ### Data Examples
 1. [ZFIN G2P Association](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ZFIN-G2P-Association)
 2. [IMPC G2P Association](https://github.com/monarch-initiative/SEPIO-ontology/wiki/IMPC-G2P-Association)
-3. [ClinVar Variant Interpretation]https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinVar-Variant-Interpretation)
+3. [ClinVar Variant Interpretation](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinVar-Variant-Interpretation)
 4. [CIViC Variant Interpretation](https://github.com/monarch-initiative/SEPIO-ontology/wiki/CIViC-Variant-Interpretation)
 5. [ClinGen Variant Interpretation](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation)
 6. [Panepinto et al. Publication](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Panepinto-et-al.-Publication)
