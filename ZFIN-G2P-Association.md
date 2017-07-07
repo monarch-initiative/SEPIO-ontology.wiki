@@ -1,11 +1,11 @@
-### Source Information
+## Source Information
 The Zebrafish Information Network (ZFIN) is a curated knowledgebase that provides information about fish genotypes and the phenotypes they cause in this model system. Supporting evidence and provenance information provided by ZFIN includes:  
  - `Asserting agent`
  - `ECO code`
  - `Publication(s)`
  - `Data figures`  
   
-### Scenario Description
+## Scenario Description
 The example here shows evidence and provenance for a single Assertion that _"The 'ndr2<sup>tf219/tf219</sup>;shha<sup>Df(Chr07)t4/Df(Chr07)t4</sup>' genotype causes a 'decreased size otolith' phenotype."_  
 - The `asserting Agent` is the ZFIN organization itself, whose curators reviewed the evidence and created the Assertion.
 - The `ECO code` provided is used to type in instance of the single Evidence Line supporting this claim. 
@@ -14,7 +14,7 @@ The example here shows evidence and provenance for a single Assertion that _"The
   
 **This simple example illustrates how SEPIO concisely represents the minimal level of evidence and provenance information encountered in most curated knowledgebases.**
 
-### SEPIO RDF-Model
+## SEPIO RDF-Model
 ![zfin_fig_004](https://user-images.githubusercontent.com/5184212/27942785-9e4b3e80-628e-11e7-84cb-774d43c8fdb9.jpg)
   
 ### Diagram and Modeling Conventions
