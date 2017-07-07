@@ -3,7 +3,7 @@
 2. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
 3. [Community Collaborations and Use](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Community-Collaborations-and-Use)
 
-### Concept Pages
+### Concept-Attribute Pages
 1. [Information Content Entity](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Information-Content-Entity)
 2. [Assertion](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion)
 3. [Proposition](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Proposition)
