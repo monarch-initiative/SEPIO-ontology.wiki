@@ -15,12 +15,12 @@
 9. [Statements](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Statements)
 
 ### Data Examples
-1. [ZFIN G2P Associations]
-2. [IMPC G2P Associations]
-3. [ClinVar Variant Interpretations]
-4. [CIViC Variant Interpretations]
-5. [ClinGen Variant Interpretations]
-6. [Panepinto et al. 2002 Article]
+1. [ZFIN G2P Association](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ZFIN-G2P-Association)
+2. [IMPC G2P Association](https://github.com/monarch-initiative/SEPIO-ontology/wiki/IMPC-G2P-Association)
+3. [ClinVar Variant Interpretation]https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinVar-Variant-Interpretation)
+4. [CIViC Variant Interpretation](https://github.com/monarch-initiative/SEPIO-ontology/wiki/CIViC-Variant-Interpretation)
+5. [ClinGen Variant Interpretation](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation)
+6. [Panepinto et al. Publication](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Panepinto-et-al.-Publication)
 
 ### Implementation
 1. [Formats and Syntax]
