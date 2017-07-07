@@ -15,6 +15,8 @@ The example here shows evidence and provenance for a single Assertion that _"The
 **This simple example illustrates how SEPIO concisely represents the minimal level of evidence and provenance information encountered in most curated knowledgebases.**
 
 ## SEPIO RDF-Model
+The graph below depicts how the [Monarch Initiative](https://monarchinitiative.org/) applies SEPIO in its Linked Data representation of evidence and provenance information provided by ZFIN.
+  
 ![zfin_fig_004](https://user-images.githubusercontent.com/5184212/27942785-9e4b3e80-628e-11e7-84cb-774d43c8fdb9.jpg)
   
 ### Diagram and Modeling Conventions
