@@ -1,8 +1,4 @@
 **Definition:** A statement of purported truth, as made by a particular agent on a particular occasion. Also known as a 'Claim'.
-  
-**Supertypes:** `Information Content Entity`
-
-**Subtypes:** `Annotation`, `Hypothesis`, `Diagnosis`, `Variant Interpretation`, ...
  
 **Description**: The identity of a particular Assertion is dependent upon (1) what it claims (ie. the Proposition it puts forth as being true), (2) the Agent asserting it, and (3) the occasion on which the Assertion is made. Many Agents can make Assertions expressing belief in the same Proposition - e.g. Dr. Smith's Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_ is a separate instance from Dr. Jones' Assertion of the same underlying Proposition, which may be based on identical, overlapping, or entirely different evidence. Likewise, a single Agent can make more than one Assertion of belief in the same Proposition on different occasions - e.g. Dr. Smith may make a separate Assertion of this Proposition at a later date, based on new evidence. 
   
@@ -10,6 +6,10 @@
 - Dr. Smith's Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_.   
 - Dr. Jones' Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_.  
 - Dr. Stanley's Assertion that _"Lepr leptin receptor inactivation **does not** contribute to diabetes"_.  
+  
+**Supertypes:** `Information Content Entity`
+
+**Subtypes:** `Annotation`, `Hypothesis`, `Diagnosis`, `Variant Interpretation`, ...
   
 ## Scope and Usage
 An Assertion is the root entity in most SEPIO models<sup>*</sup>, which serve to describe the provenance of the Assertion and the evidence and reasoning supporting it. However, an Assertion can also serve as an Evidence Item for some upstream Assertion in the model. These are informally referred to as 'prior Assertions'. A key feature of the SEPIO model is that it can be extended arbitrarily many times to support the description of the provenance and evidence of such prior Assertions. In this way chains of Assertions can be created, linked by Evidence Lines that describe how one is used as evidence for another. For an example, see the two-tiered ClinGen/ACMG Variant Interpretation example [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation).
