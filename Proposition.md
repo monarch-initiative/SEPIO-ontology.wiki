@@ -2,7 +2,7 @@
   
 **Definition:** An abstract entity representing the sharable meaning expressed in a particular Assertion. 
   
-**Description**: Propositions are sharable statements of purported truth. They are abstract entities that, like numbers, are independent of space and time.  They represent the core fact or meaning that is put forth as true in an Assertion.  They are 'sharable' in that the same Proposition can be expressed in separate Assertions made by different Agents, on different occasions. As truth bearers, Propositions are either true or false. 
+**Description**: Propositions are sharable statements of purported truth. They represent the core fact or meaning that is put forth as true in an Assertion.  They are 'sharable' in that the same Proposition can be expressed in separate Assertions made by different Agents, on different occasions. As truth bearers, Propositions are either true or false. 
 
 **Example:** The single Proposition that _"Lepr leptin receptor inactivation contributes to diabetes"_  
 (which can be put forth in separate Assertions made by different Agents)
