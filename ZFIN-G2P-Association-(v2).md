@@ -18,7 +18,7 @@ The example Assertion here states that _"The ndr2<sup>tf219/tf219</sup>;shha<sup
 
 ### A SEPIO-based RDF Graph of ZFIN Evidence and Provenance Metadata
 
-![zfin cmap](https://user-images.githubusercontent.com/5184212/27987866-d835b9b8-63c9-11e7-84f4-efa85ff21064.jpg)
+![zfin cmap2](https://user-images.githubusercontent.com/5184212/27987879-3cc5355c-63ca-11e7-8b12-4556ae05869f.jpg)
 
 This example is taken from an OWL representation of ZFIN data created by the [Monarch Initiative](https://monarchinitiative.org/).  Each node is an instance (OWL individual) with its IRI and (optional) label shown in bold, and its type IRI and label in regular text below.  IRIs are shown as compact [CURIEs](https://www.w3.org/TR/curie/), whose prefix expansions are shown below.  IRIs are based on existing identifier systems where possible (e.g. PMID, ZFIN).   
 Where no such identifiers exist for a node, it is treated as an anonymous individual (i.e. 'blank node'), or given a hash-based IRI in the Monarch namespace.  
