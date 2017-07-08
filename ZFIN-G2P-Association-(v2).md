@@ -1,7 +1,8 @@
-The Zebrafish Information Network ([ZFIN](http://zfin.org/)) is a curated knowledgebase that curates genotype-to-phenotype (G2P) associations from the literature. ZFIN provides the following types of evidence and provenance and evidence information for G2P claims:
+The Zebrafish Information Network ([ZFIN](http://zfin.org/)) is a curated knowledgebase that curates genotype-to-phenotype (G2P) associations from the literature. ZFIN provides the following types of evidence and provenance information for G2P claims:
  - An `ECO code` indicating the type of evidence used to support the claim.
  - The `publication` that reported the curated evidence.
  - The `figure` from this publication that reports relevant evidence.
+ - Key `reagents` used in experiments that generated evidence (e.g. morpholinos, DNA constructs)
 
 The exemplar Assertion states that _"The ndr2<sup>tf219/tf219</sup>;shha<sup>Df(Chr07)t4/Df(Chr07)t4</sup> genotype causes a decreased size otolith phenotype."_   This Assertion  was made by a ZFIN curator based on evidence reviewed from a single publication reporting morphological assays showing the ears of zebrafish with this genotype to have abnormally small auditory otic vesicles relative to wild-type fish. 
 
