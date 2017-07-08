@@ -2,8 +2,9 @@ The Zebrafish Information Network ([ZFIN](http://zfin.org/)) is a curated knowle
  - An `ECO code` indicating the type of evidence used to support the claim.
  - The `publication` that reported the curated evidence.
  - The `figure` from this publication that reports relevant evidence.
+ - Key `reagents` used in experiments that generated evidence (e.g. morpholinos, DNA constructs)
 
-This ZFIN example is provided to illustrate how SEPIO concisely represents minimal evidence and provenance information that is provided by the majority of curated knowledgebases. Subsequent examples will highlight how the SEPIO model ensures that such simple representations are interoperable with much richer and more complex accounts of evidence and provenance provided by some data sources. 
+This ZFIN example is provided to illustrate how SEPIO concisely represents minimal evidence and provenance information that is reported by the majority of curated knowledgebases. Subsequent examples will highlight how the SEPIO model ensures that such simple representations are interoperable with much richer and more complex accounts of evidence and provenance provided by some data sources. 
 
 The exemplar Assertion states that _"The ndr2<sup>tf219/tf219</sup>;shha<sup>Df(Chr07)t4/Df(Chr07)t4</sup> genotype causes a decreased size otolith phenotype."_   This Assertion  was made by a ZFIN curator based on evidence reviewed from a single publication reporting morphological assays showing the ears of zebrafish with this genotype to have abnormally small auditory otic vesicles relative to wild-type fish. 
   
