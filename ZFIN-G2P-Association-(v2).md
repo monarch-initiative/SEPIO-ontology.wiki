@@ -20,7 +20,7 @@ The exemplar Assertion states that _"The ndr2<sup>tf219/tf219</sup>;shha<sup>Df(
 
 
 | <sub>Metadata Type</sub> | <sub>Description</sub> | <sub>Example Value</sub> | <sub>SEPIO Representation</sub> |
-|------|-------------|-------|---------------------|
+|----------|----------------|-------|---------------------|
 | <sub>Asserting agent</sub> | <sub>the agent making the assertion</sub> | <sub>ZFIN organization</sub> | <sub>linked directly from Assertion node</sub> |  
 | <sub>ECO Code</sub> | <sub>used to indicate the type of evidence used to support the claim</sub> | <sub>ECO:0000059 ('experimental evidence')</sub> | <sub>the ECO class is used to type an Evidence Line individual</sub> |
 | <sub>Published data figure</sub> | <sub>a figure holding data used as evidence</sub> | <sub>ZDB-FIG-100402-3 (Figure 7 from Hammond et al. 2003)</sub> | <sub>an Evidence Item that supports an Evidence Line</sub> |
