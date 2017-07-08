@@ -1,26 +1,23 @@
-## Source Information
-The Zebrafish Information Network (ZFIN) is a curated knowledgebase that provides information about fish genotypes and the phenotypes they cause in this model system. Supporting evidence and provenance information provided by ZFIN includes:  
- - `Asserting agent`
- - `ECO code`
- - `Publication(s)`
- - `Data figures`  
-  
-## Scenario Description
-The example here shows evidence and provenance for a single Assertion that _"The 'ndr2<sup>tf219/tf219</sup>;shha<sup>Df(Chr07)t4/Df(Chr07)t4</sup>' genotype causes a 'decreased size otolith' phenotype."_  
-- The `asserting Agent` is the ZFIN organization itself, whose curators reviewed the evidence and created the Assertion.
-- The `ECO code` provided is used to type in instance of the single Evidence Line supporting this claim. 
-- The `data figure` showing supporting data serves as an Evidence Item that contributes to this line of evidence. 
-- The `publication` describing this evidence is captured as a supporting reference for the Evidence Line.
-  
-**This simple example illustrates how SEPIO concisely represents the minimal level of evidence and provenance information encountered in most curated knowledgebases.**
+The Zebrafish Information Network ([ZFIN](http://zfin.org/)) is a curated knowledgebase that curates genotype-to-phenotype (G2P) associations from the literature. ZFIN provides the following types of evidence and provenance and evidence information for G2P claims:
+ - An `ECO code` indicating the type of evidence used to support the claim.
+ - The `publication` that reported the curated evidence.
+ - The `figure` from this publication that reports relevant evidence.
 
-## SEPIO RDF-Model
-The graph below depicts how the [Monarch Initiative](https://monarchinitiative.org/) applies SEPIO in its Linked Data representation of evidence and provenance information provided by ZFIN.
+This ZFIN example is provided to illustrate how SEPIO concisely represents minimal evidence and provenance information that is provided by the majority of curated knowledgebases. Subsequent examples will highlight how the SEPIO model ensures that such simple representations are interoperable with much richer and more complex accounts of evidence and provenance provided by some data sources. 
+
+The exemplar Assertion states that _"The ndr2<sup>tf219/tf219</sup>;shha<sup>Df(Chr07)t4/Df(Chr07)t4</sup> genotype causes a decreased size otolith phenotype."_   This Assertion  was made by a ZFIN curator based on evidence reviewed from a single publication reporting morphological assays showing the ears of zebrafish with this genotype to have abnormally small auditory otic vesicles relative to wild-type fish. 
   
-![zfin_fig_004](https://user-images.githubusercontent.com/5184212/27942785-9e4b3e80-628e-11e7-84cb-774d43c8fdb9.jpg)
-  
-### Diagram and Modeling Conventions
-- The root Assertion for which evidence and provenance is described is in BLUE. Evidence Line(s) are in GREEN, and Information serving as Evidence Items are in BROWN.
-- The Proposition put forth by the root Assertion is formally represented in the encapsulated triple/subgraph at the top of the diagram, and informally described as free-text in the dc:description hanging from the Assertion itself. 
-- Any number of reification approaches could be used to represent this Proposition as a node in the graph. For example, the Monarch Initiative linked data uses the [OBAN](https://github.com/EBISPOT/OBAN) reification model.
-- Node IRIs are shown as compact CURIEs (link), whose prefix expansions are shown below. Monarch uses existing identifiers and IRIs are used where provided, creates anonymous or skolemized nodes where  no existing identifier or IRI exists, and in a few cases creates IRIs in its own namespace (e.g. for things like Assertions and Evidence Lines).
+In the SEPIO model, the **Assertion** is supported by one **Evidence Line** typed as an instance of the 'experimental evidence' ECO class. The cited figure represents an **Evidence Item** supporting this **Evidence Line**, and the curated publication is a supporting reference that describes this evidence. The RDF data depicted below was created by the [Monarch Initiative](https://monarchinitiative.org/) ETL pipeline.  
+
+![zfin cmap](https://user-images.githubusercontent.com/5184212/27982338-53e5326c-6354-11e7-85f8-ca92a8cb9b78.jpg)
+
+**Figure Legend:** Each node in the graph represents an instance (i.e. an OWL individual) with its IRI (and a label where applicable) shown in bold, and its type IRI and label shown non-bolded below. IRIs are shown as compact CURIEs (link), whose prefix expansions are shown below.  IRIs are based on existing identifier systems where possible (e.g. PMID, ZFIN).  Where no such identifiers exist for a node, it is treated as an anonymous individual (i.e. 'blank node'), or given a hash-based IRI in the Monarch namespace.
+
+**Prefix Expansions:**  
+MONARCH:  http://www.monarchinitiative.org/MONARCH_  
+SEPIO: http://purl.obolibrary.org/obo/SEPIO_  
+DC: http://purl.org/dc/elements/1.1/  
+SIO: http://semanticscience.org/resource/SIO_  
+PMID: http://www.ncbi.nlm.nih.gov/pubmed/  
+
+**A Note on Assertion Semantics:** The meaning of the Assertion in the graph above is described only in a free-text annotation, but various approaches can be taken to formally represent Assertion semantics. SEPIO leaves such modeling choices to the implementer.  In the Monarch Initiative dataset,  Assertion semantics are represented using the [OBAN](https://github.com/EBISPOT/OBAN) model, which reifies an RDF triple that formally expresses the meaning expressed in an Assertion as a node in the graph. The node, which OBAN calls an 'Association', represents a Proposition can be linked to any number of Assertions that put it forth, and to any number of Evidence Lines that support or refute it. See the page [here] for further discussion of this topic, including a depiction of how Monarch uses SEPIO and OBAN models to formalize the semantics of the ZFIN Assertion above.
