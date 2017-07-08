@@ -1,5 +1,5 @@
 The Zebrafish Information Network ([ZFIN](http://zfin.org/)) is a curated knowledgebase that curates genotype-to-phenotype (G2P) associations from the literature. ZFIN provides the following types of evidence and provenance information for G2P claims:
- - An `ECO code` indicating the type of evidence used to support the claim.
+ - An `evidence code` from the ECO ontology indicating the type of evidence supporting the claim.
  - The `publication` that reported the curated evidence.
  - The `figure` from this publication that reports relevant evidence.
  - Key `reagents` used in experiments that generated evidence (e.g. morpholinos, DNA constructs)
@@ -13,18 +13,16 @@ The exemplar Assertion states that _"The ndr2<sup>tf219/tf219</sup>;shha<sup>Df(
 | Metadata Type | Description | Example Value | SEPIO Representation |
 |------|-------------|-------|---------------------|
 | Agent | the agent making the assertion | ZFIN organization | linked directly from Assertion node |  
-| ECO Code | used to indicate the type of evidence used to support the claim | ECO:0000059 ('experimental evidence') | the ECO class is used to type an Evidence Line individual |
+| Evidence Code | ECO class indicating the type of evidence supporting the claim | ECO:0000059 ('experimental evidence') | the ECO class is used to type an Evidence Line individual |
 | Figure | a figure holding data used as evidence | ZDB-FIG-100402-3 (Figure 7 from Hammond et al. 2003) | an Evidence Item that supports an Evidence Line |
 | Publication | a journal article that reports evidence and its provenance | PMID:12588855 (Hammond et al .2003) | a _supporting reference_ for the Evidence Line, that _describes_ the evidence |
 
 -------------
 
-**Figure 1: The SEPIO RDF Representation of the Example ZFIN Assertion**
+**Figure 1: A SEPIO-based RDF Graph of ZFIN Evidence and Provenance Metadata**
 ![zfin cmap](https://user-images.githubusercontent.com/5184212/27982506-d49a4386-6357-11e7-9c7f-5021847444c3.jpg)
 
-The RDF data depicted above was created by the [Monarch Initiative](https://monarchinitiative.org/).  
-Each node in the graph represents an instance (i.e. an OWL individual) with its IRI (and a label where applicable) shown in bold, and its type IRI and label shown non-bolded below.  
-IRIs are shown as compact CURIEs (link), whose prefix expansions are shown below.  IRIs are based on existing identifier systems where possible (e.g. PMID, ZFIN).   
+This example is taken from an OWL representation of ZFIN data created by the [Monarch Initiative](https://monarchinitiative.org/).  Each node is an instance (OWL individual) with its IRI and (optional) label shown in bold, and its type IRI and label in regular text below.  IRIs are shown as compact [CURIEs](https://www.w3.org/TR/curie/), whose prefix expansions are shown below.  IRIs are based on existing identifier systems where possible (e.g. PMID, ZFIN).   
 Where no such identifiers exist for a node, it is treated as an anonymous individual (i.e. 'blank node'), or given a hash-based IRI in the Monarch namespace.  
 
 **Prefix Expansions:**  
