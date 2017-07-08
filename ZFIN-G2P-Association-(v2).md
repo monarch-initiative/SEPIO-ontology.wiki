@@ -12,7 +12,7 @@ The example Assertion here states that _"The ndr2<sup>tf219/tf219</sup>;shha<sup
 | Metadata Type | Description | Example Value | SEPIO Representation |
 |------|-------------|-------|---------------------|
 | Agent | the agent making the assertion | ZFIN organization | linked directly from Assertion node |  
-| Evidence Code | an ECO class indicating the type of evidence supporting the claim | ECO:0000059 ('experimental evidence') | the ECO class is used to type an Evidence Line individual |
+| Evidence Code | an evidence class from the ECO Ontology | ECO:0000059 ('experimental evidence') | the ECO class is used to type an Evidence Line individual |
 | Figure | a figure holding data used as evidence | ZDB-FIG-100402-3 (Figure 7 from Hammond et al. 2003) | an Evidence Item that supports an Evidence Line |
 | Publication | a journal article that reports evidence and its provenance | PMID:12588855 (Hammond et al .2003) | a _supporting reference_ for the Evidence Line, that _describes_ the evidence |
 
