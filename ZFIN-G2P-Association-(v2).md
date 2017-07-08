@@ -3,9 +3,9 @@ The Zebrafish Information Network ([ZFIN](http://zfin.org/)) is a curated knowle
  - The `publication` that reported the curated evidence.
  - The `figure` from this publication that reports relevant evidence.
 
-
 The exemplar Assertion states that _"The ndr2<sup>tf219/tf219</sup>;shha<sup>Df(Chr07)t4/Df(Chr07)t4</sup> genotype causes a decreased size otolith phenotype."_   This Assertion  was made by a ZFIN curator based on evidence reviewed from a single publication reporting morphological assays showing the ears of zebrafish with this genotype to have abnormally small auditory otic vesicles relative to wild-type fish. 
------
+
+--------
 
 **Table 1: Evidence and Provenance 'Metadata' for this Assertion and its Representation in SEPIO.**
 
@@ -16,7 +16,7 @@ The exemplar Assertion states that _"The ndr2<sup>tf219/tf219</sup>;shha<sup>Df(
 | Published data figure | a figure holding data used as evidence | ZDB-FIG-100402-3 (Figure 7 from Hammond et al. 2003) | an Evidence Item that supports an Evidence Line |
 | Publication | a journal article that reports evidence and its provenance | PMID:12588855 (Hammond et al .2003) | a _supporting reference_ for the Evidence Line, that _describes_ the evidence |
 
-------
+--------
 
 **Figure 1: The SEPIO RDF Representation of the Example ZFIN Assertion**
 ![zfin cmap](https://user-images.githubusercontent.com/5184212/27982506-d49a4386-6357-11e7-9c7f-5021847444c3.jpg)
