@@ -8,7 +8,7 @@ The exemplar Assertion states that _"The ndr2<sup>tf219/tf219</sup>;shha<sup>Df(
 
 --------
 
-**Table 1: Evidence and Provenance 'Metadata' for this Assertion and its Representation in SEPIO.**
+**Table 1: ZFIN Evidence and Provenance 'Metadata' and its Representation in SEPIO.**
 
 | Metadata Type | Description | Example Value | SEPIO Representation |
 |------|-------------|-------|---------------------|
