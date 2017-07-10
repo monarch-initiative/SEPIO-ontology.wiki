@@ -1,7 +1,8 @@
 ### Wiki
 1. [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
 2. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
-3. [Community Collaborations and Use](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Community-Collaborations-and-Use)
+3. [Working Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Working-Example)
+4. [Community Collaborations and Use](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Community-Collaborations-and-Use)
 
 ### Concept-Attribute Pages
 1. [Information Content Entity](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Information-Content-Entity)
@@ -14,7 +15,7 @@
 8. [Contribution](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Contribution)
 9. [Statements](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Statements)
 
-### Data Examples
+### Real Data Examples
 1. [ZFIN G2P Association](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ZFIN-G2P-Association)
 2. [IMPC G2P Association](https://github.com/monarch-initiative/SEPIO-ontology/wiki/IMPC-G2P-Association)
 3. [CIViC Variant Interpretation](https://github.com/monarch-initiative/SEPIO-ontology/wiki/CIViC-Variant-Interpretation)
@@ -22,7 +23,7 @@
 5. [ClinGen Variant Interpretation](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation)
 6. [Panepinto et al. Publication](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Panepinto-et-al.-Publication)
 
-### Implementation
+### SEPIO Implementation
 1. [Formats and Syntax]
 2. [Modeling Guide]
 3. [Structuring Statement Semantics]
