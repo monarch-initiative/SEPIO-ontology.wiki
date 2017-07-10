@@ -22,7 +22,7 @@ The semantics and structure of the core SEPIO model directly reflect the implici
 
 -----
 
-## III. Concept Descriptions
+## III. Core Concept Descriptions
 **Term:** `Assertion` (aka Claim)  
 **Definition:** A statement of purported truth, as made by a particular agent on a particular occasion.  
 **Example:** The ENIGMA consortium’s assertion that BRCA1:2685T>A mutation is pathogenic for breast cancer.  
