@@ -1,4 +1,4 @@
-### Wiki
+### Overview
 1. [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
 2. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
 3. [Working Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Working-Example)
