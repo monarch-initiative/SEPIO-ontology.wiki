@@ -4,6 +4,8 @@
  
 **Description**: The identity of a particular Assertion is dependent upon (1) what it claims (ie. the Proposition it puts forth as being true), (2) the Agent asserting it, and (3) the occasion on which the Assertion is made. Many Agents can make Assertions expressing belief in the same Proposition - e.g. Dr. Smith's Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_ is a separate instance from Dr. Jones' Assertion of the same underlying Proposition, which may be based on identical, overlapping, or entirely different evidence. Likewise, a single Agent can make more than one Assertion of belief in the same Proposition on different occasions - e.g. Dr. Smith may make a separate Assertion of this Proposition at a later date, based on new evidence. 
   
+SEPIO describes 'Scientific' Assertions that are the result of some inference or conclusion drawn  from a critical evaluation of evidence. This view  distinguishes them from statements made in the absence of evidence supporting them, and statements that merely report directly observed or recorded (as these are not based on conclusions based on evidence).  SEPIO treats reported observations as a more fundamental type of statement called 'study findings' or outcomes.  This distinction has important  implications in SEPIO models - where Scientific Assertions are linked to Evidence Lines that argue for  or against their validity, while Study Findings are linked directly to data items that support them. See [here] for more.
+  
 **Examples:**   
 - Dr. Smith's Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_.   
 - Dr. Jones' Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_.  
