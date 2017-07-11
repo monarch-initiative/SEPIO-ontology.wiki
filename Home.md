@@ -11,15 +11,15 @@ SEPIO is an OWL2 ontology developed according to OBO Foundry Principles, and use
 ## Core Concepts and Relationships
 The central axis of SEPIO defines the relationship between **Assertions**, **Evidence Lines**, and **Evidence Items** (i.e. the individual pieces of information that serve as evidence). Around these concepts, SEPIO builds the core model diagrammed below.  
 
-![sepio-wiki](https://user-images.githubusercontent.com/5184212/28045370-81257450-6591-11e7-96e9-537140862e53.jpg)
+![sepio-wiki_008](https://user-images.githubusercontent.com/5184212/28051762-3a9f353c-65bb-11e7-93fe-c564e4772756.jpg)
 
-In this model:
-- **(1)** **Assertions** are made by particular **Agents** on particular occasions, often following rules specified in some **Assertion Method**. 
-- **(2)** **Assertions** can be supported or disputed by one or more **Evidence Line**, representing an independent argument relevant to the validity of the proposition it puts forth. 
-- **(3)** Each **Evidence Line** is comprised of one or more individual pieces of **Information** (which in this role serve as **Evidence Items**). 
-- **(4)** The provenance of Evidence Items is captured through a structured description of the **Activity** that generated it - most typically a **Research Study**. The basic Study model shown here is quite simple, but more complex models describing experimental workflows and variables can be used as desired. 
-- **(5)** **Documents** that describe the evidence (typically **Publications**) are treated differently than actual **Evidence Items** themselves, as they merely point users to where evidence and provenance information can be found. 
-- **(6)** The dashed lines show 'shortcut' relationships that directly link an **Evidence Line** to a supporting **Activity** or **Publication**. These relationships can inferred from the links through Evidence Items via property chains defined in the SEPIO ontology (for more, see here [5]).
+In this model:  
+**(1)** **Assertions** are made by particular **Agents** on particular occasions, often following rules specified in some **Assertion Method**.  
+**(2)** **Assertions** can be supported or disputed by one or more **Evidence Line**, representing an independent argument relevant to the validity of the proposition it puts forth.  
+**(3)** Each **Evidence Line** is comprised of one or more individual pieces of **Information** (which in this role serve as **Evidence Items**).  
+**(4)** The provenance of Evidence Items is captured through a structured description of the **Activity** that generated it - most typically a **Research Study**. The basic Study model shown here is quite simple, but more complex models describing experimental workflows and variables can be used as desired.  
+**(5)** **Publications** that describe the evidence are treated differently than actual **Evidence Items** themselves, as they merely point users to where evidence and provenance information can be found.  
+**(6)** **Evidence Lines** can be directly linked to a supporting **Activity** or **Publication** by 'shortcut relations' (dashed lines) - bypassing the need to represent specific **Evidence Items**. These relationships can inferred via property chains defined in the SEPIO ontology to enable interoperability of graphs asserting these different patterns (see [5]).  
 
 The semantics and structure of the core SEPIO model directly reflect the implicit cognitive tasks that are performed in the process of making evidence-based assertions. These include: (1) the organization of information into discrete arguments or lines of evidence; (2) the interpretation of these arguments and the support they provide for some target proposition;, and (3) the combined evaluation of these arguments to make a final assertion expressing belief (or not) in this proposition. By capturing this perspective we are able to assess the **quantity**, **quality**, **diversity**, and **concordance** of evidence for a particular claim - key features that support computational approaches for evidence and provenance-based evaluation [6].
 
