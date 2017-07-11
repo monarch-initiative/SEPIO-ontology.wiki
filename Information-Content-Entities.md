@@ -19,7 +19,7 @@
 - **Databases**: The MGI (Mouse Genome Informatics) database that stores the assertion as a structured gene-disease annotation.
 
 ## Scope and Usage
-Most of the core SEPIO concepts are subtypes of Information Content Entity, including Assertions, Evidence Lines, Evidence Items. It is therefore important to understand how ICE instances are identified and distinguished in the act of generating SEPIO-compliant data. More detailed discussion of key ICE subtypes, including their identify criteria and function in SEPIO models, can be found on the other Concept Pages in this Wiki.
+Most of the core SEPIO concepts are subtypes of Information Content Entity, including Assertions, Evidence Lines, Evidence Items. It is therefore important to understand how ICE instances are identified and distinguished in the creation SEPIO-compliant data. More detailed discussion of specific ICE subtypes, including their identify criteria and function in SEPIO models, can be found on other Concept Pages.
 
 ## Attributes
 Listed below are attributes that apply generally to any type of ICE. These are inherited by all ICE subtypes defined in SEPIO, including the core concepts of an Assertion, Evidence Line, and Evidence Item.
