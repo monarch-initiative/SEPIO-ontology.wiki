@@ -1,4 +1,4 @@
-![sepio-wiki_003](https://user-images.githubusercontent.com/5184212/28045764-f7129cea-6593-11e7-8e7e-ca95c84eb4bf.jpg)
+![sepio-wiki_004](https://user-images.githubusercontent.com/5184212/28045803-378ec122-6594-11e7-9931-833bc54521e4.jpg)
 
 **Definition:** An Information Content Entity (ICE) is an entity that is about something. ICEs are abstract (non-physical) entities that represent the _information encoded in_ physical artifacts such as photographs, books, or digital storage medium (as opposed to the physical medium itself).
        
