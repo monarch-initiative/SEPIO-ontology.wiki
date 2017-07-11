@@ -40,7 +40,6 @@ Assertion inherits from Information Content Entity, and adds the following attri
 
 ## Related  Information
 - Formal Representation of Assertion and Proposition Semantics [[5]( )]
---------------------
 
 ## References
   
