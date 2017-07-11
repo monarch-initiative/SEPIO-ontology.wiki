@@ -37,7 +37,7 @@ Listed below are attributes that apply generally to any type of ICE. These are i
 
 
 ## References
-1.  http://ontology.buffalo.edu/smith/ppt/IAO/IAO-and-BFO-Oct-2013.pptx (slide deck on ICEs in the IAO/BFO)
+1.  http://ontology.buffalo.edu/smith/ppt/IAO/IAO-and-BFO-Oct-2013.pptx - a slide deck on ICEs in the Basic Formal Oontology (BFO) and Information Artifact Ontology (IAO).
 
 -----------
 
