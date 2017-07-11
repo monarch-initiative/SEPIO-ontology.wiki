@@ -4,7 +4,7 @@
 3. [Working Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Working-Example)
 4. [Community Collaborations and Use](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Community-Collaborations-and-Use)
 
-### Concept-Attribute Pages
+### Core Concept Pages
 1. [Information Content Entities](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Information-Content-Entities)
 2. [Assertion](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion)
 3. [Evidence Item](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Item)
