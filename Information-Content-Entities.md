@@ -6,18 +6,18 @@
   
 **Subtypes:**  `Assertion`, `Assertion Method`,  `Evidence Line`, `Evidence Item`, `Data Item`,  `Study Finding`, `Journal Article`, `Book`, `Protocol`, `Figure`, `Data Set`, . . .
   
-**Description**: ICEs [[1](http://ontology.buffalo.edu/smith/ppt/IAO/IAO-and-BFO-Oct-2013.ppt)] are abstract entities that convey information about things in the world. A particular ICE can be encoded simultaneously in many physical or digital mediums and formats. For example, only one instance of the first edition of "War and Peace" exists at the ICE level, representing abstract information this work conveys. But many instances of "War and Peace" exist at the level of their concretization and materialization in specific formats and mediums - e.g. encodings in different languages, that get materialized in manifold printed books or digital devices. 
- 
+**Description**: ICEs [[1](http://ontology.buffalo.edu/smith/ppt/IAO/IAO-and-BFO-Oct-2013.ppt)] are abstract entities that convey information about things in the world. A particular ICE can be encoded simultaneously in many physical or digital mediums and formats. For example, only one instance of the first edition of "War and Peace" exists as an ICE, representing information conveyed in this work. But many instances of "War and Peace" exist at the level of their physical concretizations in printed books or digital devices. 
+   
 **Examples:** 
-- A **'548.5 mg/dl' data item** measuring blood glucose in mutant mice.  
-- A **glucose measurement protocol** that describes how the measurement was taken. 
-- A **1.3951e-24 p-value statistic** indicating a significant increase relative to wild-type mice.  
-- An **assertion**_ that "Lpr1 leptin receptor mutations can lead to diabetes"_. 
-- A **journal article** that publishes this assertion.
-- A **figure**_ or _**table** from this article that present data supporting it.  
-- A **text-mining algorithm** that mines the literature to identify and extract the assertion.
-- The **MGI database** (Mouse Genome Informatics) that stores the assertion as a structured gene-disease annotation.
-  
+- **Data Items**: A '548.5 mg/dl' measurement of blood glucose in mutant mice.  
+- **Protocols**: A blood glucose assay protocol that describes how the measurement was taken. 
+- **Calculations**: A 1.3951e-24 p-value statistic indicating a significant increase relative to wild-type mice.  
+- **Assertions**: An assertion stating that _"Lpr1 leptin receptor mutations can lead to diabetes"_. 
+- **Publications**: A journal article that publishes this assertion.
+- **Figure/Tables**: A figure or table from this article that present data supporting it.  
+- **Software/Algorithms**: A text-mining algorithm that mines the literature to identify and extract the assertion.
+- **Databases**: The MGI (Mouse Genome Informatics) database that stores the assertion as a structured gene-disease annotation.
+
 ## Scope and Usage
 Most of the core SEPIO concepts are subtypes of Information Content Entity, including Assertions, Evidence Lines, Evidence Items. It is therefore important to understand how ICE instances are identified and distinguished in the act of generating SEPIO-compliant data. More detailed discussion of key ICE subtypes, including their identify criteria and function in SEPIO models, can be found on the other Concept Pages in this Wiki.
 
