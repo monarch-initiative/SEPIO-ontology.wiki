@@ -9,11 +9,12 @@ SEPIO is an OWL2 ontology developed according to OBO Foundry Principles, and use
 -----------
 
 ## Core Concepts and Relationships
-The central axis of SEPIO defines the relationship between **Assertions**, **Evidence Lines**, and **Evidence Items** (i.e. the individual pieces of information that serve as evidence). Around these concepts, SEPIO builds the minimal but extensible model below.  
+The central axis of SEPIO defines the relationship between **Assertions**, **Evidence Lines**, and **Evidence Items** (i.e. the individual pieces of information that serve as evidence). Around these concepts, SEPIO builds the core model diagrammed below.  
 
 ![sepio-wiki](https://user-images.githubusercontent.com/5184212/28045370-81257450-6591-11e7-96e9-537140862e53.jpg)
 
-- **(1)** An **Assertion** is made by a particular **Agent** on a particular occasion, often following rules specified in some **Assertion Method**. 
+In this model:
+- **(1)** **Assertions** are made by particular **Agents** on particular occasions, often following rules specified in some **Assertion Method**. 
 - **(2)** **Assertions** can be supported or disputed by one or more **Evidence Line**, representing an independent argument relevant to the validity of the proposition it puts forth. 
 - **(3)** Each **Evidence Line** is comprised of one or more individual pieces of **Information** (which in this role serve as **Evidence Items**). 
 - **(4)** The provenance of Evidence Items is captured through a structured description of the **Activity** that generated it - most typically a **Research Study**. The basic Study model shown here is quite simple, but more complex models describing experimental workflows and variables can be used as desired. 
