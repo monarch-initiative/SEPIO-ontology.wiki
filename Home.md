@@ -1,12 +1,14 @@
 
-## I. Overview
+## SEPIO Ontology
 The **Scientific Evidence and Provenance Information Ontology (SEPIO)** was developed to represent evidence and provenance information about scientific assertions (aka 'claims'), in a way that supports critical evaluation of their validity. **Evidence** is defined as information as used to evaluate the validity of a proposition put forth in an assertion. **Provenance** information describes the complete process history behind an assertion. This includes the history of the assertion itself (e.g. who made it how, and when), but also the history of all information used as evidence to support it (e.g. the agents, activities, and resources were used in generating the evidence).
   
 SEPIO provides a flexible and generic model that defines a core set of concepts and relationships that capture how evidence is evaluated in the act of making a scientific assertion. The core model is suited to application in any domain, and can support the integration of data across different data models and systems [1]. SEPIO can easily be extended with domain-specific constructs to support focused applications or use cases. For example, we are developing a extensions to support representation of the detailed evidence and provenance information collected in variant interpretation workflows, implemented in tools being developed by the ClinGen consortium [2, 3, 4]. 
 
+SEPIO is an OWL2 ontology developed according to OBO Foundry Principles, and uses the Basic Formal Ontology (BFO) to provide high-level structure. Where possible, it re-uses terms from orthogonal ontologies including the Evidence and Conclusion Ontology (ECO), the Ontology of Biomedical Investigations (OBI), the Information Artifact Ontology (IAO), and the Provenance Ontology (PROV-O).
+
 -----------
 
-## II. Core Concepts and Relationships
+## Core Concepts and Relationships
 The central axis of SEPIO defines the relationship between **Assertions**, **Evidence Lines**, and **Evidence Items** (i.e. the individual pieces of information that serve as evidence). Around these concepts, SEPIO builds the minimal but extensible model below.  
 
 ![sepio-wiki](https://user-images.githubusercontent.com/5184212/28045370-81257450-6591-11e7-96e9-537140862e53.jpg)
@@ -22,7 +24,7 @@ The semantics and structure of the core SEPIO model directly reflect the implici
 
 -----
 
-## III. Core Concept Descriptions
+## Concept Descriptions
 **Term:** `Assertion` (aka Claim)  
 **Definition:** A statement of purported truth, as made by a particular agent on a particular occasion.  
 **Example:** The ENIGMA consortium’s assertion that BRCA1:2685T>A mutation is pathogenic for breast cancer.  
@@ -54,7 +56,7 @@ Read more about these core concepts and their attributes in the SEPIO model here
 
 -----
 
-## IV. SEPIO Framework
+## SEPIO Framework
 The core ontology described above is the first step toward  the development of a larger SEPIO Framework
 of models, ontologies, and tools to support implementation of and computation over SEPIO-compliant data. The framework will have three components:
 
