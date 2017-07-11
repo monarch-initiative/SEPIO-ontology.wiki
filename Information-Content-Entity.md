@@ -33,7 +33,7 @@ Listed below are attributes that apply generally to any type of ICE. These are i
 | _is_output_of_ | Planned Process | 1..1  | An activity that generated an entity. |
 | _is_specified_by_  |  Directive Information Entity |  0..m |  A method (e.g. protocol, recipe, guideline) that specifies how an ICE such as an Assertion or Data Item is generated. |
 | _source_  | Information Content Entity | 0..m  | An information resource from which an entity is derived, in whole or in part (from Dublin Core). | 
-| _qualified_contribution_ | Contribution | 0..m  | This property reifies the _has_contributor_ relation to allow recording of additional context (e.g. a role played by the Agent, or organization on behalf of which the contribution was made). It is analogous to a [qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) in PROV-O. |
+| _qualified_contribution_ | Contribution | 0..m  | This property reifies the _has_contributor_ relation to allow recording of additional context (e.g. a role played by the Agent). It is analogous to a [qualifiedAttribution](https://www.w3.org/TR/prov-o/#qualifiedAttribution) in PROV-O. |
 
 
 ## References
