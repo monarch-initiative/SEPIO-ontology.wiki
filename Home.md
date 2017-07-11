@@ -63,3 +63,14 @@ of models, ontologies, and tools to support implementation of and computation ov
 3. Supporting Tools: A suite of tools supporting metadata curation, ontology creation, data integration, and evidence-based evaluation of scientific claims.
 
 Plans for developing such a Framework are further described here [8].
+
+## References
+
+1. Real Data Examples pages
+2. ClinGen data example page
+3. Community Collaborations and Uses page (and/or ACMG paper)
+4. ClinGen page
+5. Levels/Shortcuts
+6. Evidence Concept page
+7. Concept-Attribute pages
+8. SEPIO Framework page
