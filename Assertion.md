@@ -1,4 +1,4 @@
-![sepio-wiki_010](https://user-images.githubusercontent.com/5184212/28085330-4b07192e-6630-11e7-8180-3f7733b455ae.jpg)
+![sepio-wiki_011](https://user-images.githubusercontent.com/5184212/28085473-b533af1a-6630-11e7-9ae8-5703fcfffa28.jpg)
   
 **Definition:** A statement of purported truth, as made by a particular agent on a particular occasion. Also known as a 'Claim'.
  
