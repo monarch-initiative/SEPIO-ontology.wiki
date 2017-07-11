@@ -1,27 +1,26 @@
-![sepio core_assertion_003](https://user-images.githubusercontent.com/5184212/27939309-c41bf8a4-6278-11e7-8ffb-9125ec71acf6.jpg)
+![sepio-wiki_005](https://user-images.githubusercontent.com/5184212/28046050-bad9f0b4-6595-11e7-82c2-ff75b09c2c71.jpg)
   
 **Definition:** A statement of purported truth, as made by a particular agent on a particular occasion. Also known as a 'Claim'.
  
+  
+**Supertypes:** `Information Content Entity` > `Statement`
+
+**Subtypes:** `Annotation`, `Hypothesis`, `Diagnosis`, `Variant Interpretation`, . . .  
+  
 **Description**:  
-Assertions which put forth a 'proposition'<sup>*</sup> (i.e. a purported fact') that an Agent believes to be true. The 'scientific' Assertions described by SEPIO are the result of some inference or conclusion drawn from a critical evaluation of evidence. This view of Assertions distinguishes them from unsubstantiated claims or accounts of what was directly observed or recorded - as such statements are made in the absence of evidence and inference. See [here] for more on distinctions between these different types of statements, and implications for modeling patterns in SEPIO.
+Assertions put forth a Proposition [[1](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Proposition)] that an Agent purports to be true. SEPIO describes 'scientific' Assertions, which are the result of some inference or conclusion drawn from a critical evaluation of evidence. This view of Assertions distinguishes them from unsubstantiated claims or accounts of directly observed facts - as such statements are made in the absence of evidence and inference. More on the distinctions between these different types of statements, and implications for modeling patterns in SEPIO, can be found in [[2]( )].
   
-The identity of a particular Assertion is dependent upon (1) what it claims (ie. the Proposition it puts forth as being true), (2) the Agent asserting it, and (3) the occasion on which the Assertion is made. Many Agents can make Assertions expressing belief in the same Proposition - e.g. Dr. Smith's Assertion that _"Lepr leptin receptor inactivation can contribute to diabetes"_ is a separate instance from Dr. Jones' Assertion of the same underlying Proposition, which may be based on identical, overlapping, or entirely different evidence. Likewise, a single Agent can make more than one Assertion of belief in the same Proposition on different occasions - e.g. Dr. Smith may make a separate Assertion of this Proposition at a later date, based on new evidence. 
-  
-<sup> * _For more on propositions in the SEPIO model, see [here]_</sup>
+The identity of a particular Assertion is dependent upon what it claims (i.e. the Proposition it puts forth as true), the Agent asserting it, and the occasion on which the Assertion is made. Many Agents can make Assertions expressing belief in the same Proposition - e.g. Dr. Smith's Assertion that _"Lepr leptin receptor inactivation can contribute to diabetes"_ is a separate instance from Dr. Jones' Assertion of the same underlying Proposition, which may be based on the same or entirely different evidence. Likewise, a single Agent can make more than one Assertion of belief in the same Proposition on different occasions - e.g. Dr. Smith may make a separate Assertion of this Proposition at a later date, based on new evidence. 
   
 **Examples:**   
-- Dr. Smith's Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_.   
-- Dr. Jones' Assertion that _"Lepr leptin receptor inactivation contributes to diabetes"_.  
+- Dr. Smith's Assertion that _"Lepr leptin receptor inactivation can contribute to diabetes"_.   
+- Dr. Jones' Assertion that _"Lepr leptin receptor inactivation can contribute to diabetes"_.  
 - Dr. Stanley's Assertion that _"Lepr leptin receptor inactivation **does not** contribute to diabetes"_.  
   
-**Supertypes:** `Information Content Entity`
-
-**Subtypes:** `Annotation`, `Hypothesis`, `Diagnosis`, `Variant Interpretation`, . . .
-  
 ## Scope and Usage
-An Assertion is the root entity in most SEPIO models<sup>*</sup>, which serve to describe the provenance of the Assertion and the evidence and reasoning supporting it. However, an Assertion can also serve as an Evidence Item for some upstream Assertion in the model. These are informally referred to as 'prior Assertions'. A key feature of the SEPIO model is that it can be extended arbitrarily many times to support the description of the provenance and evidence of such prior Assertions. In this way chains of Assertions can be created, linked by Evidence Lines that describe how one is used as evidence for another. For an example, see the two-tiered ClinGen/ACMG Variant Interpretation example [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation).
+An Assertion is the root entity in most<sup>*</sup> SEPIO models, which serve to describe the provenance of the Assertion and the evidence and reasoning supporting it. However, an Assertion can also serve as an Evidence Item for some upstream Assertion in the model. These are informally referred to as 'prior Assertions'. A key feature of the SEPIO model is that it can be extended arbitrarily many times to support the description of the provenance and evidence of such prior Assertions. In this way chains of Assertions can be created, linked by Evidence Lines that describe how one is used as evidence for another. For an example, see the two-tiered ClinGen/ACMG Variant Interpretation data example [[3](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation)].
     
-<sup> * _SEPIO also supports models rooted at Propositions, which aggregate evidence across all Assertions that express the same Proposition (or directly contradicting Propositions). This gives a picture of the total evidence that exists for or against a particular Proposition, as opposed to all evidence used by one of many Assertions that put it forth. See [here] for more._</sup>
+<sup> * _SEPIO also supports models rooted at Propositions, which aggregate evidence across all Assertions that express the same Proposition (or directly contradicting Propositions). This gives a picture of the total evidence that exists for or against a particular Proposition, as opposed to all evidence used by one of many Assertions that put it forth. See [[2]( )] for more._</sup>
 
 ## Attributes
 Assertion inherits from Information Content Entity, and adds the following attributes or constraints:
@@ -34,21 +33,22 @@ Assertion inherits from Information Content Entity, and adds the following attri
 | _has_evidence_line_  | Evidence Line  | 1..m  | An Evidence Line that is used to evaluate the validity of the Proposition put forth by the Assertion. It is assumed that all scientific claims have at least one Evidence Line supporting them. |  
 | _assertion_validated_by_   | Agent  | 0..m  | An Agent who validates the quality of an Assertion.  Validation is common practice in many assertion pipelines, e.g. clinical variant interpretation performed by ClinGen or CIViC. |   
 | _date_validated_  | xsd:dateTime   | 0..m  | The date and time at which the Assertion is validated as meeting a defined standard of quality or rigor. |   
-| _assertion_confidence_level_  | Value Set  |  0..1 | A **qualitative** value assigned to an Assertion that indicates the degree of confidence that the Proposition it puts forth is true. e.g. [CIViC 'trust ratings'](https://civic.genome.wustl.edu/help/evidence/trust-ratings) assign confidence levels based on a 5-star scale. |   
+| _assertion_confidence_level_  | Value Set  |  0..1 | A **qualitative** value assigned to an Assertion that indicates the degree of confidence that the Proposition it puts forth is true. e.g. CIViC 'trust ratings' [[4](https://civic.genome.wustl.edu/help/evidence/trust-ratings)] assign confidence levels based on a 5-star scale. |   
 | _assertion_confidence_score_  |  integer or float |  0..1 | A **quantitative** value that is calculated as an indicator of the degree of confidence that the Proposition put forth by an Assertion is true.|   
 | _has_evidence_from_source_ | Publication | 0..m  | A shortcut relation used to directly link an Assertion to a resource (e.g. a Publication) that describes evidence used to evaluate its validity. |
 |  _asserts_  | Proposition  | 1..1  | The Proposition that is put forth as true by the Assertion. |   
 
+## Related  Information
+- Formal Representation of Assertion and Proposition Semantics [[5]( )]
+--------------------
 
-## Additional Notes
-The propositional semantics of a given Assertion (i.e. what is asserted) can be captured informally in a free text description hanging from the Assertion itself, or more formally by hanging structured metadata from the Assertion itself to approximate its intended meaning. For example, Variant Interpretations captured in the ClinGen data source are Assertions about the pathogenicity of a genetic variant for a particular disease, whose meaning is approximated using designated properties that link these Assertion to structured representations of their relevant variant, disease, and pathogenicity call. 
+## References
   
-For RDF-based implementations, SEPIO supports established 'reification' vocabularies such as [OBAN](link) that capture Assertion semantics at the level of the Proposition it puts forth. . . 
-
-**TO DO:** 
-- describe RDF modeling of Assertion and proposition semantics . . . (coordinate with text on 'Propositions' page)
-
-
+1. https://github.com/monarch-initiative/SEPIO-ontology/wiki/Proposition  
+2. TO DO  
+3. https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation  
+4. https://civic.genome.wustl.edu/help/evidence/trust-ratings
+5. TO DO  
 --------------------
 
 <sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Information-Content-Entity) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Proposition) | [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Contribution) | [**Statement**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Statements)</sub>
