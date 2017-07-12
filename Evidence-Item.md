@@ -10,8 +10,8 @@
 - **Measured Data Items:** e.g. a '548.5 mg/dl' measurement of blood glucose in mutant mice.
 - **Derived Statistical Calculations:** - e.g. a 1.3951e-24 p-value statistic indicating a significant increase relative to wild-type mice.
 - **Data Figures or Tables:** e.g. a figure or table that presents the data or statistics or statistics above
-- **Study Findings:** e.g. the outcome of a specific study reporting that "C57/BL6 Lepr knock-out mice showed increase blood glucose concentrations after 2 weeks on high-fat diets relative to WT mice" (a statement summarizing the findings from the experiments generating the data above)
-- **Prior Assertions:** An assertion stating that "Lpr1 leptin receptor mutations can lead to diabetes".
+- **Study Findings:** e.g. the outcome of a specific study reporting that "C57/BL6 Lepr knock-out mice showed increase blood glucose concentrations after 2 weeks on high-fat diets relative to WT mice" (Findings are Statements reporting observed findings from a particular experiment or study)
+- **Prior Assertions:** An assertion stating that "Lpr1 leptin receptor mutations can lead to diabetes". (Assertions are Statements that derive from some degree of inference based on the evaluation of evidence.)
 
 _Note that Publications are not considered Evidence Items in the SEPIO model, as they are only proxies for where actual evidence information is described. Also, more on the distinction between Findings and Assertions can be found here [1]._
     
