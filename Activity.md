@@ -9,7 +9,7 @@
 
 **Examples:** 
 - A Research Study performed in the Smith lab to characterize glucose levels Lepr knockout vs wild-type mice. 
-- A specific serum glucose Assay performed as part of this larger Research Study.
+- A serum glucose Assay performed as part of this larger Research Study.
 - The Curation of data from various variant frequency databases to procure Evidence Items relevant for evaluating the pathogenicity of a particular genetic variant. 
 
 ## Scope and Usage
@@ -25,8 +25,8 @@ The challenge here is that these activities can be described from various perspe
 | _has_agent_ | Agent | 1..m | An Agent or Agents that perform the Activity. |
 | _date_of_activity_ | xsd:dateTime | 1..1 | The date the activity was performed. If Activity spanned multiple days, it is common to record the end date, or use date_ended and date_started properties. |
 | _has_input_ |  Material Entity or Information Content Entity | 1..m | An entity that is present as input at the beginning of an Activity. |
-| _has_output_ | Information Content Entity | 1..m | An entity output from the activity - given scope of SEPIO this will always be an ICE. |
-| _has_part_ | Activity | 0..m | A smaller task or process that is part of some larger Activity, e.g. a particular Assay or data processing task performed in a Research Study. |
+| _has_output_ | Material Entity or Information Content Entity | 1..m | An entity output from the activity - given scope of SEPIO this will always be an ICE. |
+| _has_part_ | Activity | 0..m | A smaller task or process that is part of some larger Activity, e.g. a particular technique, assay or data processing task performed in a Research Study. |
 
 ------------
 
