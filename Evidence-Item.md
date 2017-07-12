@@ -6,8 +6,8 @@
   
 **Subtypes:** `Evidence Statement`, `Evidence Data`
   
-**Description**: An Evidence Item is simply an Information Content Entity (ICE) that realizes an 'Evidence Role', through its use in evaluating the validity of some Proposition. SEPIO describes the most common types of artifacts referenced as evidence in curated knowledgebases, including those below: 
-1.  **Measured Data Items:** e.g. a '548.5 mg/dl' measurement of blood glucose in mutant mice.
+**Description**: An Evidence Item is simply an Information Content Entity (ICE) that realizes an 'Evidence Role', through its use in evaluating the validity of some Proposition. The most common types of information artifacts referenced as evidence include: 
+1. **Measured Data Items:** e.g. a '548.5 mg/dl' measurement of blood glucose in mutant mice.
 2. **Derived Statistical Calculations:** - e.g. a 1.3951e-24 p-value statistic indicating a significant increase relative to wild-type mice.
 3.  **Data Figures or Tables:** e.g. a figure or table that presents the data or statistics or statistics above
 4. **Study Findings:** e.g. the outcome of a specific study reporting that _"C57/BL6 Lepr knock-out mice showed increase blood glucose concentrations after 2 weeks on high-fat diets relative to WT mice"_  
