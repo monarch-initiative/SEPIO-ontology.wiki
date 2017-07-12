@@ -12,16 +12,20 @@ In the SEPIO model, the **Assertion** is supported by one **Evidence Line** type
 
 ![untitled 1](https://user-images.githubusercontent.com/5184212/28134867-2fc83142-66f9-11e7-9273-54dee81b343b.jpg)
 
-The RDF data depicted above was created by the [Monarch Initiative](https://monarchinitiative.org/) ETL pipeline.  Each node in the graph represents an instance (i.e. an OWL individual) with its IRI (and a label where applicable) shown in bold, and its type IRI and label shown non-bolded below. IRIs are shown as compact CURIEs (link), whose prefix expansions are shown below.  IRIs are based on existing identifier systems where possible (e.g. PMID, ZFIN). Where no such identifiers exist for a node, it is treated as an anonymous individual (i.e. 'blank node'), or given a hash-based IRI in the Monarch namespace.  
+**Graph Description:**
+- The RDF data depicted above was created by the [Monarch Initiative](https://monarchinitiative.org/) ETL pipeline.  
+- Each node in the graph represents an instance (i.e. an OWL individual) with its IRI (and a label where applicable) shown in bold, and its type IRI and label shown non-bolded below. 
+- IRIs are shown as compact CURIEs (link), whose prefix expansions are shown below.  
+- IRIs are based on existing identifier systems where possible (e.g. PMID, ZFIN). Where no such identifiers exist for a node, it is treated as an anonymous individual (i.e. 'blank node'), or given a hash-based IRI in the Monarch namespace.  
 
 -------------
 
 **Prefix Expansions:**  
-MONARCH:  http://www.monarchinitiative.org/MONARCH_  
-SEPIO: http://purl.obolibrary.org/obo/SEPIO_  
-DC: http://purl.org/dc/elements/1.1/  
-SIO: http://semanticscience.org/resource/SIO_  
-PMID: http://www.ncbi.nlm.nih.gov/pubmed/ 
+- MONARCH:  http://www.monarchinitiative.org/MONARCH_  
+- SEPIO: http://purl.obolibrary.org/obo/SEPIO_  
+- DC: http://purl.org/dc/elements/1.1/  
+- SIO: http://semanticscience.org/resource/SIO_  
+- PMID: http://www.ncbi.nlm.nih.gov/pubmed/ 
  
 -------------
 
