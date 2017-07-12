@@ -10,7 +10,7 @@
 1.  **Measured Data Items:** e.g. a '548.5 mg/dl' measurement of blood glucose in mutant mice.
 2. **Derived Statistical Calculations:** - e.g. a 1.3951e-24 p-value statistic indicating a significant increase relative to wild-type mice.
 3.  **Data Figures or Tables:** e.g. a figure or table that presents the data or statistics or statistics above
-4. **Study Findings:** e.g. the outcome of a specific study reporting that "C57/BL6 Lepr knock-out mice showed increase blood glucose concentrations after 2 weeks on high-fat diets relative to WT mice"  
+4. **Study Findings:** e.g. the outcome of a specific study reporting that _"C57/BL6 Lepr knock-out mice showed increase blood glucose concentrations after 2 weeks on high-fat diets relative to WT mice"_  
 5. **Prior Assertions:** An assertion stating that "Lpr1 leptin receptor mutations can lead to diabetes".
 
 SEPIO makes a high level distinction between Evidence Items that are more elemental data and those that are higher-order Statements based on such data. The former are considered as `Evidence Data`, and would include 1, 2, and 3 in the list above. The latter are considered `Evidence Statements`, and would include items 4 and 5 above. Here, Findings are statements reporting observed findings from a particular experiment or study, while Assertions are statements that derive from some degree of inference based on the evaluation of evidence. More on this distinction here [1].
