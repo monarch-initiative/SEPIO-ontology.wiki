@@ -7,6 +7,9 @@
 
 **Subtypes:**  `Research Study`, `Assay`, `Curation`, `Contribution`, . . . 
 
+**Description**:
+SEPIO uses the prov:Activity class to represent this concept, which it classifies as a subtype of the BFO:0000015 'process' class. At the position indicated int he diagram above, the Activity is typically a Research Study or some experiment or assay performed in the context of a study, which generates information used as evidence.
+
 **Examples:** 
 - A Research Study performed in the Smith lab to characterize glucose levels Lepr knockout vs wild-type mice. 
 - A serum glucose Assay performed as part of this larger Research Study.
