@@ -13,7 +13,7 @@
 4. **Study Findings:** e.g. the outcome of a specific study reporting that _"C57/BL6 Lepr knock-out mice showed increase blood glucose concentrations after 2 weeks on high-fat diets relative to WT mice"_  
 5. **Prior Assertions:** An assertion stating that "Lpr1 leptin receptor mutations can lead to diabetes".
 
-SEPIO makes a high level distinction between Evidence Items that are more elemental data and those that are higher-order Statements based on such data. The former are considered as `Evidence Data`, and would include 1, 2, and 3 in the list above. The latter are considered `Evidence Statements`, and would include items 4 and 5 above. Here, Findings are statements reporting observed findings from a particular experiment or study, while Assertions are statements that derive from some degree of inference based on the evaluation of evidence. More on this distinction here [1].
+SEPIO makes a high level distinction between Evidence Items that are more elemental data and those that are higher-order Statements based on such data. The former are considered as `Evidence Data`, and would include 1, 2, and 3 in the list above. The latter are considered `Evidence Statements`, and would include items 4 and 5 above. More on the distinction between Findings and Assertions is here [1].
   
 Finally, note that Publications are not considered Evidence Items in the SEPIO model, as they are only proxies for where actual evidence information is described.
 
