@@ -6,7 +6,10 @@
 
 **Subtypes:** n/a
 
-**Description**: The scope of a particular Contribution is constrained to include only the actions of a particular Agent. Contribution instances can be used to describe when, where, how (e.g. what roles were played), and on whose behalf these actions were performed.
+**Description**: The scope of a particular Contribution is constrained to include only the actions of a particular Agent toward the creation, modification, or evaluation of an entity. This may span a single period of time, or multiple sessions of work. 
+
+## Scope and Usage
+Contribution instances can be used instead of direct links to an Agent, in cases where additional context about the Contribution made by the Agent need to be captured - e.g. to describe when, where, how, and on whose behalf.  
 
 ## Attributes
 
