@@ -10,7 +10,7 @@ Our exemplar Assertion states that _"The ndr2<sup>tf219/tf219</sup>;shha<sup>Df(
   
 In the SEPIO model, the **Assertion** is supported by one **Evidence Line** typed as an instance of the 'experimental evidence' ECO class. The cited figure represents an **Evidence Item** supporting this **Evidence Line**, and the curated publication is a supporting reference that describes this evidence.  
 
-![zfin cmap](https://user-images.githubusercontent.com/5184212/27982506-d49a4386-6357-11e7-9c7f-5021847444c3.jpg)
+![untitled 1](https://user-images.githubusercontent.com/5184212/28134867-2fc83142-66f9-11e7-9273-54dee81b343b.jpg)
 
 The RDF data depicted above was created by the [Monarch Initiative](https://monarchinitiative.org/) ETL pipeline.  Each node in the graph represents an instance (i.e. an OWL individual) with its IRI (and a label where applicable) shown in bold, and its type IRI and label shown non-bolded below. IRIs are shown as compact CURIEs (link), whose prefix expansions are shown below.  IRIs are based on existing identifier systems where possible (e.g. PMID, ZFIN). Where no such identifiers exist for a node, it is treated as an anonymous individual (i.e. 'blank node'), or given a hash-based IRI in the Monarch namespace.  
 
