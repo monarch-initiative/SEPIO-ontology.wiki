@@ -61,9 +61,9 @@ Read more about these core concepts and their attributes in the SEPIO model here
 The core ontology described above is the first step toward  the development of a larger SEPIO Framework
 of models, ontologies, and tools to support implementation of and computation over SEPIO-compliant data. The framework will have three components:
 
-1. Data Models: A generic semantic data model complemented by 'profiles' that extend the core model to support domain and application- specific use cases.
-2. Supporting Ontologies: A set of modules from orthogonal ontologies providing standardized terms for the consistent and interoperable collection of semantically enriched metadata.
-3. Supporting Tools: A suite of tools supporting metadata curation, ontology creation, data integration, and evidence-based evaluation of scientific claims.
+1. **Data Models:** A generic semantic data model complemented by 'profiles' that extend the core model to support domain and application- specific use cases.
+2. **Supporting Ontologies:** A set of modules from orthogonal ontologies providing standardized terms for the consistent and interoperable collection of semantically enriched metadata.
+3. **Supporting Tools:** A suite of tools supporting metadata curation, ontology creation, data integration, and evidence-based evaluation of scientific claims.
 
 Plans for developing such a Framework are further described here [8].
 
