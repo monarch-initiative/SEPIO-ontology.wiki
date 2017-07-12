@@ -1,4 +1,4 @@
-![sepio-wiki_022](https://user-images.githubusercontent.com/5184212/28143022-57c8f2c0-6718-11e7-8b1b-fe98e94bd151.j
+![sepio-wiki_022](https://user-images.githubusercontent.com/5184212/28143022-57c8f2c0-6718-11e7-8b1b-fe98e94bd151.jpg
 
 **Definition:** The part played by a particular Agent in the creation, modification, assessment, or destruction of an artifact.
   
