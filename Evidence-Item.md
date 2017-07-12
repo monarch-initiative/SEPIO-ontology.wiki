@@ -1,7 +1,6 @@
 ![sepio-wiki_014](https://user-images.githubusercontent.com/5184212/28091349-49395c24-6644-11e7-9b57-58d6bf1d69f0.jpg)
 
-**Definition:**  An Evidence Item is any Information that is used to evaluate the validity of a Proposition put forth by an Assertion.   
-Evidence Item is shown parenthetically above because it is a 'defined class' in SEPIO, representing any piece of Information that plays an evidence role.
+**Definition:**  An Evidence Item is any Information that is used to evaluate the validity of a Proposition put forth by an Assertion. Evidence Item is shown parenthetically above because it is a 'defined class' in SEPIO, representing any piece of Information that plays an evidence role.
   
 **Supertypes:** `Information Content Entity`
   
