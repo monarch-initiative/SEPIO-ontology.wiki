@@ -1,3 +1,7 @@
+**_NOTE - THIS PAGE STILL UNDER DEVELOPMENT.  FINAL TEXT COMING SOON_**
+
+--------------
+
 ![sepio-wiki_017](https://user-images.githubusercontent.com/5184212/28137596-bcb8a5f6-6702-11e7-8173-4584b5dbb730.jpg)
 
 **Definition:** An Evidence Line`represents an independent and meaningful argument for or against a particular Proposition 
