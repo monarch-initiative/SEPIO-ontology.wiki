@@ -1,5 +1,9 @@
 This page defines SEPIO core concepts and presents key attributes used to describe them in SEPIO data models. More in depth description of each concept and their scope and use in SEPIO models can be found in the individual **Core Concept Pages** to the right.
 
+<sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Incormation-Content-Entity-(ICE)) |  [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Assertion) |  [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#/Contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Proposition) </sub>
+
+--------------
+
 ## Information Content Entity (ICE)
 An Information Content Entity (ICE) is an entity that is about something. ICEs are abstract (non-physical) entities that represent the information encoded in physical artifacts such as photographs, books, or digital storage medium (as opposed to the physical medium itself).
 
@@ -46,10 +50,10 @@ Assertion inherits from Information Content Entity, and adds the following attri
 ----------------
 
 ## Evidence Item
-An Evidence Item is any Information that is used to evaluate the validity of a Proposition put forth by an Assertion. Evidence Item is shown parenthetically above because it is a 'defined class' in SEPIO, representing any piece of Information that plays an evidence role.
+An Evidence Item is any Information that is used to evaluate the validity of a Proposition put forth by an Assertion. Evidence Item is a 'defined class' in SEPIO, representing any piece of Information that plays an evidence role.
 
 ### Attributes
-Other than holding an 'Evidence Role', the Evidence Item class is assigned no specific attributes besides those inherited from its parent ICE class.
+Evidence Item inherits all attributes of Information Content Entity, and additionally holds an 'Evidence Role'.
 
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
@@ -104,3 +108,39 @@ An Agent is something that bears some form of responsibility for an activity tak
 |------|---------|---------|---------------------|
 | _contributed_to_ | Entity | 0..m | An entity whose creation, modification, or assessment an Agent has contributed. |
 | _member_of_ | Organization  | 0..m  | An Organization in which the Agent is a member. |
+
+<sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Incormation-Content-Entity-(ICE)) |  [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Assertion) |  [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#/Contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Proposition) </sub>
+
+----------------
+
+## Contribution
+The part played by a particular Agent in the creation, modification, assessment, or destruction of an artifact. The scope of a particular Contribution is constrained to include only the actions of a particular Agent toward the creation, modification, or evaluation of an entity. This may span a single period of time, or multiple sessions of work. 
+
+### Attributes
+
+| Property | Value Type| Cardinality | Description |
+|------|---------|---------|---------------------|
+| _has_agent_ | Agent | 1..1 | The Agent making the Contribution. |
+| _date_of_contribution_ | xsd:dateTime | 1..1 | The date the Contribution was made. |
+| _realizes_  | Agent Role | 1..m | A role realized in the act of contributing, indicating a specific type of contribution made (e.g. Creator, Validator, Curator). | 
+| _performed_on_behalf_of_ | Agent | 0..m | A separate Agent, typically an organization, on whose behalf an Agent makes a Contribution. |
+
+
+<sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Incormation-Content-Entity-(ICE)) |  [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Assertion) |  [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#/Contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Proposition) </sub>
+
+----------------
+
+## Proposition
+**Definition:** Propositions are abstract entities representing the sharable meaning expressed in a particular Assertion. 
+Propositions express the core fact or meaning that is put forth as true in an Assertion.  They are 'sharable' in that the same Proposition can be expressed in separate Assertions made by different Agents, on different occasions.
+
+### Attributes
+
+| Property | Value Type| Cardinality | Description |
+|------|---------|---------|---------------------|
+| _asserted_in_ | Assertion | 1..m | An Assertion that puts forth the Proposition as true. |
+| _has_evidence_line_ | Evidence Line | 1..m | An Evidence Line that is used to evaluate the validity of the Proposition. |
+
+<sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Incormation-Content-Entity-(ICE)) |  [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Assertion) |  [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#/Contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Proposition) </sub>
+
+-----------------
