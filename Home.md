@@ -14,26 +14,26 @@ The central axis of SEPIO defines the relationship between **Assertions**, **Evi
 ![sepio-wiki_023](https://user-images.githubusercontent.com/5184212/28144547-f004bd46-6720-11e7-887c-f4ad9291d646.jpg)
 
 ### (1) [Assertion](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion)
-- **Description:** An Assertion is an evidence-based statement made by a particular Agent on particular occasion, often following rules specified in some **Assertion Method**.  **Assertions** can be supported or disputed by one or more **Evidence Line**.
+- **Description:** An Assertion is an evidence-based statement made by a particular Agent on particular occasion, often following rules specified in some Assertion Method.  Assertions can be supported or disputed by one or more Evidence Line.
 - **Example:** The ENIGMA consortium’s assertion that "The DSC2:c.631-2A>G variant is pathogenic_for arrhythmogenic ventricular cardiomyopathy."
   
 ### (2) [Evidence Line](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Line)
-- **Description:** Evidence Lines represent an independent argument relevant to the validity of the proposition it puts forth. Evidence Lines are supported by one or more individual pieces of **Information**, which in this role serve as **Evidence Items**.
-- Example: The argument made for the assertion above by an agent's interpretation of the prior assertion that "The c.631-2A>G variant impairs DSC2 gene function." 
+- **Description:** Evidence Lines represent an independent argument relevant to the validity of the proposition it puts forth. Evidence Lines are supported by one or more individual pieces of Information, which in this role serve as Evidence Items.
+- **Example:** The argument made for the assertion above by an Agent's interpretation of the prior assertion that "The c.631-2A>G variant impairs DSC2 gene function." 
     
 ### (3) [Evidence Item](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Item)
 - **Description**: An Evidence Item is any Information artifact that is interpreted to evaluate the validity of a Proposition put forth by an Assertion. It is shown parenthetically above because it is a 'defined class' in SEPIO, representing any piece of Information bearing an evidence role. SEPIO organizes Evidence Items under Evidence Lines that represent the discrete arguments to which these items contribute. 
 - **Example:** Specific measurement data and statistical confidence scores from a study showing that recombinant DSC2 protein with this mutation showed impaired binding of Ca2+ ions in a HeLa cell based assay, that are used to support an Assertion that  the c.631-2A>G variant impairs DSC2 gene function. 
   
 ### (4) [Activity](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Activity)
-- **Description:** In SEPIO we are primarily concerned with Activities that generate information that is used as evidence, such as research studies, assays, or computation. SEPIO supports description of such **Activities** to capture the provenance of **Evidence Items**.
+- **Description:** In SEPIO we are primarily concerned with Activities that generate information that is used as evidence, such as research studies, assays, or computation. SEPIO supports description of such Activities to capture the provenance of Evidence Items.
 - **Example:** An in vitro Ca2+ binding assay
   
 ### (5) Publications
 - **Description:** Publications are the most common form of evidence and provenance metadata provided by curated databases. But Publications are not considered Evidence Items in the SEPIO model, as they are only proxies that point to where actual evidence information is described. 
   
 ### (6) Shortcut Relations
-- **Description:**  **Evidence Lines** can be directly linked to a supporting **Activity** or **Publication** by 'shortcut relations' (dashed lines), enabling description of the provenance of an **Evidence Line** even when particular Evidence Items are not provided. These relationships can inferred via property chains defined in the SEPIO ontology to enable interoperability of graphs asserting these different patterns (see [5]).
+- **Description:**  Evidence Lines can be directly linked to a supporting Activity or Publication by 'shortcut relations' (dashed lines), enabling description of the provenance of an Evidence Line even when particular Evidence Items are not provided. These relationships can inferred via property chains defined in the SEPIO ontology to enable interoperability of graphs asserting these different patterns (see [5]).
 
 
 The semantics and structure of the core SEPIO model directly reflect the implicit cognitive tasks that are performed in the process of making evidence-based assertions: (1) the organization of evidence into separate, meaningful arguments; (2) the evaluation of these arguments individually to determine the direction and strength of support they provide for a particular proposition; and (3) the combined assessment of all relevant arguments to make a final assertion expressing belief (or not) in this proposition. SEPIO's organization of metadata around Evidence Lines is critical to representing these perspectives. This enables assessment of the overall **quantity**, **quality**, **diversity**, and **concordance** of evidence for a particular claim - key features that support computational approaches for evidence and provenance-based evaluation [6].
