@@ -1,4 +1,4 @@
-The International Mouse Phenotyping Consortium ([IMPC](http://www.mousephenotype.org/)) database holds G2P Association as reported by centrally-coordinated phenotyping efforts. Phenotyping pipelines follow standardized workflows and reporting tools, resulting in rich and consistent evidence and provenance metadata.  
+The [International Mouse Phenotyping Consortium (IMPC)](http://www.mousephenotype.org/) database holds G2P Association as reported by centrally-coordinated phenotyping efforts. Phenotyping pipelines follow standardized workflows and reporting tools, resulting in rich and consistent evidence and provenance metadata.  
 IMPC provides the following types of provenance and evidence information for its G2P claims:
 - Values for primary phenotyping measurements
 - Values of various statistical calculations and confidence scores (e.g. standard error, p-values) 
@@ -10,6 +10,7 @@ The exemplar Assertion states that _"The Ankrd13a<Gt(RRH308)Byg/Gt(RRH308)Byg>[C
 In the SEPIO model, the **Assertion** is linked to the **Asserting Agent**, and two supporting **Evidence Lines** typed as instances of the 'mutant phenotype evidence' ECO class. The data values representing **Evidence Items** are organized under the **Evidence Line** they support. These sets of **Evidence Items** are linked to **Activity** nodes representing experimental studies, which anchor descriptions of the types of procedures that generated them, the parameter measured in these procedures, and the organizations that performed them.   
 
 ![impc example2](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/Wiki%20Docs/Images/impc%20example.jpg)
+View raw image [here](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/Wiki%20Docs/Images/impc%20example.jpg).
 
 **Graph Description:**
 - The RDF data depicted above was created by the [Monarch Initiative](https://monarchinitiative.org/) ETL pipeline.  
