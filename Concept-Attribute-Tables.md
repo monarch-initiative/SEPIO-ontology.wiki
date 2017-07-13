@@ -63,7 +63,6 @@ Other than holding an 'Evidence Role', the Evidence Item class is assigned no sp
 An Evidence Line`represents an independent and meaningful argument for or against a particular proposition.
 
 ## Attributes
-## Attributes
 Evidence Line inherits from Information Content Entity, and adds the following attributes or constraints:
 
 | Property | Value Type| Cardinality | Description |
@@ -74,3 +73,34 @@ Evidence Line inherits from Information Content Entity, and adds the following a
 | _evidence_strength_ | Value Set | 0..1  | An quality reflecting how strongly an Evidence Line supports or refutes a Proposition. Different resources often create their own value sets to capture this attribute. e.g. the [2015 ACMG guidelines](http://www.nature.com.liboff.ohsu.edu/gim/journal/v17/n5/abs/gim201530a.html) use the terms 'Very Strong', 'Strong', 'Moderate', and 'Supporting'. 
 | _evidence_strength_assessed_by_ | Agent |  0..1  | An Agent who determines the asserted strength of the Evidence Line. |
 | _date_evidence_strength_assessed_ | xsd:dateTime |  0..1  | The data and time on which the asserted strength of the Evidence Line was assessed. |
+
+<sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Incormation-Content-Entity-(ICE)) |  [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Assertion) |  [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#/Contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Proposition) </sub>
+
+----------------
+
+## Activity
+An Activity is a process occurring over time that acts upon or with entities. Activities can generate, modify, evaluate, or destroy entities, including Assertions, Evidence Lines, and Evidence Items.
+
+### Attributes
+
+| Property | Value Type| Cardinality | Description |
+|------|---------|---------|---------------------|
+| _has_agent_ | Agent | 1..m | An Agent or Agents that perform the Activity. |
+| _date_of_activity_ | xsd:dateTime | 1..1 | The date the activity was performed. If Activity spanned multiple days, it is common to record the end date, or use date_ended and date_started properties. |
+| _has_input_ |  Material Entity or Information Content Entity | 1..m | An entity that is present as input at the beginning of an Activity. |
+| _has_output_ | Material Entity or Information Content Entity | 1..m | An entity output from the activity - given scope of SEPIO this will always be an ICE. |
+| _has_part_ | Activity | 0..m | A smaller task or process that is part of some larger Activity, e.g. a particular technique, assay or data processing task performed in a Research Study. |
+
+<sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Incormation-Content-Entity-(ICE)) |  [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Assertion) |  [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Evidence-Line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#/Contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#Proposition) </sub>
+
+----------------
+
+## Agent
+An Agent is something that bears some form of responsibility for an activity taking place, for the existence of an entity, or for another agent's activity. Agents typically persons, organization, or software agents who perform tasks, including making Assertions, and generating information used as evidence.
+
+### Attributes
+
+| Property | Value Type| Cardinality | Description |
+|------|---------|---------|---------------------|
+| _contributed_to_ | Entity | 0..m | An entity whose creation, modification, or assessment an Agent has contributed. |
+| _member_of_ | Organization  | 0..m  | An Organization in which the Agent is a member. |
