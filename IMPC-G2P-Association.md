@@ -9,7 +9,7 @@ The exemplar Assertion states that _"The Ankrd13a<Gt(RRH308)Byg/Gt(RRH308)Byg>[C
   
 In the SEPIO model, the **Assertion** is linked to the **Asserting Agent**, and two supporting **Evidence Lines** typed as instances of the 'mutant phenotype evidence' ECO class. The data values representing **Evidence Items** are organized under the **Evidence Line** they support. These sets of **Evidence Items** are linked to **Activity** nodes representing experimental studies, which anchor descriptions of the types of procedures that generated them, the parameter measured in these procedures, and the organizations that performed them.   
 
-![impc example2](https://user-images.githubusercontent.com/5184212/28151537-0393c792-6750-11e7-8a9c-4757c5a4960f.jpg)
+![impc example2](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/Wiki%20Docs/Images/impc%20example.jpg)
 
 **Graph Description:**
 - The RDF data depicted above was created by the [Monarch Initiative](https://monarchinitiative.org/) ETL pipeline.  
