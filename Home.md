@@ -3,7 +3,9 @@ The **Scientific Evidence and Provenance Information Ontology (SEPIO)** was deve
   
 SEPIO provides a flexible and generic model that defines a core set of concepts and relationships that capture how evidence is evaluated in the act of making a scientific assertion. The core model is suited to application in any domain, and can support the integration of data across different data models and systems [1]. SEPIO can easily be extended with domain-specific constructs to support focused applications or use cases. For example, we are developing a extensions to support representation of the detailed evidence and provenance information collected in variant interpretation workflows, implemented in tools being developed by the ClinGen consortium [2, 3, 4]. 
 
-Below we provide a brief summary of the SEPIO data model and its core terms and relationships. Refer to the "**Core Concept Pages**" in this Wiki for more detailed descriptions of these concepts and their key attributes in the SEPIO model. And see the "**Real Data Example**" pages for a selection of diverse examples of evidence and provenance data from existing databases represented using the SEPIO model. A list of these and other pages in this Wiki can be found to the right. 
+Below we provide a brief summary of the SEPIO data model and its core terms and relationships. 
+  
+Refer to the "**Core Concept Pages**" in this Wiki for more detailed descriptions of these concepts and their key attributes in the SEPIO model, and see the "**Real Data Example**" pages for a selection of diverse examples of evidence and provenance data from existing databases represented using the SEPIO model. A list of these and other pages in this Wiki can be found to the right. 
 
 -----------
 
@@ -11,8 +13,6 @@ Below we provide a brief summary of the SEPIO data model and its core terms and 
 The central axis of SEPIO defines the relationship between **Assertions**, **Evidence Lines**, and **Evidence Items** (i.e. the individual pieces of information that serve as evidence). Around these concepts, SEPIO builds the core model diagrammed below.  
 
 ![sepio-wiki_023](https://user-images.githubusercontent.com/5184212/28144547-f004bd46-6720-11e7-887c-f4ad9291d646.jpg)
-
-Brief descriptions of these core concepts are provided below.  See the 'Core Concept Pages' in the Wiki for more information about the meaning and use of each in SEPIO.
 
 ### (1) [Assertion](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion)
 - **Description:** An Assertion is an evidence-based statement made by a particular Agent on particular occasion, often following rules specified in some **Assertion Method**.  **Assertions** can be supported or disputed by one or more **Evidence Line**.
