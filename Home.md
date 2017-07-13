@@ -3,9 +3,7 @@ The **Scientific Evidence and Provenance Information Ontology (SEPIO)** was deve
   
 SEPIO provides a flexible and generic model that defines a core set of concepts and relationships that capture how evidence is evaluated in the act of making a scientific assertion. The core model is suited to application in any domain, and can support the integration of data across different data models and systems [1]. SEPIO can easily be extended with domain-specific constructs to support focused applications or use cases. For example, we are developing a extensions to support representation of the detailed evidence and provenance information collected in variant interpretation workflows, implemented in tools being developed by the ClinGen consortium [2, 3, 4]. 
 
-Below we provide a brief summary of the SEPIO data model and its core terms and relationships. 
-  
-Refer to the "**Core Concept Pages**" in this Wiki for more detailed descriptions of these concepts and their key attributes in the SEPIO model, and see the "**Real Data Example**" pages for a selection of diverse examples of evidence and provenance data from existing databases represented using the SEPIO model. A list of these and other pages in this Wiki can be found to the right. 
+Below we provide a brief summary of the SEPIO data model and its core terms and relationships. The **Core Concept Pages** to the right offer more detailed descriptions of these concepts and their key attributes in the SEPIO model, and the **Real Data Example** pages provide a diverse selection of evidence and provenance data from existing databases represented using the SEPIO model. Please post issues on our tracker [here](https://github.com/monarch-initiative/SEPIO-ontology/issues), and contact Matthew Brush with questions at brushm@ohsu.edu.
 
 -----------
 
