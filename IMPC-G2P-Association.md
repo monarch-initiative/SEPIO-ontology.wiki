@@ -1,4 +1,6 @@
-The International Mouse Phenotyping Consortium ([IMPC](http://www.mousephenotype.org/)) database holds G2P Association as reported by centrally-coordinated phenotyping efforts. Phenotyping pipelines follow standardized workflows and reporting tools, resulting in rich and consistent evidence and provenance metadata. IMPC provides the following types of provenance and evidence information for its G2P claims:
+The International Mouse Phenotyping Consortium ([IMPC](http://www.mousephenotype.org/)) database holds G2P Association as reported by centrally-coordinated phenotyping efforts. Phenotyping pipelines follow standardized workflows and reporting tools, resulting in rich and consistent evidence and provenance metadata. 
+  
+IMPC provides the following types of provenance and evidence information for its G2P claims:
 - Values for primary phenotyping measurements
 - Values of various statistical calculations and confidence scores (e.g. standard error, p-values, effect sizes) 
 - Coded representations of experimental methods and parameters they measure
