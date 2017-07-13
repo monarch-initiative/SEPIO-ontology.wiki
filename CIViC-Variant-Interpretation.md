@@ -2,7 +2,7 @@ The [Clinical Interpretations of Variants in Cancer (CIViC)](https://civic.genom
 
 CIViC curators generate "evidence statements" that present specific Study Findings as putative lines of evidence for or against a particular variant interpretation.  While the actual data support these Findings is summarized only as free text, CIVic provides some structured evidence and provenance information as well:
 - The **publication** from which the evidence statement was curated
-- An **evidence level** indicating the type and significance of the study that generated the evidence 
+- An **evidence level** indicating the type and significance of the study generating evidence 
 - A **trust rating** reflecting the quality of the evidence the curated Finding provides
 - The **agents** and **dates** of contributions to evidence statements across its lifecycle (as it is submitted, accepted, modified, and reviewed in the system). 
 
