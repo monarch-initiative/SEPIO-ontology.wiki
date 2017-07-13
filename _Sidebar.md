@@ -1,8 +1,7 @@
 ### Overview
 1. [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
 2. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
-3. [Working Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Working-Example)
-4. [Community Collaborations and Use](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Community-Collaborations-and-Use)
+3. [Concept-Attribute Tables](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables)
 
 ### Core Concept Pages
 1. [Information Content Entities](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Information-Content-Entity-(aka-Information))
