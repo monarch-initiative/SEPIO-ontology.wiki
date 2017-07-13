@@ -1,8 +1,8 @@
 The Zebrafish Information Network ([ZFIN](http://zfin.org/)) is a curated knowledgebase that curates genotype-to-phenotype (G2P) associations from the literature. ZFIN provides the following types of provenance and evidence information for G2P claims:
- - An `ECO code` indicating the type of evidence used to support the claim.
- - The `publication` that reported the curated evidence.
- - The `figure` from this publication that reports relevant evidence.
- - Key `reagents` used in experiments that generated evidence (e.g. morpholinos, DNA constructs)
+ - An **ECO code** indicating the type of evidence used to support the claim.
+ - The **publication** that reported the curated evidence.
+ - The **figure** from this publication that reports relevant evidence.
+ - Key **reagents** used in experiments that generated evidence (e.g. morpholinos, DNA constructs)
 
 This ZFIN example is provided to illustrate how SEPIO concisely represents minimal evidence and provenance information that is reported by the majority of curated knowledgebases. Subsequent examples will highlight how the SEPIO model ensures that such simple representations are interoperable with much richer and more complex accounts of evidence and provenance provided by some data sources. 
 
