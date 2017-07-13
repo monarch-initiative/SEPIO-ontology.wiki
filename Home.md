@@ -3,7 +3,7 @@ The **Scientific Evidence and Provenance Information Ontology (SEPIO)** was deve
   
 SEPIO provides a flexible and generic model that defines a core set of concepts and relationships that capture how evidence is evaluated in the act of making a scientific assertion. The core model is suited to application in any domain, and can support the integration of data across different data models and systems [1]. SEPIO can easily be extended with domain-specific constructs to support focused applications or use cases. For example, we are developing a extensions to support representation of the detailed evidence and provenance information collected in variant interpretation workflows, implemented in tools being developed by the ClinGen consortium [2, 3, 4]. 
 
-SEPIO is an OWL2 ontology developed according to OBO Foundry Principles, and uses the Basic Formal Ontology (BFO) to provide high-level structure. Where possible, it re-uses terms from orthogonal ontologies including the Evidence and Conclusion Ontology (ECO), the Ontology of Biomedical Investigations (OBI), the Information Artifact Ontology (IAO), and the Provenance Ontology (PROV-O).
+Below we provide a brief summary of the SEPIO data model and its core terms and relationships. Refer to the "**Core Concept Pages**" in this Wiki for more detailed descriptions of these concepts and their key attributes in the SEPIO model. And see the "**Real Data Example**" pages for a selection of diverse examples of evidence and provenance data from existing databases represented using the SEPIO model. A list of these and other pages in this Wiki can be found to the right. 
 
 -----------
 
@@ -17,8 +17,7 @@ Brief descriptions of these core concepts are provided below.  See the 'Core Con
 ### (1) [Assertion](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion)
 - **Description:** An Assertion is an evidence-based statement made by a particular Agent on particular occasion, often following rules specified in some **Assertion Method**.  **Assertions** can be supported or disputed by one or more **Evidence Line**.
 - **Example:** The ENIGMA consortium’s assertion that "The DSC2:c.631-2A>G variant is pathogenic_for arrhythmogenic ventricular cardiomyopathy."
-    
-	
+  
 ### (2) [Evidence Line](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Line)
 - **Description:** Evidence Lines represent an independent argument relevant to the validity of the proposition it puts forth. Evidence Lines are supported by one or more individual pieces of **Information**, which in this role serve as **Evidence Items**.
 - Example: The argument made for the assertion above by an agent's interpretation of the prior assertion that "The c.631-2A>G variant impairs DSC2 gene function." 
@@ -43,8 +42,9 @@ The semantics and structure of the core SEPIO model directly reflect the implici
 -----
 
 ## The SEPIO Framework
-The core ontology described above is the first step toward  the development of a larger SEPIO Framework
-of models, ontologies, and tools to support implementation of and computation over SEPIO-compliant data. The framework will have three components:
+SEPIO is an OWL2 ontology developed according to OBO Foundry Principles, and uses the Basic Formal Ontology (BFO) to provide high-level structure. Where possible, it re-uses terms from orthogonal ontologies including the Evidence and Conclusion Ontology (ECO), the Ontology of Biomedical Investigations (OBI), the Information Artifact Ontology (IAO), and the Provenance Ontology (PROV-O).
+
+Development of this core ontology described above is the first step toward establishing a larger SEPIO Framework comprised of SEPIO-based data models and tools to support implementation of and computation over SEPIO data. The framework will have three components:
 
 1. **Data Models:** A generic semantic data model complemented by 'profiles' that extend the core model to support domain and application- specific use cases.
 2. **Supporting Ontologies:** A set of modules from orthogonal ontologies providing standardized terms for the consistent and interoperable collection of semantically enriched metadata.
