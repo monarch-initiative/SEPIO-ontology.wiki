@@ -16,7 +16,7 @@ In the SEPIO model, the **Assertion** is supported by one **Evidence Line** type
 - The RDF data depicted above was created by the [Monarch Initiative](https://monarchinitiative.org/) ETL pipeline.  
 - Each node in the graph represents an instance (i.e. an OWL individual) with its IRI (and a label where applicable) shown in bold, and its type IRI and label shown non-bolded below. 
 - IRIs are shown as compact CURIEs (link), whose prefix expansions are shown below.  
-- IRIs are based on existing identifier systems where possible (e.g. PMID, ZFIN). Where no such identifiers exist for a node, it is treated as an anonymous individual (i.e. 'blank node'), or given a hash-based IRI in the Monarch namespace.  
+- Instance IRIs are based on existing identifier systems where possible (e.g. PMID, ZFIN). Where no such identifiers exist for a node, it is treated as an anonymous individual (i.e. 'blank node'), or given a hash-based IRI in the Monarch namespace.  
   
   
 **Prefix Expansions:**  
