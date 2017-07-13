@@ -1,5 +1,7 @@
 This page defines SEPIO core concepts and presents key attributes used to describe them in SEPIO data models. More in depth description of each concept and their scope and use in SEPIO models can be found in the individual **Core Concept Pages** to the right.
 
+_**To Do: Add concept diagram of full model.**_
+
 <sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#information-content-entity-ice) |  [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#assertion) |  [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#evidence-item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#evidence-line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#proposition) </sub>
 
 --------------
