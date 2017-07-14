@@ -65,7 +65,7 @@ Evidence Item inherits all attributes of Information Content Entity, and additio
 ----------------
 
 ## Evidence Line
-An Evidence Line`represents an independent and meaningful argument for or against a particular proposition.
+An Evidence Line represents an independent and meaningful argument for or against a particular proposition. 
 
 ## Attributes
 Evidence Line inherits from Information Content Entity, and adds the following attributes or constraints:
