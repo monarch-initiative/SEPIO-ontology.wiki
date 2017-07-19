@@ -64,7 +64,7 @@ Evidence Item inherits all attributes of Information Content Entity, and additio
 
 ----------------
 
-## Evidence Line
+# Evidence Line
 An Evidence Line represents an independent and meaningful argument for or against a particular proposition. 
 
 ### Attributes
@@ -83,7 +83,7 @@ Evidence Line inherits from Information Content Entity, and adds the following a
 
 ----------------
 
-## Activity
+# Activity
 An Activity is a process occurring over time that acts upon or with entities. Activities can generate, modify, evaluate, or destroy entities, including Assertions, Evidence Lines, and Evidence Items.
 
 ### Attributes
@@ -100,7 +100,7 @@ An Activity is a process occurring over time that acts upon or with entities. Ac
 
 ----------------
 
-## Agent
+# Agent
 An Agent is something that bears some form of responsibility for an activity taking place, for the existence of an entity, or for another agent's activity. Agents typically persons, organization, or software agents who perform tasks, including making Assertions, and generating information used as evidence.
 
 ### Attributes
@@ -114,7 +114,7 @@ An Agent is something that bears some form of responsibility for an activity tak
 
 ----------------
 
-## Contribution
+# Contribution
 The part played by a particular Agent in the creation, modification, assessment, or destruction of an artifact. The scope of a particular Contribution is constrained to include only the actions of a particular Agent toward the creation, modification, or evaluation of an entity. This may span a single period of time, or multiple sessions of work. 
 
 ### Attributes
@@ -130,7 +130,7 @@ The part played by a particular Agent in the creation, modification, assessment,
 
 ----------------
 
-## Proposition
+# Proposition
 **Definition:** Propositions are abstract entities representing the sharable meaning expressed in a particular Assertion. 
 Propositions express the core fact or meaning that is put forth as true in an Assertion.  They are 'sharable' in that the same Proposition can be expressed in separate Assertions made by different Agents, on different occasions.
 
