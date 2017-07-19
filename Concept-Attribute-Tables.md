@@ -6,7 +6,7 @@ _**To Do: Add concept diagram of full model.**_
 
 --------------
 
-## Information Content Entity (ICE)
+# Information Content Entity (ICE)
 An Information Content Entity (ICE) is an entity that is about something. ICEs are abstract (non-physical) entities that represent the information encoded in physical artifacts such as photographs, books, or digital storage medium (as opposed to the physical medium itself).
 
 ### Attributes 
@@ -27,7 +27,7 @@ The attributes below apply generally to any type of ICE, and are inherited by al
 
 ----------------
 
-## Assertion
+# Assertion
 A statement of purported truth, as made by a particular agent on a particular occasion. Also known as a 'Claim'. Assertions put forth a proposition that the Agent purports to be true. SEPIO describes 'scientific' Assertions in particular, which are the result of some inference or conclusion drawn from a critical evaluation of evidence.
 
 ### Attributes
@@ -50,7 +50,7 @@ Assertion inherits from Information Content Entity, and adds the following attri
 
 ----------------
 
-## Evidence Item
+# Evidence Item
 An Evidence Item is any Information that is used to evaluate the validity of a Proposition put forth by an Assertion. Evidence Item is a 'defined class' in SEPIO, representing any piece of Information that plays an evidence role.
 
 ### Attributes
@@ -67,7 +67,7 @@ Evidence Item inherits all attributes of Information Content Entity, and additio
 ## Evidence Line
 An Evidence Line represents an independent and meaningful argument for or against a particular proposition. 
 
-## Attributes
+### Attributes
 Evidence Line inherits from Information Content Entity, and adds the following attributes or constraints:
 
 | Property | Value Type| Cardinality | Description |
