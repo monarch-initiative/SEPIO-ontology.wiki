@@ -73,11 +73,11 @@ Evidence Line inherits from Information Content Entity, and adds the following a
 | Property | Value Type| Cardinality | Description |
 |------|---------|---------|---------------------|
 |_has_evidence_item_ | Evidence Item | 1..m | The individual information entities (Evidence Items) that support the argument the Evidence Line represents. |
-|_has_supporting_activity_ | Activity | 0..m  |  Activities (studies, assays, computation, curation) that generated Evidence Items that comprise the Evidence Line |
-|_has_supporting_reference_ | Document| 0..m | Citable documents or reports (e.g. journal articles) that describe Evidence Items that comprise the Evidence Line. |
-| _evidence_strength_ | Value Set | 0..1  | An quality reflecting how strongly an Evidence Line supports or refutes a Proposition. Different resources often create their own value sets to capture this attribute. e.g. the [2015 ACMG guidelines](http://www.nature.com.liboff.ohsu.edu/gim/journal/v17/n5/abs/gim201530a.html) use the terms 'Very Strong', 'Strong', 'Moderate', and 'Supporting'. 
-| _evidence_strength_assessed_by_ | Agent |  0..1  | An Agent who determines the asserted strength of the Evidence Line. |
-| _date_evidence_strength_assessed_ | xsd:dateTime |  0..1  | The data and time on which the asserted strength of the Evidence Line was assessed. |
+| _evidence_strength_ | Value Set | 0..1  | An quality reflecting how strongly an Evidence Line supports or refutes a Proposition. Different resources often create their own value sets to capture this attribute (e.g. 'very strong', 'strong', 'moderate'). |
+| _evidence_strength__ _assessed_by_ | Agent |  0..1  | An Agent who determines the asserted strength of the Evidence Line. |
+| _date_evidence__ _strength_assessed_ | xsd:dateTime |  0..1  | The data and time on which the asserted strength of the Evidence Line was assessed. | 
+|_has_supporting__ _activity_ | Activity | 0..m  |  A shortcut relation that links directly to activities (studies, assays, computation, curation) that generated Evidence Items contributing to the Evidence Line. |
+|_has_supporting__ _reference_ | Document| 0..m | A shortcut relation that links directly to citable documents or reports that describe Evidence Items contributing to the Evidence Line. | 
 
 <sub> **Jump to:** [**Information Content Entity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#information-content-entity-ice) |  [**Assertion**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#assertion) |  [**Evidence Item**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#evidence-item) | [**Evidence Line**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#evidence-line) | [**Agent**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#agent) | [**Activity**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#activity) | [**Contribution**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#contribution) | [**Proposition**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables#proposition) </sub>
 
