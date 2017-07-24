@@ -6,7 +6,7 @@
 
 **Subtypes:**  `Experimental Evidence`, `Mutant Phenotype Evidence`, `Author Statement`, `Sequence Similarity Evidence`, `Allele Frequency Evidence`, . . .
 
-**Description**:  
+## Description  
 The act of formulating an evidence-based Assertion involves the cognitive task of organizing and interpreting relevant information as contributing to distinct arguments for or against the proposition the Assertion puts forth. An Evidence Line represents an independent and meaningful argument that arises from such a process. 
 
 To qualify as an Evidence Line, this argument must be independently significant as evidence - i.e. it must be capable of affecting the probability of accepting the target proposition as true. This does not mean, however, that it is independently sufficient to establish belief in the Proposition, as additional Evidence Lines may be required to ultimately accept the Proposition as true. For example, in the ACMG framework establishes 'absence in population databases' as a type of Evidence Line that can argue for the pathogenicty of a particular variant. But this argument alone is not considered sufficient to establish a variant's pathogencity, as the other types of evidence are additionally required to establish the truth of this Proposition (e.g. a line of evidence demonstrating the variant to have a deleterious effect on protein function, or showing it to segregate with disease features in a family tree).
