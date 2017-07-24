@@ -1,7 +1,7 @@
 ![sepio-wiki_012](https://user-images.githubusercontent.com/5184212/28085569-f3c9054a-6630-11e7-90db-22e12a3d73bc.jpg)
   
-**Definition:** A statement of purported truth, as made by a particular agent on a particular occasion. Also known as a 'Claim'.
- 
+**Definition:** A statement of purported truth, as made by a particular agent on a particular occasion, based on the evaluation of one or more lines of evidence. Also known as a 'Claim'.
+
   
 **Supertypes:** `Information Content Entity` > `Statement`
 
