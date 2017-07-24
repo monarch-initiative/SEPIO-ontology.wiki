@@ -12,8 +12,8 @@ This example illustrates how SEPIO models conflicting lines of evidence for a pa
 
 In the SEPIO model, the main **Assertion** is linked to two **Evidence Lines** - one _supporting_ the proposition it puts forth and one _disputing_ it. The asserted strength of each **Evidence Line** is captured using scores from CIViC's '5-star' system. Each CIViC evidence statement is represented as a **Study Finding**, and linked to the type of study that generated it, and the **Publication** that described it. Finally, SEPIO can represent the various contributions made by curators to the evidence statement - shown here for the curator who initially accepted the statement into the system.
 
-![civic-example](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/Wiki%20Docs/Images/civic_example_2.jpg)
-View raw image [here](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/Wiki%20Docs/Images/civic_example_2.jpg).
+![civic-example](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/Wiki%20Images/civic_example_2.jpg)
+View raw image [here](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/Wiki%20Images/civic_example_2.jpg).
 
 **Graph Description:**
 - The RDF data depicted above was created by the [Monarch Initiative](https://monarchinitiative.org/) ETL pipeline.  
