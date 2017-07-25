@@ -17,7 +17,7 @@ This does not mean that the observations a Finding reports are necessarily accur
 
 2. `Assertions` are Statements that put forth a particular proposition as true.  Unlike Findings, Assertions derive from some degree of inference based on the evaluation of evidence, and state a proposition that may or may not be true. More on Assertions can be found here [[1](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion)].
 
-This distinction between Findings and Assertions is important because the ultimate truth of a Finding does not depend on an evaluation of evidence in the same way that the truth of and Assertion does.  Accordingly, any data related to an Finding is not treated as evidence, and captured as supporting data for the Finding.
+This distinction between Findings and Assertions is important because the ultimate truth of a Finding does not depend on an evaluation of evidence in the same way that the truth of and Assertion does.  Accordingly, any data supporting a Finding is not treated as evidence, and captured instead simply as supporting_data for the Finding.
 
 ## References
 1. https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion
