@@ -74,7 +74,7 @@ Evidence Line inherits from Information Content Entity, and adds the following a
 |------|---------|---------|---------------------|
 |_has_evidence_item_ | Evidence Item | 1..m | The individual information entities (Evidence Items) that support the argument the Evidence Line represents. |
 | _evidence_strength_ | Value Set | 0..1  | An quality reflecting how strongly an Evidence Line supports or refutes a Proposition. Different resources often create their own value sets to capture this attribute (e.g. 'very strong', 'strong', 'moderate'). |
-| _evidence_strength__ _assessed_by_ | Agent |  0..1  | An Agent who determines the asserted strength of the Evidence Line. |
+| _evidence_has_strength__ _assessed_by_ | Agent |  0..1  | An Agent who determines the asserted strength of the Evidence Line. |
 | _date_evidence__ _strength_assessed_ | xsd:dateTime |  0..1  | The data and time on which the asserted strength of the Evidence Line was assessed. | 
 |_has_supporting__ _activity_ | Activity | 0..m  |  A shortcut relation that links directly to activities (studies, assays, computation, curation) that generated Evidence Items contributing to the Evidence Line. |
 |_has_supporting__ _reference_ | Document| 0..m | A shortcut relation that links directly to citable documents or reports that describe Evidence Items contributing to the Evidence Line. | 
