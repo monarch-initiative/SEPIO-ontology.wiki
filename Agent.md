@@ -7,7 +7,7 @@
 **Subtypes:** `Person`, `Organization', `Software Agent`
   
 **Description**:  
-Agents typically persons, organization, or software who perform tasks, including making Assertions, and generating information used as evidence. SEPIO uses the prov:Agent class to represent this concept.
+Agents typically persons, organizations, or software that perform tasks, including making Assertions, and generating information used as evidence. SEPIO uses the prov:Agent class to represent this concept.
   
 ## Scope and Usage
 Agents can be directly linked to all material or information entities to which they contribute described in a SEPIO model using properties in the `has_contributor` hierarchy, or Activities in which they participate using the `has_agent` property. Examples of how these properties can be used can be seen in the diagram above. In addition, SEPIO defines a Contribution class that reifies the has_contributor relationship to allow recording of additional context about an Agent's contribution (e.g. the roles played by different Agents in creating an artifact, or an Organization on whose behalf an Agent's contribution was made). For more see here [[1](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Contribution)].
