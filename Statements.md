@@ -17,7 +17,7 @@ In SEPIO, a high-level distinction is made between Statements that are  'Finding
 
 2. **Assertions** are Statements that put forth a particular proposition as true.  Unlike Findings, Assertions derive from some degree of inference based on a subjective interpretation of evidence, and often make broader claims about the types or categories to which study participants belong. More on Assertions can be found here [[1](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion)].
   
-This distinction is important because the validity of a finding does not depend on evidence in the same way that the validity of an assertion does. This has modeling implications for Findings and Assertions are linked to information that supports them - specifically that Assertion-level statements are linked to supporting data through Evidence Lines, while Finding-level statements are linked directly to any data that support it. 
+This distinction is important because the validity of a finding does not depend on evidence in the same way that the validity of an assertion does. This has modeling implications for Findings and Assertions are linked to information that supports them - specifically that Assertion-level statements are linked to supporting data through Evidence Lines, while Finding-level statements are linked directly to any data that support it. Finding objects are used in the data simply to group data items that came for the same study, and provide an anchor from which to hang a free-text description of the results of the study.
 
 ## References
 1. https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion
