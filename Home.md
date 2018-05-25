@@ -17,7 +17,7 @@ The central axis of SEPIO defines the relationship between **Assertions**, **Evi
 - **Example:** The ENIGMA consortium’s assertion that "The DSC2:c.631-2A>G variant is pathogenic_for arrhythmogenic ventricular cardiomyopathy."
   
 ### (2) [Evidence Line](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Line)
-- **Description:** Evidence Lines represent an independent argument relevant to the validity of the proposition it puts forth. Evidence Lines are supported by one or more individual pieces of Information, which in this role serve as Evidence Items.
+- **Description:** Evidence Lines represent an independent, meaningful arguments relevant to the validity of an assertion. Evidence Lines are supported by one or more individual pieces of Information, which in this role serve as Evidence Items.
 - **Example:** The argument made for the assertion above by an Agent's interpretation of the prior assertion that "The c.631-2A>G variant impairs DSC2 gene function." 
     
 ### (3) [Evidence Item](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Item)
@@ -29,12 +29,13 @@ The central axis of SEPIO defines the relationship between **Assertions**, **Evi
 - **Example:** An in vitro Ca2+ binding assay
   
 ### (5) Publications
-- **Description:** Publications are the most common form of evidence and provenance metadata provided by curated databases. But Publications are not considered Evidence Items in the SEPIO model, as they are only proxies that point to where actual evidence information is described. 
+- **Description:** Publications are the most common maens of providing evidence and provenance informtion in curated databases. But a reference to a publication is not considered an Evidence Item in the SEPIO model, as it  is  only a pointer to where actual evidence information is described. The referenced Publication contains/describes evidence, but itself is not evidence.
   
 ### (6) Shortcut Relations
 - **Description:**  Evidence Lines can be directly linked to a supporting Activity or Publication by 'shortcut relations' (dashed lines), enabling description of the provenance of an Evidence Line even when particular Evidence Items are not provided. These relationships can inferred via property chains defined in the SEPIO ontology to enable interoperability of graphs asserting these different patterns (see [5]).
 
-The semantics and structure of the core SEPIO model directly reflect the implicit cognitive tasks that are performed in the process of making evidence-based assertions. These include: (1) the organization of evidence information into separate, meaningful arguments; (2) the evaluation of these arguments to determine the direction and strength of support they provide for a particular proposition; and (3) the combined assessment of these arguments to make a final assertion expressing belief (or not) in this proposition. By capturing these perspectives, SEPIO enables assessment of the overall **quantity**, **quality**, **diversity**, and **concordance** of evidence for a particular claim - key features that support computational approaches for evidence and provenance-based evaluation [6].
+
+The semantics and structure of the core SEPIO model directly reflect the implicit cognitive tasks that are performed in the process of making evidence-based assertions: (1) the organization of evidence into separate, meaningful arguments; (2) the evaluation of these arguments individually to determine the direction and strength of support they provide for a particular proposition; and (3) the combined assessment of all relevant arguments to make a final assertion expressing belief (or not) in this proposition. SEPIO's organization of metadata around Evidence Lines is critical to representing these perspectives. This enables assessment of the overall **quantity**, **quality**, **diversity**, and **concordance** of evidence for a particular claim - key features that support computational approaches for evidence and provenance-based evaluation [6].
 
 -----
 
@@ -48,7 +49,9 @@ Development of this core ontology is the first step toward establishing a larger
 3. **Supporting Tools:** A suite of tools supporting metadata curation, ontology creation, data integration, and evidence-based evaluation of scientific claims.
 
 Plans for developing such a Framework are further described here [7].
-
+  
+SEPIO is an open source ontology, implemented in OWL2 under a [Creative Commons 3.0 BY-SA license](https://creativecommons.org/licenses/by-sa/2.0/).
+    
 ## References
 
 1. Real Data Examples pages
