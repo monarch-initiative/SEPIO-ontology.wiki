@@ -1,6 +1,6 @@
-In collaboration with SEPIO developers, the ClinGen Data Model Working Group created a SEPIO Profile to support creation and exchange of  "Variant Pathogenicity Interpretations", as produced by using the 2015 American College of Medical Genetics (ACMG) Guidelines ([LINK](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf)). Technical documentation about this model can be found on the ClinGen site here ([LINK](http://dataexchange.clinicalgenome.org/interpretation/)).  Below we briefly review the SEPIO Framework, describe the scope and domain of the ClinGen-ACMG Variant Interpretation Profile, and detail how this profile extends and applies the core SEPIO Ontology and Information Model.  
+In collaboration with SEPIO developers, the ClinGen Data Model Working Group created a SEPIO Profile to support creation and exchange of Variant Pathogenicity Interpretations, as produced using the [2015 American College of Medical Genetics (ACMG) Guidelines](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf). Technical documentation about this model can be found on the [ClinGen Variant Interpretation website](http://dataexchange.clinicalgenome.org/interpretation/).  Below we briefly review the SEPIO Framework, describe the scope and domain of the ClinGen ACMG Interpretation Profile, and detail how this profile extends the core SEPIO Ontology and Information Model.  
   
- 
+**Prerequisite reading** for this page includes The [SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework) (required), The SEPIO Ontology (recommended), Creating SEPIO Profiles (recommended), and The SEPIO Value Set Model (recommended).
 
  ------------------
 
@@ -8,55 +8,46 @@ In collaboration with SEPIO developers, the ClinGen Data Model Working Group cre
 
 ## The SEPIO Framework
 
-SEPIO is an ontology-based modeling framework for representing scientific assertions and the evidence and provenance supporting them. It is comprised of three main components that are further described below.
+SEPIO is an ontology-based modeling framework  for representing scientific assertions and the evidence and provenance supporting them. It is comprised of four main components:
 
-1. The **SEPIO Ontology** represents a computable, open-world domain model encoded in the OWL description logic language.
+1. The **SEPIO Ontology** is a computable, open-world domain model encoded in the OWL description logic language.
+  
+2. The **SEPIO Information Model** provides an informal specification for how the terms and design patterns defined in the SEPIO ontology can be applied as a closed-world model for structuring data.
+  
+3. **SEPIO Profiles** are subsets of the full information model that are customized to support a particular application or use case.
+  
+4. **Schema Implementations** are formal specifications of a SEPIO profile that are encoded in a computable modeling language (e.g. [JSON schema](http://json-schema.org/), [ShEx](https://www.w3.org/2001/sw/wiki/ShEx)), and defined to support specific application requirements.
 
-2. The **SEPIO Informal Information Model** provides an informal specification for how the terms and design patterns defined in the ontology can be applied as a closed-world model for structuring data.
-
-3. **SEPIO Profiles** are subsets of the full information model that are customized to support a particular application or use case, through implementation in a formal schema language.
-
-4. **Schema Implementations**  are formal specifications of a SEPIO profile that are encoded in a computable modeling language (e.g. JSON schema, ShEx), and defined to support specific application requirements.
-
-Additional Information about these components of the framework can be found here (LINK).
+Additional information about these components of the framework can be found [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework).
 
  
 
 ## Variant Pathogenicity Interpretations
 
-Variant Pathogenicity Interpretations are assertions about the causal relationship (or lack thereof) between a sequence variant and a genetic condition. For example, an assertion that the GLA  gene variant "NM_000169.2(GLA):c.639+919G>A" is pathogenic for Fabry Disease ([LINK](https://www.ncbi.nlm.nih.gov/clinvar/RCV000154318/)), or the BRCA1 gene variant  "NM_007294.3(BRCA1):c.5572A>C" is benign for Familial Breast-Ovarian Cancer ([LINK](https://www.ncbi.nlm.nih.gov/clinvar/RCV000191157/)).   Due to the inherent complexity of the variant-disease relationship, these assertions rely on nuanced interpretation of diverse types of  evidence to arrive at a final interpretation, and it is not uncommon for experts to reach conflicting conclusions about a variant's pathogenicity (REF CSER).  This is problematic, given direct applications of this knowledge in research and patient care, where it is increasingly used to inform diagnosis and management of disease. 
+Variant Pathogenicity Interpretations are assertions about the causal relationship between a sequence variant and a genetic condition. For example, an assertion that the GLA gene variant "NM_000169.2(GLA):c.639+919G>A" is pathogenic for Fabry Disease ([link](https://www.ncbi.nlm.nih.gov/clinvar/RCV000154318/)), or that the BRCA1 gene variant  "NM_007294.3(BRCA1):c.5572A>C" is benign for Familial Breast-Ovarian Cancer ([link](https://www.ncbi.nlm.nih.gov/clinvar/RCV000191157/)).  Due to the inherent complexity of establishing variant-disease relationships, these assertions rely on nuanced interpretation of diverse types of evidence, and it is not uncommon for experts to reach conflicting conclusions about a variant's pathogenicity [ref](https://www.sciencedirect.com/science/article/pii/S0002929716300593). This is problematic, given direct applications of this knowledge in patient care, where it is increasingly used to inform diagnosis and management of disease. 
 
-To facilitate rigor and consistency in performing these interpretations, the **2015 ACMG Guidelines** ([LINK](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf)) provide a structured reasoning framework for identifying and weighting individual lines of evidence, and combining them to reach a final conclusion. The guidelines define **28 criteria** representing different lines of evidence relevant to the pathogenicity of a variant.  Each criteria has default **direction** (i.e. whether it supports pathogenic vs benign interpretation) and **strength** (e.g. stand alone, very strong, strong, moderate, supporting). The criteria are evaluated using diverse types of data as evidence, including population frequency data, computationally and predictive data, functional data, segregation data,  de novo allele data, and allele context data. For example, the **PM2 criteria** is based on population data, which offers moderate (M) support for pathogenicity (P), and is 'met' if a variant is absent in databases cataloging variants found in control populations. The **BS3** criteria is based on functional data, and offers strong (S) support for a benign (B) interpretation if well established studies show no deleterious effect on protein function. 
-
- 
-
-The outcomes of one or more of these **Criterion Assessments** are combined according to an ACMG rule set to arrive at one of five possible classifications for a variant: pathogenic (P), likely pathogenic (LP), benign (B), likely benign (LB), or variant of  uncertain significance (VUS). For example, one way a **benign** classification is reaches is if **one benign stand alone** criteria is met, and another is if **two or more benign strong criteria** are met. A complete picture of the ACMG framework of criteria, evidence types, and interpretation rules for  can be found in Figures X and Y of the publication (LINK).
-
- 
-
+The [2015 ACMG Guidelines](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) were defined to improve the rigor and consistency of variant pathogenicity interpretations. They provide a structured reasoning framework for identifying and weighting individual lines of evidence, and combining them to reach a final conclusion. The guidelines define **28 criteria** representing different types of evidence relevant to the pathogenicity of a variant. The criteria are evaluated using diverse types of data, including population frequency data, computationally and predictive data, functional data, segregation data,  de novo allele data, and allele context data. For example, the **PM2 criteria** describes lines of  evidence based on population data, which offer moderate (M) support for pathogenicity (P), and is 'met' if a variant is absent in databases cataloging variants found in control populations. The **BS3** criteria is based on functional data, and offers strong (S) support for a benign (B) interpretation if well established studies show no deleterious effect on protein function. The outcomes of one or more of these **'criterion assessments'** are combined according to an **ACMG rule set** to arrive at one of five possible classifications for a given variant: pathogenic (P), likely pathogenic (LP), benign (B), likely benign (LB), or variant of  uncertain significance (VUS). For example, a **benign** classification can be reached if **one benign stand alone** criteria is met, or if **two or more benign strong criteria** are met.
+  
 ## The ClinGen Use Case
 
-ClinGen ([LINK](https://www.clinicalgenome.org/)) is an international consortium that develops resources for defining the clinical relevance of genes and variants for use in precision medicine and research.  Central to these efforts is support for the creation and exchange of variant interpretations between clinical and research systems. ClinGen has developed a suite of tools for  creating, evaluating, and sharing variant pathogenicity interpretations generated using the ACMG Guidelines, including detailed evidence and provenance information described in terms of ACMG concepts. The SEPIO profile they have developed is formally implemented as a JSON-LD schema (LINK), and used to support exchange of this rich variant pathogenicity interpretation data between various systems in the ClinGen ecosystem. It applies extends the core SEPIO model to support the central data types defined in the ACMG framework.
+[ClinGen](https://www.clinicalgenome.org/) is an international consortium that develops resources for defining the clinical relevance of genes and variants for use in precision medicine and research.  Central to these efforts is support for the creation and exchange of variant interpretations between clinical and research systems. ClinGen has developed a suite of tools for  creating, evaluating, and sharing variant pathogenicity interpretations generated using the ACMG Guidelines, including detailed evidence and provenance information described in terms of ACMG concepts. The SEPIO profile they have developed is formally implemented as a JSON-LD schema (LINK), and used to support exchange of this rich variant pathogenicity interpretation data between various systems in the ClinGen ecosystem. 
 
 -----------------
 
-# II. The ClinGen ACMG Variant Interpretation' Profile
+# II. The ClinGen ACMG Interpretation Profile
 
-The ACMG Variant Interpretation Profile was created by first aligning ClinGen's data with concepts and structures in the core SEPIO information model, and then defining extensions to this core model to accommodate domain-specific data types required for modeling the ACMG interpretation workflow. This process can be broken down into **six high-level tasks** - described as a linear workflow below, but which in practice proceed iteratively where each task can inform requirements for others.
+The ACMG Variant Interpretation Profile was created by first aligning ClinGen's data with concepts and structures in the core SEPIO information model, and then defining extensions to this core model to accommodate domain-specific data types required for modeling the ACMG interpretation workflow. This process can be broken down into **six high-level tasks** described below.
 
   
 
 ### 1. Conceptual Alignment with the SEPIO Information Model 
 
-Data types and relationships represented in the ClinGen data were mapped to elements of the SEPIO Model, to identify a subset needed to represent this source data. This includes an assessment of what SEPIO types and attributes would be needed to express the native ClinGen data, and where possible extensions would be required to accommodate domain or application specific concepts. The maximal SEPIO Information Model (LINK) is particularly useful in this regard, as it describes everything that can be described using the SEPIO Framework. For ClinGen, many native concepts in their data mapped cleanly onto SEPIO types and attributes, while other mappings required recasting of ClinGen data structures in terms of the SEPIO model. **Figure 1** highlights the high-level SEPIO concepts that were ultimately deemed necessary for representing ClinGen Variant Interpretation data. a more granular view of the attributes and structure of the ClinGen profile will be presented in Figure 3 below).
-
- 
-
+Elements in the ClinGen ACMG data were initially mapped to the SEPIO Information Model, to identify the subset of types and attributes in this maximal model needed for its Profile, and where possible extensions would be required to accommodate domain or application specific concepts. For ClinGen, many native concepts in their data mapped cleanly onto SEPIO types and attributes, while other mappings required recasting of ClinGen data structures in terms of SEPIO modeling constructs. **Figure 1** highlights the high-level SEPIO concepts required for representing ClinGen Variant Interpretation data. A more granular view of the attributes and structure of the ClinGen ACMG Profile will be presented in Figure 3 below.
+  
 <sup> **Figure 1:** High-level concepts and relationships in the SEPIO model, with those required for modeling ClinGen data highlighted in orange. </sup>
 
  
-
-Note  that the ClinGen model chose to implement the 'reified contribution' approach that SEPIO defines to allow more detailed descriptions of how an agent contributes to a particular artifact - in contrast to the primary 'direct contribution' approach shown in other parts of the documentation. Here a 'Contribution' object is created that represents the part played by a particular agent in the creation or modification of an artifact, and used to capture the time, place, and specific roles an agent played in making a contribution. As described here (LINK ) this is one of a few areas where SEPIO supports alternative modeling patterns to provide flexibility for  different use cases.
+Note that the ClinGen model implements a 'Reified Contribution' (LINK) approach that SEPIO defines as an alternative to the default "Direct Contribution' modeling pattern, as it supports ClinGen requirements for more a detailed representation of how an agent contributes to a particular artifact.  In this approach a 'Contribution' object is created that captures the part played by a particular agent in the creation or modification of a particular artifact, including time and specific roles an agent played in making a contribution. 
 
  
 
@@ -64,11 +55,11 @@ Note  that the ClinGen model chose to implement the 'reified contribution' appro
 
 ### 2. Defining Domain-Specific Ontology Specializations
 
-Domain-specific concepts required for the ClinGen use case were next added to the SEPIO ontology as specializations of its core terms. Implementing such specializations in the ontology is an important pre-requisite for their use in defining a data model, as a core tenet of the SEPIO framework is that *types* and *attributes* in a profile are based on corresponding *classes* and *properties* in a SEPIO ontology. 
+Domain-specific concepts required for the ClinGen use case were next added to the SEPIO ontology as 'specializations' of its core terms. This will allow their use in defining the ClinGen ACMG profile, as a core tenet of the SEPIO framework is that all *types* and *attributes* in a data model are based on corresponding *classes* and *properties* in a SEPIO ontology. 
 
  
 
-**Figure 2A** shows specializations that define more specific subtypes of core SEPIO classes that are relevant for the domain of discourse. For example, two specific subclasses of 'Assertions' and three specific subclasses of 'Methods' described in the ClinGen ACMG model. **Figure 2B** shows extensions that represent 'domain entities' - entities in the domain of discourse that variant interpretations and their evidence are about. These are depicted as specializations of the root 'Entity' class in SEPIO, but in practice may be implemented as subclasses of more specific SEPIO terms (e.g. 'Person' as a subclass of  'Material Entity', or 'Genotype' as a subclass of 'Information Content Entity'). Once these are defined in the ontology, they can be used to build a SPEIO Profile data model.
+**Figure 2A** shows specializations that refine core SEPIO concepts to provide subclasses required to represent ACMG variant interpretations. For example, two specific subclasses of 'Assertions' and three specific subclasses of 'Methods' described in the ClinGen ACMG model. **Figure 2B** shows extensions that represent 'domain entities' - entities in the domain of discourse that variant interpretations and their evidence are about. These are depicted as specializations of the root 'Entity' class in SEPIO, but in practice may be implemented as subclasses of more specific SEPIO terms (e.g. 'Person' as a subclass of  'Material Entity', or 'Genotype' as a subclass of 'Information Content Entity'). Once these are defined in the ontology, they can be used to build a SPEIO Profile data model.
 
  
 
@@ -78,7 +69,7 @@ Domain-specific concepts required for the ClinGen use case were next added to th
 
  
 
-### 3. Define Structure of the SEPIO Profile
+### 3. Defining Structure of the SEPIO Profile
 
 Following conceptual alignment and implementation of extensions in the SEPIO ontology, the shape of the SEPIO Profile is ready to be defined. This involves connecting the selected types and attributes from the maximal SEPIO Information Model into a structure that will ultimately be implemented as a formal schema to guide data collection and validation for a given application. 
 
