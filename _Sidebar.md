@@ -24,5 +24,5 @@
 
 ### SEPIO Implementation
 1. [The SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework)
-2. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
-3. [The ClinGen-ACMG Variant Interpretation Profile']
+2. [SEPIO Profiles]
+3. [The ClinGen-ACMG Variant Interpretation Profile'](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
