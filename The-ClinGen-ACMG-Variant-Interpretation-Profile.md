@@ -24,9 +24,9 @@ Additional information about these components of the framework can be found [her
 
 ## Variant Pathogenicity Interpretations
 
-Variant Pathogenicity Interpretations are assertions about the causal relationship between a sequence variant and a genetic condition. For example, an assertion that the [GLA gene variant "NM_000169.2(GLA):c.639+919G>A" is pathogenic for Fabry Disease](https://www.ncbi.nlm.nih.gov/clinvar/RCV000154318/), or that the [BRCA1 gene variant  "NM_007294.3(BRCA1):c.5572A>C" is benign for Familial Breast-Ovarian Cancer](https://www.ncbi.nlm.nih.gov/clinvar/RCV000191157/).  Due to the inherent complexity of establishing variant-disease relationships, these assertions rely on nuanced interpretation of diverse types of evidence, and it is not uncommon for experts to reach conflicting conclusions about a variant's pathogenicity [ref](https://www.sciencedirect.com/science/article/pii/S0002929716300593). This is problematic, given direct applications of this knowledge in patient care, where it is increasingly used to inform diagnosis and management of disease. 
+Variant Pathogenicity Interpretations are assertions about the causal relationship between a sequence variant and a genetic condition. For example, an assertion that the GLA gene variant [NM_000169.2(GLA):c.639+919G>A](https://www.ncbi.nlm.nih.gov/clinvar/RCV000154318/) is pathogenic for Fabry Disease, or that the BRCA1 gene variant [NM_007294.3(BRCA1):c.5572A>C](https://www.ncbi.nlm.nih.gov/clinvar/RCV000191157/) is benign for Familial Breast-Ovarian Cancer.  Due to the inherent complexity of establishing variant-disease relationships, these assertions rely on nuanced interpretation of diverse types of evidence, and it is not uncommon for experts to reach conflicting conclusions about a variant's pathogenicity ([ref](https://www.sciencedirect.com/science/article/pii/S0002929716300593)). This is problematic, given direct applications of this knowledge in patient care, where it is increasingly used to inform diagnosis and management of disease. 
 
-The [2015 ACMG Guidelines](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) were defined to improve the rigor and consistency of variant pathogenicity interpretations. They provide a structured reasoning framework for identifying and weighting individual lines of evidence, and combining them to reach a final conclusion. The guidelines define **28 criteria** representing different types of evidence relevant to the pathogenicity of a variant. The criteria are evaluated using diverse types of data, including population frequency data, computationally and predictive data, functional data, segregation data,  de novo allele data, and allele context data. For example, the **PM2 criteria** describes lines of  evidence based on population data, which offer moderate (M) support for pathogenicity (P), and is 'met' if a variant is absent in databases cataloging variants found in control populations. The **BS3** criteria is based on functional data, and offers strong (S) support for a benign (B) interpretation if well established studies show no deleterious effect on protein function. The outcomes of one or more of these **'criterion assessments'** are combined according to an **ACMG rule set** to arrive at one of five possible classifications for a given variant: pathogenic (P), likely pathogenic (LP), benign (B), likely benign (LB), or variant of  uncertain significance (VUS). For example, a **benign** classification can be reached if **one benign stand alone** criteria is met, or if **two or more benign strong criteria** are met.
+The [2015 ACMG Guidelines](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) were defined to improve the rigor and consistency of variant pathogenicity interpretations. They provide a structured reasoning framework for identifying and weighting individual lines of evidence, and combining them to reach a final conclusion. The guidelines define 28 criteria representing different types of evidence relevant to the pathogenicity of a variant. The criteria are evaluated using diverse types of data, including population frequency data, computationally and predictive data, functional data, segregation data, de novo allele data, and allele context data. For example, the PM2 criteria describes lines of  evidence based on population data, which offer moderate (M) support for pathogenicity (P), and is 'met' if a variant is absent in databases cataloging variants found in control populations. The BS3 criteria is based on functional data, and offers strong (S) support for a benign (B) interpretation if well established studies show no deleterious effect on protein function. The outcomes of one or more of these 'criterion assessments' are combined according to an ACMG rule set to arrive at one of five possible classifications for a given variant: pathogenic (P), likely pathogenic (LP), benign (B), likely benign (LB), or variant of  uncertain significance (VUS). For example, a benign classification can be reached if one benign stand alone criteria is met, or if two or more benign strong criteria are met.
   
 ## The ClinGen Use Case
 
@@ -36,12 +36,12 @@ The [2015 ACMG Guidelines](https://www.acmg.net/docs/standards_guidelines_for_th
 
 # II. The ClinGen ACMG Interpretation Profile
 
-The ACMG Variant Interpretation Profile was created by first aligning ClinGen's data with concepts and structures in the core SEPIO information model, and then defining extensions to this core model to accommodate domain-specific data types required for modeling the ACMG interpretation workflow. This process can be broken down into **six high-level tasks** described below.
+The ACMG Variant Interpretation Profile was created by first aligning ClinGen's data with concepts and structures in the core SEPIO information model, and then defining extensions to this core model to accommodate domain-specific data types required for modeling the ACMG interpretation workflow. This process can be broken down into six high-level tasks described below.
   
 
 ### 1. Conceptual Alignment with the SEPIO Information Model 
 
-Elements in the ClinGen ACMG data were initially mapped to the SEPIO Information Model, to identify the subset of types and attributes in this maximal model needed for its Profile, and where possible extensions would be required to accommodate domain or application specific concepts. For ClinGen, many native concepts in their data mapped cleanly onto SEPIO types and attributes, while other mappings required recasting of ClinGen data structures in terms of SEPIO modeling constructs. **Figure 1** highlights the high-level SEPIO concepts required for representing ClinGen Variant Interpretation data. A more granular view of the attributes and structure of the ClinGen ACMG Profile will be presented in Figure 3 below.
+Elements in the ClinGen ACMG data were initially mapped to the SEPIO Information Model, to identify the subset of types and attributes in this maximal model needed for its Profile, and where possible extensions would be required to accommodate domain or application specific concepts. For ClinGen, many native concepts in their data mapped cleanly onto SEPIO types and attributes, while other mappings required recasting of ClinGen data structures in terms of SEPIO modeling constructs. Figure 1 highlights the high-level SEPIO concepts required for representing ClinGen Variant Interpretation data. A more granular view of the attributes and structure of the ClinGen ACMG Profile will be presented in Figure 3 below.
   
 <sup> **Figure 1:** High-level concepts and relationships in the SEPIO model, with those required for modeling ClinGen data highlighted in orange. </sup>
  
@@ -49,9 +49,9 @@ Note that the ClinGen model implements a 'Reified Contribution' (LINK) approach 
   
 ### 2. Domain-Specific Ontology Specializations
 
-Domain-specific concepts required for the ClinGen use case were next implemented as new ontology terms that 'specialize' core SEPIO classes and properties. These are implemented in a separate ontology file that extends the core SEPIO Ontology to generate a profile-specific extension that will support the data model for the ClinGen ACMG Profile.
+Domain-specific concepts required for the ClinGen use case were defined and implemented as new ontology terms that 'specialize' core SEPIO classes and properties. These are implemented in a separate ontology file that extends the core SEPIO Ontology to generate a profile-specific extension that will support the data model for the ClinGen ACMG Profile.
 
-**Figure 2A** shows specializations that provide specific classes required to represent the ACMG interpretation framework. For example, Variant Pathogenicity Interpretation and Criterion Assessment are two specific subclasses of SEPIO:Assertion needed for the ClinGen ACMG model. **Figure 2B** shows extensions created to represent 'domain entities' that variant interpretations and their evidence are about (e.g. Alleles, Phenotypes, Genetic Conditions). These are depicted as specializations of the root 'Entity' class in SEPIO, but in practice may be implemented as subclasses of more specific SEPIO terms (e.g. 'Person' as a subclass of  'Material Entity', or 'Genotype' as a subclass of 'Information Content Entity'). 
+Figure 2A shows specializations that provide specific classes required to represent the ACMG interpretation framework. For example, Variant Pathogenicity Interpretation and Criterion Assessment are two specific subclasses of SEPIO:Assertion needed for the ClinGen ACMG model. Figure 2B shows extensions created to represent 'domain entities' that variant interpretations and their evidence are about (e.g. Alleles, Phenotypes, Genetic Conditions). These are depicted as specializations of the root 'Entity' class in SEPIO, but in practice may be implemented as subclasses of more specific SEPIO terms (e.g. 'Person' as a subclass of  'Material Entity', or 'Genotype' as a subclass of 'Information Content Entity'). 
 
 Ontological representation of these new concepts in an ontology extension is an important prerequisite for their use in defining the ClinGen ACMG profile, as a core tenet of the SEPIO Framework is that all *types* and *attributes* in a data model must be based on corresponding *classes* and *properties* in a supporting ontology. 
 
@@ -61,68 +61,34 @@ Ontological representation of these new concepts in an ontology extension is an 
 
  
 
-### 3. Defining SEPIO Profile Structure
+### 3. SEPIO Profile Definition
+Once source data has been mapped to the SEPIO model and required ontology extensions have been implemented, the next step is defining the data model the profile will implement. At a high level, this involves defining the overall shape of the model - including how objects will be connected, and how many 'levels' of evidence it will implement. This is an important consideration given that SEPIO allows for 'evidence graphs' of arbitrary depth, that trace the provenance of a 'target assertion' across multiple levels of evidence based on 'prior assertions' and their respective evidence (LINK).
 
-Once source data has been mapped to the SEPIO model and required ontology extensions have been implemented, the next step is defining the 'shape' the Profile will take.  This concerns how objects will be structured and connected, and how many 'levels' of evidence will be implemented. This is an important consideration given that SEPIO allows for 'evidence graphs' of arbitrary depth, that trace the provenance of a 'target assertion' across multiple levels of evidence based on 'prior assertions' and their respective evidence (LINK).
-
-
-The shape of the ClinGen ACMG Profile is shown in **Figure 3**, which presents a multi-level structure that supports the tiers of assertions and evidence possible with the ACMG interpretation workflow. Here, the Criterion Assessment in the middle of the structure serves as a prior assertion in the first level of the model, where it represents an Evidence Item supporting the root Variant Interpretation. This same Criterion Assessment serves as the target assertion in a second level, where it is supported by a second tier of evidence lines. Note also that this structure does allow for additional levels of evidence are created, as there are some cases in the ClinGen data where the Statement serving as evidence in the second level is a prior assertion that has its own trail of evidence information. For example, prior Variant Interpretations are a key type of evidence used to support Criterion Assessments based on the PM3 criterion, applied to variants detected in trans with a known pathogenic variant for a recessive condition. These prior Variant Interpretations bring along their trail of evidence when plugged in as Evidence Items in level two of model, creating the possibility of a third and fourth level of evidence.
-
+The ClinGen ACMG Profile defines a multi-level structure as shown in Figure 3. The Criterion Assessment in the middle of the structure serves as a prior assertion in the first level of the model, where it represents an Evidence Item supporting the root Variant Interpretation. This same Criterion Assessment serves as the target assertion in a second level, where it is supported by a second tier of evidence lines.  Note that Evidence Items in the second level are uniformly represented as 'Statements' in the ClinGen model, and more foundational data items supporting these statements are captured within the Statement object - e.g. specific population frequency counts and calculations that support an Allele Frequency Statement. Note also that the structure does allow for additional levels of evidence are created, as there are some ClinGen data records where the Statement serving as evidence in the second level is a prior assertion that has its own trail of evidence information. 
   
 
-<sup> **Figure 3: High-level structure of the ClinGen ACMG Profile.** As before, types representing specializations of core  SEPIO classes are in darker orange. Note that in the ClinGen model, Evidence Items in the second level are represented as 'Statements'. Any more foundational data items supporting them are captured within the Statement object - e.g. specific population frequency counts and calculations that support an Allele Frequency Statement - but these are not shown in the diagram here. </sup> 
-
+<sup> **Figure 3: High-Level Structure of the ClinGen ACMG Profile.** Types representing specializations of core SEPIO classes are in darker orange. </sup> 
  
-
   
-
-### 4. Define Details of the SEPIO Profile
-
-Once the basic structure of the model is defined, the finer details of  implementation can be specified. These include cardinality and data type constraints on attributes, and what value sets will be used for attributes that take a 'code' as a data type. These design decisions are based on specific requirements of the driving use case or application. The result of this is a SEPIO-based information model scoped for the profile, that can then be implemented as a formal schema in a particular schema language.
-
+Once the high-level structure of the model is defined, the finer details of the profile can be specified. These include indicating cardinality and data type constraints on attributes, and binding coded attributes to value sets. Figure 4 shows the detailed information model for the ClinGen ACMG Profile, including cardinalities based on ClinGen application requirements, and value sets defined for the ClinGen use case. The model uses a subset of the types and patterns defined in the maximal SEPIO Information Model here (LINK), and the structure matches that defined in Figure 3 above.
  
-
-**Figure 4** shows the information model defined for the ClinGen-ACMG Profile, which they formally implement as a JSON-LD schema in their system. Cardinalities defined here reflect requirements of the ClinGen curation tools that use  the model, but remain consistent with the cardinalities of  the underlying ontological model.  Value Sets supplying codes for certain attributes are indicated, and the task of implementing these value sets within the SEPIO Framework is described in the next section below. The model uses a subset of the types and patterns defined in the maximal SEPIO Information Model here (LINK), and the structure matches that defined in Figure 3 above.
-
+<sup> **Figure 4: Detailed Structure of ClinGen-ACMG Profile.**  Basic UML notation is used to present data types and their attributes. Value sets bound to attributes are indicated in stereotypes (<< >>). Note that the attribute names shown here may differ slightly in the formal ClinGen schema to reflect application specific preferences, but the underlying identifiers for these attributes is the same. The ClinGen JSON-LD context capture mappings from the ClinGen-preferred labels to the corresponding SEPIO ontology terms.
  
-
-<sup> **Figure 4:  The ClinGen-ACMG Profile Information Model.**  Basic UML notation is used to present data types and their attributes. Attributes taking 'code' as their data type are populated by a value from the Value Set indicated in stereotypes (<< >>). For space efficiency, not every attribute linking to another data object is presented as an edge linking to the relevant data type in this figure (e.g. the data type for the isAboutAllele and isAboutCondition attributes in the Criterion Assessment object is shown in the object itself, but not materialized as an edge in the diagram). </sup> 
-
  
-
-Note that the attribute names shown here match the labels of the SEPIO properties on which they are based, but the names of some may differ slightly in the formal ClinGen schema to reflect application specific preferences. What matters is that the underlying identifiers for these attributes is the same, and a JSON-LD context file will capture mappings from the ClinGen-preferred labels in their JSON schema, to the corresponding SEPIO ontology terms.
-
- 
-
- 
-
 ### 5. Define Value Sets
 
 For attributes that take a 'code' as a data type in the Information Model, a Profile should define value sets it will use here. SEPIO provides a Value Set Model based on the SKOS framework (LINK), that supports creation of value sets using existing terminologies, and implementation of these value sets within the ontology extension supporting a particular profile.  Briefly, a SEPIO:Value Set class is defined as a subtype of SKOS:ConceptScheme, and particular value sets (e.g. the ClinGen 'Allelic Phase Value Set') are implemented as individual instances of this SEPIO:Value Set class. The individual terms comprising these value sets (e.g. GENO:0000131 'in cis') are implemented as instances of SKOS:Concept, and linked to their container value set using the SKOS:isInScheme property. Value set attributes defined in the SEPIO model include the notion of 'extensibility' (whether the set is closed or can be extended), and a link to one or more 'identifier systems' from which terms in the value set are allowed. Go here (LINK) for more details on the SEPIO Value Set Model.
+ 
+The ClinGen-ACMG Profile required the creation of 34 value sets (LINK), which are implemented using the SEPIO Model. Figure 5A shows the basic schema for defining value sets in the SEPIO model. Figure 5B lists the value sets created for the ClinGen-ACMG Profile, as instances of the SEPIO Value Set class.  Figure 5C shows an example of a particular value set implemented in SEPIO for the ClinGen-ACMG Profile (the 'Allelic Phase Value Set'). This is a fixed value set (not extensible) that is comprised of just two values taken from the Genotype Ontology (GENO). Note that the valueSetExtensibility attribute itself takes a code for a value, that is drawn from the'Value Set Extensibility Value Set'.
 
  
-
- The ClinGen-ACMG Profile required the creation of 34 value sets (LINK), which are implemented using the SEPIO Model. **Figure 5A** shows the basic schema for defining value sets in the SEPIO model. **Figure 5B** lists the value sets created for the ClinGen-ACMG Profile, as instances of the SEPIO Value Set class.  **Figure 5C** shows an example of a particular value set implemented in SEPIO for the ClinGen-ACMG Profile (the 'Allelic Phase Value Set'). This is a fixed value set (not extensible) that is comprised of just two values taken from the Genotype Ontology (GENO).  Note that the valueSetExtensibility attribute itself takes a code for a value, that is drawn from the'Value Set Extensibility Value Set'.
-
- 
-
- 
-
 <sup> **Figure 5:** The SEPIO Value Set Model schema, and an example of the ClinGen 'Allelic Phase Value Set'. Boxes in grey are individual values from a value set. </sup> 
 
  
-
- 
-
 ### 6. Implement Formal Schema
 
 Chose a schema language to formalize the profile as a computable model that will support data creation and validation in your application.
-
  
-
 TO DO
 
----------------
 
-_Prerequisites:_  
-<sup> 1. The SEPIO Framework (required), 2. The SEPIO Ontology (recommended), 3. Creating SEPIO Profiles (recommended), 4. The SEPIO Value Set Model (recommended) </sup>
