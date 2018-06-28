@@ -23,7 +23,6 @@
 6. [Panepinto et al. Publication](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Panepinto-et-al.-Publication)
 
 ### SEPIO Implementation
-1. [Formats and Syntax]
-2. [Modeling Guide]
-3. [Structuring Statement Semantics]
-4. [SEPIO Profiles]
+1. [The SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework)
+2. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
+3. [The ClinGen-ACMG Variant Interpretation Profile']
