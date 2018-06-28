@@ -24,7 +24,7 @@ Additional information about these components of the framework can be found [her
 
 ## Variant Pathogenicity Interpretations
 
-Variant Pathogenicity Interpretations are assertions about the causal relationship between a sequence variant and a genetic condition. For example, an assertion that the [GLA gene variant "NM_000169.2(GLA):c.639+919G>A" is pathogenic for Fabry Disease](https://www.ncbi.nlm.nih.gov/clinvar/RCV000154318/)), or that the [BRCA1 gene variant  "NM_007294.3(BRCA1):c.5572A>C" is benign for Familial Breast-Ovarian Cancer](https://www.ncbi.nlm.nih.gov/clinvar/RCV000191157/)).  Due to the inherent complexity of establishing variant-disease relationships, these assertions rely on nuanced interpretation of diverse types of evidence, and it is not uncommon for experts to reach conflicting conclusions about a variant's pathogenicity [ref](https://www.sciencedirect.com/science/article/pii/S0002929716300593). This is problematic, given direct applications of this knowledge in patient care, where it is increasingly used to inform diagnosis and management of disease. 
+Variant Pathogenicity Interpretations are assertions about the causal relationship between a sequence variant and a genetic condition. For example, an assertion that the [GLA gene variant "NM_000169.2(GLA):c.639+919G>A" is pathogenic for Fabry Disease](https://www.ncbi.nlm.nih.gov/clinvar/RCV000154318/), or that the [BRCA1 gene variant  "NM_007294.3(BRCA1):c.5572A>C" is benign for Familial Breast-Ovarian Cancer](https://www.ncbi.nlm.nih.gov/clinvar/RCV000191157/).  Due to the inherent complexity of establishing variant-disease relationships, these assertions rely on nuanced interpretation of diverse types of evidence, and it is not uncommon for experts to reach conflicting conclusions about a variant's pathogenicity [ref](https://www.sciencedirect.com/science/article/pii/S0002929716300593). This is problematic, given direct applications of this knowledge in patient care, where it is increasingly used to inform diagnosis and management of disease. 
 
 The [2015 ACMG Guidelines](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf) were defined to improve the rigor and consistency of variant pathogenicity interpretations. They provide a structured reasoning framework for identifying and weighting individual lines of evidence, and combining them to reach a final conclusion. The guidelines define **28 criteria** representing different types of evidence relevant to the pathogenicity of a variant. The criteria are evaluated using diverse types of data, including population frequency data, computationally and predictive data, functional data, segregation data,  de novo allele data, and allele context data. For example, the **PM2 criteria** describes lines of  evidence based on population data, which offer moderate (M) support for pathogenicity (P), and is 'met' if a variant is absent in databases cataloging variants found in control populations. The **BS3** criteria is based on functional data, and offers strong (S) support for a benign (B) interpretation if well established studies show no deleterious effect on protein function. The outcomes of one or more of these **'criterion assessments'** are combined according to an **ACMG rule set** to arrive at one of five possible classifications for a given variant: pathogenic (P), likely pathogenic (LP), benign (B), likely benign (LB), or variant of  uncertain significance (VUS). For example, a **benign** classification can be reached if **one benign stand alone** criteria is met, or if **two or more benign strong criteria** are met.
   
@@ -37,7 +37,6 @@ The [2015 ACMG Guidelines](https://www.acmg.net/docs/standards_guidelines_for_th
 # II. The ClinGen ACMG Interpretation Profile
 
 The ACMG Variant Interpretation Profile was created by first aligning ClinGen's data with concepts and structures in the core SEPIO information model, and then defining extensions to this core model to accommodate domain-specific data types required for modeling the ACMG interpretation workflow. This process can be broken down into **six high-level tasks** described below.
-
   
 
 ### 1. Conceptual Alignment with the SEPIO Information Model 
@@ -45,45 +44,33 @@ The ACMG Variant Interpretation Profile was created by first aligning ClinGen's 
 Elements in the ClinGen ACMG data were initially mapped to the SEPIO Information Model, to identify the subset of types and attributes in this maximal model needed for its Profile, and where possible extensions would be required to accommodate domain or application specific concepts. For ClinGen, many native concepts in their data mapped cleanly onto SEPIO types and attributes, while other mappings required recasting of ClinGen data structures in terms of SEPIO modeling constructs. **Figure 1** highlights the high-level SEPIO concepts required for representing ClinGen Variant Interpretation data. A more granular view of the attributes and structure of the ClinGen ACMG Profile will be presented in Figure 3 below.
   
 <sup> **Figure 1:** High-level concepts and relationships in the SEPIO model, with those required for modeling ClinGen data highlighted in orange. </sup>
-
  
-Note that the ClinGen model implements a 'Reified Contribution' (LINK) approach that SEPIO defines as an alternative to the default "Direct Contribution' modeling pattern, as it supports ClinGen requirements for more a detailed representation of how an agent contributes to a particular artifact.  In this approach a 'Contribution' object is created that captures the part played by a particular agent in the creation or modification of a particular artifact, including time and specific roles an agent played in making a contribution. 
+Note that the ClinGen model implements a 'Reified Contribution' (LINK) approach that SEPIO defines as an alternative to the default "Direct Contribution' modeling pattern, as it supports ClinGen requirements for more a detailed representation of how an agent contributes to a particular artifact.  In this approach a 'Contribution' object is created that captures the part played by a particular agent in the creation or modification of a particular artifact, including time and specific roles an agent played in making a contribution.  
+  
+### 2. Domain-Specific Ontology Specializations
 
- 
+Domain-specific concepts required for the ClinGen use case were next implemented as new ontology terms that 'specialize' core SEPIO classes and properties. These are implemented in a separate ontology file that extends the core SEPIO Ontology to generate a profile-specific extension that will support the data model for the ClinGen ACMG Profile.
 
- 
+**Figure 2A** shows specializations that provide specific classes required to represent the ACMG interpretation framework. For example, Variant Pathogenicity Interpretation and Criterion Assessment are two specific subclasses of SEPIO:Assertion needed for the ClinGen ACMG model. **Figure 2B** shows extensions created to represent 'domain entities' that variant interpretations and their evidence are about (e.g. Alleles, Phenotypes, Genetic Conditions). These are depicted as specializations of the root 'Entity' class in SEPIO, but in practice may be implemented as subclasses of more specific SEPIO terms (e.g. 'Person' as a subclass of  'Material Entity', or 'Genotype' as a subclass of 'Information Content Entity'). 
 
-### 2. Defining Domain-Specific Ontology Specializations
-
-Domain-specific concepts required for the ClinGen use case were next added to the SEPIO ontology as 'specializations' of its core terms. This will allow their use in defining the ClinGen ACMG profile, as a core tenet of the SEPIO framework is that all *types* and *attributes* in a data model are based on corresponding *classes* and *properties* in a SEPIO ontology. 
-
- 
-
-**Figure 2A** shows specializations that refine core SEPIO concepts to provide subclasses required to represent ACMG variant interpretations. For example, two specific subclasses of 'Assertions' and three specific subclasses of 'Methods' described in the ClinGen ACMG model. **Figure 2B** shows extensions that represent 'domain entities' - entities in the domain of discourse that variant interpretations and their evidence are about. These are depicted as specializations of the root 'Entity' class in SEPIO, but in practice may be implemented as subclasses of more specific SEPIO terms (e.g. 'Person' as a subclass of  'Material Entity', or 'Genotype' as a subclass of 'Information Content Entity'). Once these are defined in the ontology, they can be used to build a SPEIO Profile data model.
+Ontological representation of these new concepts in an ontology extension is an important prerequisite for their use in defining the ClinGen ACMG profile, as a core tenet of the SEPIO Framework is that all *types* and *attributes* in a data model must be based on corresponding *classes* and *properties* in a supporting ontology. 
 
  
 
- 
-
-<sup> **Figure 2:** ClinGen-ACMG Specializations. Core SEPIO Classes are in light orange, and specializations in dark orange boxes. *Note also that the 'Statement' class is extended with specific types that will serve as evidence in the ClinGen Model - so these Statement subclasses can be seen as specializing the 'Evidence Item' class as well. </sup> 
+<sup> **Figure 2:** ClinGen-ACMG Specializations. Core SEPIO Classes are in light orange, and specializations in dark orange boxes. Note also that the 'Statement' class is extended with specific types that will serve as evidence in the ClinGen Model - so these Statement subclasses can be seen as specializing the 'Evidence Item' class as well. </sup> 
 
  
 
-### 3. Defining Structure of the SEPIO Profile
+### 3. Defining SEPIO Profile Structure
 
-Following conceptual alignment and implementation of extensions in the SEPIO ontology, the shape of the SEPIO Profile is ready to be defined. This involves connecting the selected types and attributes from the maximal SEPIO Information Model into a structure that will ultimately be implemented as a formal schema to guide data collection and validation for a given application. 
+Once source data has been mapped to the SEPIO model and required ontology extensions have been implemented, the next step is defining the 'shape' the Profile will take.  This concerns how objects will be structured and connected, and how many 'levels' of evidence will be implemented. This is an important consideration given that SEPIO allows for 'evidence graphs' of arbitrary depth, that trace the provenance of a 'target assertion' across multiple levels of evidence based on 'prior assertions' and their respective evidence (LINK).
 
- 
 
-**Figure 3** shows this basic structure for the ClinGen-ACMG Profile.  To capture the multi-level framework of assertions and evidence implemented in the ACMG Framework (LINK back to ClinGen page about this), the model exploits the flexibility of SEPIO to represent 'evidence trees' of arbitrary depth that traverse paths of prior assertions used as evidence. For example, the Criterion Assessment in the middle of the structure shown here serves as  a 'prior assertion' in the first level of the model, where it represents an Evidence Item for the root Variant Interpretation. And the same Criterion Assessment serves as the 'target assertion'  in a second level, where it is supported by a second tier of evidence lines. There are even cases in the ClinGen data where
+The shape of the ClinGen ACMG Profile is shown in **Figure 3**, which presents a multi-level structure that supports the tiers of assertions and evidence possible with the ACMG interpretation workflow. Here, the Criterion Assessment in the middle of the structure serves as a prior assertion in the first level of the model, where it represents an Evidence Item supporting the root Variant Interpretation. This same Criterion Assessment serves as the target assertion in a second level, where it is supported by a second tier of evidence lines. Note also that this structure does allow for additional levels of evidence are created, as there are some cases in the ClinGen data where the Statement serving as evidence in the second level is a prior assertion that has its own trail of evidence information. For example, prior Variant Interpretations are a key type of evidence used to support Criterion Assessments based on the PM3 criterion, applied to variants detected in trans with a known pathogenic variant for a recessive condition. These prior Variant Interpretations bring along their trail of evidence when plugged in as Evidence Items in level two of model, creating the possibility of a third and fourth level of evidence.
 
-additional levels of evidence are created, as the Statement serving as evidence in in the second level is a prior assertion that has its own trail of evidence information. For example, prior Variant Interpretations are a key type of Evidence Item used to support Criterion Assessments based on the PM3 criterion  (the variant is detected in trans with another pathogenic variant for a recessive condition). These prior interpretations bring along their trail of evidence when plugged into this slot in level two of model, creating a third and fourth level of evidence supported in the target variant interpretation rooting this ClinGen record.
+  
 
- 
-
- 
-
-<sup> **Figure 3: High-level structure of the ClinGen-ACMG Profile.** As before, types representing specializations of core  SEPIO classes are in darker orange. Note that in the ClinGen model, Evidence Items in the second level are represented as 'Statements'. Any more foundational data items supporting them are captured within the Statement object - e.g. specific population frequency counts and calculations that support an Allele Frequency Statement - but these are not shown in the diagram here. </sup> 
+<sup> **Figure 3: High-level structure of the ClinGen ACMG Profile.** As before, types representing specializations of core  SEPIO classes are in darker orange. Note that in the ClinGen model, Evidence Items in the second level are represented as 'Statements'. Any more foundational data items supporting them are captured within the Statement object - e.g. specific population frequency counts and calculations that support an Allele Frequency Statement - but these are not shown in the diagram here. </sup> 
 
  
 
