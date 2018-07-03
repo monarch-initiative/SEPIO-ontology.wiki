@@ -14,11 +14,11 @@ SEPIO is an ontology-based modeling framework  for representing scientific asser
   
 2. The **SEPIO Information Model** provides an informal specification for how the terms and design patterns defined in the SEPIO ontology can be applied as a closed-world model for structuring data.
   
-3. **SEPIO Profiles** are subsets of the full information model that are customized to support a particular application or use case.
+3. **SEPIO Profiles** are subsets of the full information model that can be customized and extended to support a particular application or use case.
   
-4. **Schema Implementations** are formal specifications of a SEPIO profile that are encoded in a computable modeling language (e.g. [JSON schema](http://json-schema.org/), [ShEx](https://www.w3.org/2001/sw/wiki/ShEx)), and defined to support specific application requirements.
+4. **Schema Implementations** are concrete specifications of a SEPIO profile that are encoded in a formal modeling language (e.g. [JSON schema](http://json-schema.org/), [ShEx](https://www.w3.org/2001/sw/wiki/ShEx)).
 
-Additional information about these components of the framework can be found [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework).
+Additional information about these components and their interactions can be found [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework).
 
  
 
