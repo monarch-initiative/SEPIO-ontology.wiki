@@ -6,17 +6,17 @@ SEPIO is an ontology-based modeling framework  for representing scientific asser
   
 2. The **SEPIO Information Model** provides an informal specification for how the terms and design patterns defined in the SEPIO ontology can be applied as a closed-world model for structuring data.
   
-3. **SEPIO Profiles** are subsets of the full information model that are customized to support a particular application or use case.
+3. **SEPIO Profiles** are subsets of the full information model that can be customized and extended to support a particular use case, and implemented in a formal schema language.
   
-4. **Schema Implementations** are formal specifications of a SEPIO profile that are encoded in a computable modeling language (e.g. [JSON schema](http://json-schema.org/), [ShEx](https://www.w3.org/2001/sw/wiki/ShEx)), and defined to support specific application requirements.
+4. **Schema Implementations** are concrete specifications of SEPIO Profiles that are encoded in a formal modeling language (e.g. [JSON schema](http://json-schema.org/), [ShEx](https://www.w3.org/2001/sw/wiki/ShEx)), to support data collection and validation in a working application.
 
-Rooting a data model in an ontology generates ‘semantically-enhanced’ data, where knowledge encoded in the underlying ontology makes the data better interpretable by humans and machines. Value added includes enhanced search and data exploration, improved integration with external datasets, and support for algorithmic derivation of new knowledge through automated reasoning and semantic analysis approaches. For additional information on the benefits of semantic data, see here (LINK).
+Rooting a data model in a foundational ontology generates ‘semantically-enhanced’ data, where knowledge encoded in the ontology makes the data better interpretable by humans and machines. Value added includes enhanced search and data exploration, improved integration with external datasets, and support for algorithmic derivation of new knowledge through automated reasoning and semantic analysis approaches. For additional information on the benefits of semantic data, see here (LINK).
 
 ## Framework Components 
 
 ### 1. The SEPIO Ontology
 
-The SEPIO Ontology provides core concepts and relationships to describe how information is interpreted as evidence in the act of making scientific assertion, and how this evidence information was initially generated, retrieved, and curated. The SEPIO model is domain-agnostic, and generally applicable to representing evidence and provenance for any type of assertion.  Figure 1 shows a high-level view of the conceptual model implemented in the SEPIO Ontology. A more detailed description of these classes and relationships can be found here (LINK). 
+The SEPIO Ontology provides core concepts and relationships to describe how information is interpreted as evidence in the act of making scientific assertion, and how this evidence information was initially generated, retrieved, and curated. While the core model is domain-agnostic, and generally applicable to representing evidence and provenance for any type of assertion, the framework enables extensions to support domain-specific concepts and use cases (LINK). Figure 1 shows a high-level view of the conceptual model implemented in the SEPIO Ontology. A more detailed description of these classes and relationships can be found here (LINK). 
 
 <sup> **Figure 1: The core high-level concepts and relationships in SEPIO.** Boxes are **ontology classes**, and edges are **ontology properties**. Three core informational entities comprise the main axis of the model (blue), which are decorated by entities that capture their provenance (grey). The "Evidence Item" term in stereotypes (<< >>) inside the Information content Entity class indicates that any information contributing to an Evidence Line at this position is inferred to be an instance of the logically defined Evidence Item type in SEPIO. </sup>
   
