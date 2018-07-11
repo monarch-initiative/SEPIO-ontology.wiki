@@ -2,12 +2,9 @@
 
 SEPIO is an ontology-based modeling framework for representing scientific assertions and the evidence and provenance supporting them. It is comprised of four main components:
 
-1. The **SEPIO Ontology** is a computable, open-world domain model encoded in the OWL description logic language.
-  
-2. The **SEPIO Information Model** provides an informal specification for how the terms and design patterns defined in the SEPIO ontology can be applied as a closed-world model for structuring data.
-  
-3. **SEPIO Profiles** are subsets of the maximal information model that can be customized and extended to support a particular use case, and implemented in a formal schema language.
-  
+1. The **SEPIO Ontology** is a computable, open-world domain model encoded in the OWL description logic language.  
+2. The **SEPIO Information Model** provides an informal specification for how the terms and design patterns defined in the SEPIO ontology can be applied as a closed-world model for structuring data.  
+3. **SEPIO Profiles** are subsets of the maximal information model that can be customized and extended to support a particular use case, and implemented in a formal schema language.  
 4. **Schema Implementations** are specifications of a SEPIO Profile encoded in a formal modeling language (e.g. [JSON schema](http://json-schema.org/), [ShEx](https://www.w3.org/2001/sw/wiki/ShEx)), to support data collection and validation in a working application.
 
 Rooting a data model in a foundational ontology generates ‘semantically-enhanced’ data, where knowledge encoded in the ontology makes the data better interpretable by humans and machines. Value added includes enhanced search and data exploration, improved integration with external datasets, and support for algorithmic derivation of new knowledge through automated reasoning and semantic analysis approaches. For additional information on the benefits of semantic data, see here (LINK).
