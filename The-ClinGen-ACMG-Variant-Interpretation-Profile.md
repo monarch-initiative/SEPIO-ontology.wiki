@@ -35,8 +35,9 @@ The [ACMG Interpretation Guidelines](https://www.acmg.net/docs/standards_guideli
 The ClinGen-ACMG Profile extends the core SEPIO model to support domain-specific data types and value sets required for modeling the ACMG interpretation workflow. Below we describe key components of this profile and how they were created.
 
 ### 1. Conceptual Mapping 
-Concepts in the ClinGen-ACMG data were initially mapped to elements of the SEPIO Information Model. This alignment process helped to identify the subset of types and attributes in the Information Model required to represent ClinGen data, and where extensions would be required to accommodate domain or application specific concepts. Many native ClinGen concepts mapped cleanly onto concepts in the SEPIO model, while other mappings required recasting of ClinGen data structures in terms of SEPIO constructs. **Figure 1** shows the highest-level SEPIO concepts that were required for representing ClinGen Variant Interpretation data. 
-  
+Concepts in the ClinGen-ACMG data were initially mapped to elements of the SEPIO Information Model. This alignment process helped to identify the subset of types and attributes in the Information Model required to represent ClinGen data, and where extensions would be required to accommodate domain or application specific concepts. Many native ClinGen concepts mapped cleanly onto concepts in the SEPIO model, while other mappings required recasting of ClinGen data structures in terms of SEPIO constructs. **Figure 1** shows the highest-level SEPIO concepts that were required for representing ClinGen Variant Interpretation data.   
+
+![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/SEPIO-ClinGenMapping.png)
 _**Figure 1: High-level concepts and relationships in the SEPIO model.** Those required for modeling ClinGen data highlighted in orange. The "Evidence Item" term is shown as a UML'stereotype' in guillemots (<< >>) within the Information content Entity class, indicating that any information contributing to an Evidence Line at this position is inferred to be an instance of the logically defined Evidence Item type in SEPIO._
  
 Note that the ClinGen Profile uses a 'Reified Contribution' (LINK) approach that SEPIO defines as an alternative to the default "Direct Contribution' modeling pattern. This alternative pattern best supported ClinGen requirements for more detailed representation of how agents contribute to particular assertions of lines of evidence.  In this approach a 'Contribution' object organizes information about the part played by a particular agent in the creation or modification of a particular artifact, including the timing and roles an agent played in making a contribution.  
@@ -46,7 +47,7 @@ SEPIO is a domain-agnostic ontology that lacks domain-specific concepts or commi
 
 In order to represent key aspects of the Variant Interpretation domain and ACMG Framework, the ClinGen-ACMG Profile defined several extensions to the SEPIO ontology as specializations of core SEPIO classes. For example, 'Variant Pathogenicity Interpretation' and 'Criterion Assessment' are implemented as subclasses of SEPIO:Assertion (**Figure 2A**). Additional extensions are created to represent 'domain entities' that variant interpretations and their evidence are about - e.g. Alleles, Phenotypes, and Genetic Conditions (**Figure 2B**). These 'domain entities' are depicted as specializations of the root 'Entity' class in SEPIO, but in practice may be implemented as subclasses of more specific SEPIO terms (e.g. 'Person' as a subclass of  'Material Entity', or 'Genotype' as a subclass of 'Information Content Entity'). The resulting ontology extension provides all classes and properties needed to define types and attributes for the ClinGen-ACMG Profile.
  
-
+![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/SEPIO-ClinGenSpecializations.png)
 _**Figure 2: ClinGen-ACMG Ontology Specializations.** Core SEPIO Classes are in light orange, and specializations in dark orange boxes. (A) Specializations of core SEPIO concepts. The 'Statement' class is extended with specific types that will serve as evidence in the ClinGen Model - so these Statement subclasses can be seen as specializing the 'Evidence Item' class as well. (B) Specializations defining 'domain entities'- concepts in the domain of discourse that assertions describe._ 
 
 ### 3. Profile Definition
@@ -54,12 +55,13 @@ Once source data has been mapped to the SEPIO model and ontology extensions have
 
 The ClinGen-ACMG Profile defines a multi-level structure as shown in **Figure 3**. The Criterion Assessment in the middle of the structure serves as a 'prior assertion' in the first level of the model, where it represents an Evidence Item supporting the root Variant Interpretation. This same Criterion Assessment serves as the 'target assertion' in a second level, where it may be supported by additional Evidence Lines. Note that Evidence Items in the second level are uniformly represented as 'Statements' in the ClinGen model, and more foundational data items supporting these statements are captured within the Statement object - e.g. specific population frequency counts and calculations (not shown) that support an Allele Frequency Statement. Note also that the structure does allow for even more levels of evidence, as there are some ClinGen data records where the Statement serving as evidence for a Criterion Assessment is a prior assertion that has its own trail of evidence. 
   
-
+![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/SEPIO-ClinGenProfile.png)
 _**Figure 3: High-Level Structure of the ClinGen-ACMG Profile.** Types that represent specializations of core SEPIO classes are in darker orange. The ellipsis at the bottom of the figure indicates that additional levels of evidence may be implemented in the profile._ 
  
   
 Once the high-level structure of the model is defined, the finer details of the profile can be specified. These include indicating cardinality and data type constraints on attributes, and binding coded attributes to value sets. **Figure 4** shows the detailed model defined for the ClinGen-ACMG Profile, including cardinalities based on ClinGen application requirements, and value sets defined for the ClinGen use case. The model uses a subset of the types and attributes defined in the maximal [SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework#2-the-sepio-information-model), and the structure matches that defined in **Figure 3** above.
  
+![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/SEPIO-ClinGenDetailedProfile.png)
 _**Figure 4: Detailed Structure of ClinGen-ACMG Profile.** Basic UML notation is used to present data types and their attributes. Value sets bound to attributes are indicated in guillemots (<< >>). Note that the attribute names shown here may differ slightly in the ClinGen JSON schema, which reflect application-specific preferences - but the underlying identifiers for these attributes are the same. The ClinGen JSON-LD context capture mappings from the ClinGen-preferred type and attribute labels to the corresponding SEPIO ontology terms._
  
  
@@ -69,7 +71,7 @@ For attributes that take a 'code' as a data type in the Information Model, a Pro
  
 The ClinGen-ACMG Profile required the creation of [34 value sets](http://dataexchange.clinicalgenome.org/interpretation/terminologies/), which are implemented in the ClinGen ontology extension using the SEPIO Value Set Model. As an example, **Figure 5B** shows the model for the 'Allelic Phase Value Set'. This is a 'fixed' value set (i.e. not extensible) that is comprised of just two values taken from the Genotype Ontology (GENO). Note that the valueSetExtensibility attribute itself takes a code for a value, that is drawn from the 'Value Set Extensibility Value Set'.
 
- 
+![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/SEPIO-ClinGenValueSet.png)
 _**Figure 5: SEPIO Value Set Creation**. (A) The schema for the SEPIO Value Set Model. (B) An example of the ClinGen 'Allelic Phase Value Set'. Boxes in grey are individual values from a value set._ 
 
  
