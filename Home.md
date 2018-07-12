@@ -1,4 +1,4 @@
-The **Scientific Evidence and Provenance Information Ontology (SEPIO)** was developed to represent evidence and provenance information about scientific assertions.  It is part of a larger **SEPIO Framework** that defines a generic ontology-based data model, and provides extension mechanisms for creating custom schema for domain-specific applications that leverage modern semantic web standards. 
+The Scientific Evidence and Provenance Information Ontology (SEPIO) was developed to represent evidence and provenance information about scientific assertions.  It is part of a larger SEPIO Framework that defines a generic ontology-based data model, and provides extension mechanisms for creating custom schema for domain-specific applications that leverage modern semantic web standards. 
 
 ### The SEPIO Framework
 The SEPIO Framework is comprised of four main components:
