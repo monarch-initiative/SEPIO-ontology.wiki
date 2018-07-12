@@ -6,7 +6,7 @@ The SEPIO Ontology is the the foundation of the broader [SEPIO Framework](https:
 
 Brief descriptions and examples of each are given below, and additional info is available on Wiki Pages dedicated to each entity (e.g. [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion) for Assertion), as well as in the [ontology file](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/src/ontology/sepio.owl) itself.
 
-![](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework)
+![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/OntologyCoreLevels.png)
 _**Figure 1: Core concepts and relationships in the SEPIO model.** **(A)** Central axis (blue) and decorating provenance elements (grey). The "Evidence Item" term shown in guillemots (<< >>) within the Information content Entity class, indicates any information contributing to an Evidence Line at this position is inferred to be an instance of the logically defined Evidence Item class in SEPIO. **(B)** The repeated central axis in a two-level evidence graph, where the Evidence Item for the root assertion is a prior assertion with its own evidence._
 
 ## Core Axis 
