@@ -15,7 +15,7 @@ The SEPIO model describes how information is interpreted as evidence in support 
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/Ontology.png)
 _**Figure 1: Core concepts and relationships in the SEPIO model:** Central axis (blue) and decorating provenance elements (grey)._
 
-**Assertions** are statements of purported truth, as made by a particular agent on particular occasion. **Evidence Lines** are independent, meaningful arguments relevant to the validity of some target assertion. **Evidence Items** are any information that contribute to an Evidence Line (i.e. play the role of evidence in the context of making an evidence-based assertion). A given Assertion can have one or more Evidence Lines, and a given Evidence Line may be supported by one or more Evidence Item that contribute to the argument it puts forth.
+**Assertions** are statements of purported truth, as made by a particular agent on particular occasion. **Evidence Lines** are independent, meaningful arguments relevant to the validity of some target assertion. **Evidence Items** are any information that contribute to an Evidence Line (i.e. play the role of evidence in the context of making an evidence-based assertion). A given Assertion can have one or more Evidence Lines, and a given Evidence Line may be supported by one or more Evidence Item that contribute to the argument it puts forth. Each of these artifacts has its own proveance that can be richly described using the SEPIO model.
 
 ### Links:
 1. [**SEPIO Ontology**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology): A deeper dive into core concepts in the SEPIO model.  
