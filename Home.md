@@ -12,6 +12,7 @@ Rooting of SEPIO data models in an ontology generates â€˜semantically-enhancedâ€
 
 ### The SEPIO Model
 The SEPIO model describes how information is interpreted as evidence in support of an assertion, and how this information is initially generated, accessed, and curated for use as evidence. It provides a flexible and generic model that is suited to application in any domain, and can easily be extended with domain-specific constructs to support focused applications or use cases. 
+  
 The central axis of the model describes the relationship between an **Assertion**, **Evidence Lines**, and **Evidence Items** - which are decorated by elements that capture their provenance including who contributed to them, how, and when (**Figure 1**). This core structure was designed specifically to enable computational evaluation based on the quantity, quality, diversity, and concordance of relevant evidence, and the provenance behind this evidence and assertions they support.  
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/Ontology.png)
 _**Figure 1: Core concepts and relationships in the SEPIO model:** Central axis (blue) and decorating provenance elements (grey)._
