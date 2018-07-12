@@ -1,7 +1,8 @@
 ### Overview
 1. [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
-2. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
-3. [Concept-Attribute Tables](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables)
+2. [SEPIO Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology)
+3. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
+4. [Concept-Attribute Tables](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables)
 
 ### Core Concept Pages
 1. [Information Content Entities](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Information-Content-Entity-(aka-Information))
