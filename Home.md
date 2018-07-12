@@ -1,4 +1,7 @@
-The **Scientific Evidence and Provenance Information Ontology (SEPIO)** was developed to represent evidence and provenance information about scientific assertions.  It is part of a larger **SEPIO Framework** that defines a generic ontology-based data model, and provides extension mechanisms for creating custom schema for domain-specific applications that leverage modern semantic web standards. The Framework is comprised of four main components:
+The **Scientific Evidence and Provenance Information Ontology (SEPIO)** was developed to represent evidence and provenance information about scientific assertions.  It is part of a larger **SEPIO Framework** that defines a generic ontology-based data model, and provides extension mechanisms for creating custom schema for domain-specific applications that leverage modern semantic web standards. 
+
+### The SEPIO Framework
+The SEPIO Framework is comprised of four main components:
   
 1. **SEPIO Ontology**: a computable, open-world domain model encoded in the OWL description logic language.
 2. **SEPIO Information Model**: provides an informal specification for how the terms and design patterns defined in the SEPIO ontology can be applied as a closed-world model for structuring data.
@@ -7,6 +10,7 @@ The **Scientific Evidence and Provenance Information Ontology (SEPIO)** was deve
   
 Rooting of SEPIO data models in an ontology generates ‘semantically-enhanced’ data, where knowledge encoded in the ontology adds value by making the data better interpretable by humans and machines. Practical benefits include enhanced search and data exploration, improved integration with external datasets, and support for algorithmic derivation of new knowledge through automated reasoning and semantic analysis approaches. 
 
+### The SEPIO Model
 The SEPIO model describes how information is interpreted as evidence in support of an assertion, and how this information is initially generated, accessed, and curated for use as evidence. It provides a flexible and generic model that is suited to application in any domain, and can easily be extended with domain-specific constructs to support focused applications or use cases. The central axis of the model describes the relationship between an **Assertion**, **Evidence Lines**, and **Evidence Items** - which are decorated by elements that capture their provenance including who contributed to them, how, and when (**Figure 1**). This core structure was designed specifically to enable computational evaluation based on the quantity, quality, diversity, and concordance of relevant evidence, and the provenance behind this evidence and assertions they support.  
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/Ontology.png)
 _**Figure 1: Core concepts and relationships in the SEPIO model:** Central axis (blue) and decorating provenance elements (grey)._
