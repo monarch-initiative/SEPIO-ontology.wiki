@@ -1,4 +1,5 @@
 In collaboration with SEPIO developers, the ClinGen Data Model Working Group created a SEPIO Profile to support representation of Variant Pathogenicity Interpretations produced using the American College of Medical Genetics (ACMG) [Guidelines](https://www.acmg.net/docs/standards_guidelines_for_the_interpretation_of_sequence_variants.pdf). Technical documentation about this model can be found on the ClinGen Variant Interpretation [website](http://dataexchange.clinicalgenome.org/interpretation/). Below we briefly review the SEPIO Framework, describe the scope and domain of the ClinGen-ACMG Interpretation Profile, and detail how this profile extends the core SEPIO Ontology and Information Model.  
+
  ------------------
 
 # I. Background
