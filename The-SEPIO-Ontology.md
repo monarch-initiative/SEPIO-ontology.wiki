@@ -6,6 +6,7 @@ The SEPIO Ontology is the the foundation of the broader [SEPIO Framework](https:
 
 Brief descriptions and examples of each are given below, and additional info is available on Wiki Pages dedicated to each entity (e.g. [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Assertion) for Assertion), as well as in the [ontology file](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/src/ontology/sepio.owl) itself.
 
+![](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework)
 _**Figure 1: Core concepts and relationships in the SEPIO model.** **(A)** Central axis (blue) and decorating provenance elements (grey). The "Evidence Item" term shown in guillemots (<< >>) within the Information content Entity class, indicates any information contributing to an Evidence Line at this position is inferred to be an instance of the logically defined Evidence Item class in SEPIO. **(B)** The repeated central axis in a two-level evidence graph, where the Evidence Item for the root assertion is a prior assertion with its own evidence._
 
 ## Core Axis 
@@ -23,7 +24,7 @@ _**Figure 1: Core concepts and relationships in the SEPIO model.** **(A)** Centr
 * **Example:** Specific measurement data and statistical confidence scores from a study showing that recombinant DSC2 protein with this mutation showed impaired binding of Ca2+ ions in a HeLa cell based assay, that are used to support an Assertion that the c.631-2A>G variant impairs DSC2 gene function
   
 ## Provenance Concepts
-Decorating the central axis in the SEPIO model are additional classes that support modeling the **provenance** of evidence-based Assertions. Provenance information describes the complete process history behind an assertion. This includes the history of the Assertion itself (e.g. who made it how, and when), but also the history of the Evidence Lines and Evidence Items supporting or  disputing it (e.g. the agents, activities, and resources used in generating and interpret the information used evidence). SEPIO defines several high-level concepts to support provenance representations, which can be specialized as needed to support domain-specific  extensions:
+Decorating the central axis in the SEPIO model are additional classes that support modeling the provenance of evidence-based Assertions. Provenance information describes the complete process history behind an assertion. This includes the history of the Assertion itself (e.g. who made it how, and when), but also the history of the Evidence Lines and Evidence Items supporting or  disputing it (e.g. the agents, activities, and resources used in generating and interpret the information used evidence). SEPIO defines several high-level concepts to support provenance representations, which can be specialized as needed to support domain-specific  extensions:
 
 ### Agent
 * TO DO - Description and Example.
