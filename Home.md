@@ -18,11 +18,10 @@ The central axis of the model describes the relationship between an **Assertion*
 * **Evidence Lines** are independent, meaningful arguments relevant to the validity of some target assertion. 
 * **Evidence Items** are any information that contribute to an Evidence Line (i.e. play the role of evidence in the context of making an evidence-based assertion). 
   
-A given Assertion can have one or more Evidence Lines, and a given Evidence Line may be supported by one or more Evidence Item that contribute to the argument it puts forth. Each of these artifacts has its own provenance that can be richly described using the SEPIO model. This core structure was designed specifically to enable computational evaluation based on the quantity, quality, diversity, and concordance of relevant evidence, and the provenance behind this evidence and assertions they support.  
-
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/OntologyCore.png)
 _**Figure 1: The core high-level concepts and relationships in the SEPIO model.** Three core informational entities comprise the main axis of the model (blue), which are decorated by entities that capture their provenance (grey). The "Evidence Item" term shown in guillemots (<< >>) within the Information content Entity class, indicates any information contributing to an Evidence Line at this position is inferred to be an instance of the logically defined Evidence Item class in SEPIO._
 
+In the SEPIO Model, a given Assertion can have one or more Evidence Lines, and a given Evidence Line may be supported by one or more Evidence Item that contribute to the argument it puts forth. Each of these artifacts has its own provenance that can be richly described using the SEPIO model. This core structure was designed specifically to enable computational evaluation based on the quantity, quality, diversity, and concordance of relevant evidence, and the provenance behind this evidence and assertions they support.  
 
 ### Links:
 1. [**SEPIO Ontology**](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology): A deeper dive into core concepts in the SEPIO model.  
