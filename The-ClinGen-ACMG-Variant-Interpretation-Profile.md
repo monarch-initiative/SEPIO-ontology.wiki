@@ -62,7 +62,8 @@ Once the high-level structure of the model is defined, the finer details of the 
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/SEPIO-ClinGenDetailedProfile.png)
 _**Figure 4: Detailed Structure of ClinGen-ACMG Profile.** Basic UML notation is used to present data types and their attributes. Value sets bound to attributes are indicated in guillemots (<< >>). Note that the attribute names shown here may differ slightly in the ClinGen JSON schema, which reflect application-specific preferences - but the underlying identifiers for these attributes are the same. The ClinGen JSON-LD context capture mappings from the ClinGen-preferred type and attribute labels to the corresponding SEPIO ontology terms._
  
- 
+Note that the profile diagram above does not show the schema for each of the 22 Statement types the serve as Evidence Items in the second level of the model. These may differnt slightly between Statement types, but all are  based on a generic Statement schema defined by SEPIO (LINK). Those Statements that describe study data directly (i.e. 'Study Findings') may include attributes specific to each data type captured in the Statement. For example, the Population Allele Frequency Statement, which describes the results of a population frequency study, includes attributes to capture values for allele count, allele frequency, and  median sequencing coverage. See the 'Evidence Statement' section of the ClinGen documentation [here](http://dataexchange.clinicalgenome.org/interpretation/entities/) for a description of their models for each Statement type.
+
 ### 4. Value Sets
 
 For attributes that take a 'code' as a data type in the Information Model, a Profile can define value sets it will use here. SEPIO provides a Value Set Model (LINK) that extends the SKOS framework (LINK), to support the implementation of value sets as part of the profile's ontology extension. Briefly, a particular value set (e.g. the ClinGen 'Allelic Phase Value Set') is implemented in the ontology extension as an instance of the SEPIO 'Value Set' class. The individual terms comprising a value set (e.g. 'in cis', 'in trans') are implemented as instances of the SKOS Concept class, and linked to their containing value set using the SKOS 'isInScheme' property. Attributes of a particular value set that can be defined using the SEPIO model include the notion of 'extensibility' (whether the set is closed or can be extended), and links to one or more 'identifier systems' from which terms in the value set can be taken. **Figure 5A **shows the basic schema for defining value sets in the SEPIO model.
@@ -76,4 +77,10 @@ _**Figure 5: SEPIO Value Set Creation**. (A) The schema for the SEPIO Value Set 
 ### 5. Formal Schema 
 Once a profile is informally specified, it can be implemented as a formal schema to support data creation and validation in a particular application. A given profile can be defined in any number of schema definition languages. ClinGen formalizes its profile as JSON-LD schema, and its applications generate JSON-LD data. An important component of this framework is the ClinGen LD-context file (LINK), which defines mappings between schema elements and ontology terms. This allows SEPIO-compliant RDF graph representations to be automatically derived from ClinGen JSON data. The ClinGen JSON-LD schema is described here (LINK). 
 
+----------------------
 
+## Example  Variant Interpretation
+
+TO DO - add diagram and description of VarInter045 record (the one below  is  out of date and doesn't match style of other diagrams on this page)
+
+![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/Wiki%20Images/clingen-example.jpg)
