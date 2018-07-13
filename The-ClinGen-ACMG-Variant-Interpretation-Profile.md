@@ -79,8 +79,8 @@ Once a profile is informally specified, it can be implemented as a formal schema
 
 ----------------------
 
-## Example  Variant Interpretation
+## Example Variant Interpretation
 
-TO DO - add diagram and description of VarInter045 record (the one below  is  out of date and doesn't match style of other diagrams on this page)
+TO DO - add/update diagram and description of VarInter045 record (the one below  is  out of date and doesn't match style of other diagrams on this page)
 
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/Wiki%20Images/clingen-example.jpg)
