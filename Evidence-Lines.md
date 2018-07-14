@@ -10,4 +10,5 @@ The ability to represent these details enables the assessment of the overall **q
 --------------
 
 ### To Do
-- add more info here, including several examples showing cases where data is organized into evidence lines. 
+- add more info here, including several examples showing cases where data is organized into evidence lines.
+- use text from  old Evidence Line page [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Line)
