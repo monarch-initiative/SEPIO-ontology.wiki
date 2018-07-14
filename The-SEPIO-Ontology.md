@@ -45,6 +45,11 @@ Decorating the central axis in the SEPIO model are additional classes that suppo
 
 -------------------
 
+### To Do
+- add high level hierarchical diagram to show more granular / mid-level types, and illustrate hierarchical structure of the ontology to show class 
+
+-------------------
+
 ## Ontological Foundations
 In accordance with OBO Principles, the SEPIO model has a basis in objective reality in that its core structure shadows the cognitive workflow of making an evidence-based assertion. This workflow  includes the following tasks:
 1. The identification and evaluation of information that may be relevant to the validity of a particular hypothesis or proposition
@@ -53,11 +58,4 @@ In accordance with OBO Principles, the SEPIO model has a basis in objective real
   
 The outputs of these tasks map onto the entities comprising the core axis  of the SEPIO model: the first task identifies candidate **Evidence Items**; the second task groups and evaluates these items as independent **Evidence Lines**; and the final task draws a conclusion that is stated as the final **Assertion**.
 
-## Evidence Lines
-In SEPIO-based models, evidence lines are organizing links between an Assertion and Evidence Items, wherein evidence items that contribute to the same independent argument for some target assertion are grouped under a single evidence line.  SEPIO's organization around evidence lines is critical, as its allows us to capture exactly how information is used/interpreted as evidence:
-1. They organize evidence items according to arguments to which they contribute - i.e. what individual pieces of info collectively interpreted to make one argument for a target assertion.
-2. They allow us to capture the direction and strength of evidence provided for a particular assertion (which are attributes of the evidentiary relationship between the evidence items and the assertion, not attributes of the evidence items themselves).
-3. They allow us to capture provenance of the evidence interpretation process - who, when, and how an agent used information as evidence (e.g. if a particular set of rules such as the ACMG Guidelines was followed in this process).
-  
-The ability to represent these details enables the assessment of the overall **quantity**, **quality**, **diversity**, and **concordance** of evidence for a particular assertion - key features that support computational approaches for their evidence and provenance-based evaluation.
 
