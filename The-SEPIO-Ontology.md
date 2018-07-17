@@ -25,6 +25,9 @@ _**Figure 1: Core concepts and relationships in the SEPIO model.** **(A)** Centr
 * **Description:** any information artifact that is used as evidence (i.e. interpreted to evaluate the validity of a target assertion). This is an 'inferred' type in the SEPIO, automatically  assigned to any information entity that contributes to an evidence line in a dataset. Typically these are prior assertions, experimental data values, or figures/tables/images presenting such research data. Such information artifacts exist independently of their interpretation as evidence - and are classified as ‘evidence items’ only upon their use in this capacity.
 * **Example:** Specific measurement data and statistical confidence scores from a study showing that recombinant DSC2 protein with this mutation showed impaired binding of Ca2+ ions in a HeLa cell based assay, that are used to support an Assertion that the c.631-2A>G variant impairs DSC2 gene function
   
+
+## TO DO - describe potential for horizontal and vertical expansion
+
 ## Provenance Concepts
 Decorating the central axis in the SEPIO model are additional classes that support modeling the provenance of evidence-based Assertions. Provenance information describes the complete process history behind an assertion. This includes the history of the Assertion itself (e.g. who made it how, and when), but also the history of the Evidence Lines and Evidence Items supporting or  disputing it (e.g. the agents, activities, and resources used in generating and interpret the information used evidence). SEPIO defines several high-level concepts to support provenance representations, which can be specialized as needed to support domain-specific  extensions:
 
@@ -48,8 +51,7 @@ Decorating the central axis in the SEPIO model are additional classes that suppo
 ### To Do
 - add high level hierarchical diagram to show more granular / mid-level types, and illustrate hierarchical structure of the ontology to show class 
 
--------------------
-
+--------------------
 ## Ontological Foundations
 In accordance with OBO Principles, the SEPIO model has a basis in objective reality in that its core structure shadows the cognitive workflow of making an evidence-based assertion. This workflow  includes the following tasks:
 1. The identification and evaluation of information that may be relevant to the validity of a particular hypothesis or proposition
