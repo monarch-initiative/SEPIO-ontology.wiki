@@ -16,9 +16,7 @@ Rooting of SEPIO data models in an ontology generates â€˜semantically-enhancedâ€
 The SEPIO model can describe how information is interpreted as evidence in support of an assertion, and how this information is initially generated, accessed, and curated for use as evidence. It is build around a central, repeatable axis that describes the relationship between an **Assertion**, **Evidence Lines**, and **Evidence Items** - which are decorated by elements that capture their provenance. (**Figure 1**).
 
 * **Assertions** are evidence-based statements of purported truth, as made by a particular agent on particular occasion.
-
 * **Evidence Lines** are independent, meaningful arguments relevant to the validity of a target assertion.
-
 * **Evidence Items** are the informational artifacts that are  interpreted to build an argument captured by an Evidence Line. These can be raw data items, statistical calculations derived from raw data, tables or figures depicting these data, statements summarizing the results of a particular study, or assertions describing a broader evidence-based conclusion.
 
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/OntologyCore.png)
@@ -27,11 +25,8 @@ The SEPIO model can describe how information is interpreted as evidence in suppo
 These central **Assertion**, **Evidence Line,** and **Evidence Item** entities are further described by elements that capture who contributed to them, when, and how. 
 
 * **Activities** include the reasoning and evaluation tasks involved in making an assertion, or the research  processes involved in performing experiments or analyzing, curating, and managing data.
-
 * **Agents** are the persons, organizations, or computational tools that conceive of and perform these Activities.
-
 * **Methods** are specifications that guide Agents in the execution of such Activities.
-
 * **Documents** are the physical or digital artifacts made to capture and share information, including free-text publications and reports, or structured records in a database.
 
 Detailed descriptions of each  core entity defined above can be found in the **Core Concepts pages** (LINK), and an overview of the attributes and relationships defined for each can be found in this view of the **SEPIO Information Model**.
