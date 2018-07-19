@@ -32,3 +32,4 @@
 6. [SEPIO Value Sets](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Value-Sets)
 7. [The ClinGen-ACMG Variant Interpretation Profile'](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
 8. [Evidence Lines](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Lines)
+9. [Use Cases](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases)
