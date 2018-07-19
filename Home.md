@@ -55,7 +55,7 @@ In SEPIO-based models, evidence lines are organizing links between an Assertion 
 2. They allow us to capture the direction and strength of evidence provided for a particular assertion (which are attributes of the evidentiary relationship between the evidence items and the assertion, not attributes of the evidence items themselves).
 3. They allow us to capture provenance of the evidence interpretation process - who, when, and how an agent used information as evidence (e.g. if a particular set of rules such as the ACMG Guidelines was followed in this process).
 
-The ability to represent these details enables the assessment of the overall **quantity**, **quality**, **diversity**, and **concordance** of evidence for a particular assertion- key features that support computational approaches for their evidence and provenance-based evaluation [6].
+The ability to represent these details enables the assessment of the overall **quantity**, **quality**, **diversity**, and **concordance** of evidence for a particular assertion - key features that support computational approaches for their evidence and provenance-based evaluation [6].
  
 
 ### Ontological Foundations
