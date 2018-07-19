@@ -34,7 +34,8 @@ Detailed descriptions of each  core entity defined above can be found in the **C
 Collectively these entities and relationships can be used to build models that describe the reasoning tasks performed by agents evaluating evidence to make an assertion, the curation tasks involved in accessing and preparing data for use as evidence, and the experimental processes that generated the data in the first place.
 
 ### Building Flexible Evidence Structures using SEPIO
-Both the **SEPIO Model** and larger **SEPIO Framework** are designed to support incremental expressivity, where simple or complex data structures can be built from the core SEPIO types and relationships to capture the level of detail desired for a particular dataset or application. The **SEPIO Model** itself, while simple at its core, lends itself to creating rich evidence structures through the potential for both 'horizontal' and 'vertical' expansion (when the data is rich enough to push it in these directions).
+Both the **SEPIO Model** and larger **SEPIO Framework** are designed to support incremental expressivity, where simple or complex data structures can be built from the core SEPIO types and relationships to capture the level of detail desired for a particular dataset or application.  
+The **SEPIO Model** itself, while simple at its core, lends itself to creating rich evidence structures through the potential for both 'horizontal' and 'vertical' expansion (when the data is rich enough to push it in these directions).
 
 **'Horizontal' expansion** within a level of the central axis is enabled by the cardinalities of entities comprising the central axis, where a given Assertion can have one or more Evidence Lines, and a given Evidence Line may be supported by one or more Evidence Items that contribute to the argument it puts forth. Each of these artifacts has its own provenance that can be richly described using the SEPIO model. Such features can lead to horizontal expansion of a SEPIO model outward, shown in **Figure 2**. This is exemplified by this Gene Ontology example (LINK), where the target assertion is supported by four Evidence Lines, and many of these Evidence Lines are supported by more than one Evidence Item.
 
@@ -68,7 +69,7 @@ The outputs of these tasks map onto the entities comprising the core axis of the
 
 
 ### Use Cases and Competency Questions
-TO Do...
+TO DO...
  
 
 ### Summary
