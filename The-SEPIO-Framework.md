@@ -42,7 +42,11 @@ _**Figure 3: A UML diagram for a SEPIO Profile to represent GO Annotation data.*
   
 SEPIO Profiles created and documented in this way can be refined and re-used by different communities or applications that wish to represent the same type of data. For example, ClinGen has defined [this SEPIO profile](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile) for representing Variant Pathogenicity Interpretations generated using the AGMG Guidelines, which can be used by other applications that wish to represent this type of data in an interoperable  way. Informal guidelines for defining a SEPIO Profile can be found here (LINK), and a more technical Standard Operating Procedure will be provided in the future.
 
+**TO DO:** Add or reference an example profile that 'extends' the core SEPIO Information Model (as opposed to the GO Profile example that just extracts a subset of it)
+
 ### 4. Formal Schema Implementations
+
+**TO DO:** Update this section to be SEPIO Value Sets, and fold formal schema implementations into the Profiles section.
 
 A given SEPIO Profile can take multiple concrete forms. Application of the profile will require implementation in a formal schema language such as JSON schema or ShEx, that can enable automated data creation and validation. A reference schema implementation created by SEPIO developers is forthcoming. In the meantime, the ClinGen SEPIO Profile for ACMG Variant Interpretations provides an example of a JSON-LD schema (LINK) that implements the Profile described informally [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile), and is being used in several ClinGen information and  data exchange systems. Note that for profiles like  this that are formalized using JSON-LD, mappings between schema elements and SEPIO ontology terms can be captured in LD-context files (LINK), allowing SEPIO-compliant RDF representations to be automatically derived from JSON data.
 
