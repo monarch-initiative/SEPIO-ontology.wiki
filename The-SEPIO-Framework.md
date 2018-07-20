@@ -53,12 +53,10 @@ A given SEPIO Profile can take multiple concrete forms. Application of the profi
 
 ------------------------------------
 
-# TO DO
 ## Representation of ‘Evidence Line’ across the SEPIO Framework
 
 Implementing a data model using the SEPIO framework will require representations of domain concepts using different formalisms across different levels of the modeling framework. Figure 4 below illustrates the differences in format  and expressivity of representations of the 'Evidence Line' type at the level of the SEPIO Ontology, the SEPIO Information Model, a particular SEPIO Profile, and a formal schema implementation.
  
+**TO DO:** Figure 4: Representations of ‘Evidence Line’ across the SEPIO Framework.
 
-**Figure 4: Representations of ‘Evidence Line’ across the SEPIO Framework.** 
-TO DO
 
