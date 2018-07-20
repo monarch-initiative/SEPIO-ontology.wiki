@@ -81,6 +81,6 @@ Once a profile is informally specified, it can be implemented as a formal schema
 
 ## Example Variant Interpretation
 
-TO DO - add/update diagram and description of VarInter045 record (the one below  is  out of date and doesn't match style of other diagrams on this page)
+TO DO - add text describing this VarInter045 example ClinGen VI record
 
-![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/Wiki%20Images/clingen-example.jpg)
+![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/ClinGen-ACMG-Profile-Data.png)
