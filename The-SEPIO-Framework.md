@@ -56,7 +56,7 @@ For attributes that take a 'code' as a data type in the Information Model, a Pro
 **Figure 4A** shows the basic schema for defining value sets in the SEPIO model. **Figure 4B** shows an example of an 'Allelic Phase Value Set' defined for the ClinGen-ACMG Profile. This is a 'fixed' value set (i.e. not extensible) that is comprised of just two values taken from the Genotype Ontology (GENO). 
 
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/SEPIO-ClinGenValueSet.png)
-_**Figure 5: SEPIO Value Set Creation**. (A) The schema for the SEPIO Value Set Model. (B) An example of the ClinGen 'Allelic Phase Value Set'. Note here that the valueSetExtensibility attribute itself takes a code for a value, that is drawn from the 'Value Set Extensibility Value Set'. Boxes in grey are individual values from a value set._ 
+_**Figure 4: SEPIO Value Set Creation**. (A) The schema for the SEPIO Value Set Model. (B) An example of the ClinGen 'Allelic Phase Value Set'. Note here that the valueSetExtensibility attribute itself takes a code for a value, that is drawn from the 'Value Set Extensibility Value Set'. Boxes in grey are individual values from a value set._ 
 
 
 ------------------------------------
