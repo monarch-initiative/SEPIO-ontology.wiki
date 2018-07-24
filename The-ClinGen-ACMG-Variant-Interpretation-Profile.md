@@ -83,5 +83,4 @@ Once a profile is informally specified, it can be implemented as a formal schema
 TO DO - add text describing this VarInter045 example ClinGen VI record
 
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/ClinGen-ACMG-Example-Data.png)
-
-_**Figure 6: An example Variant Interpretation record from the ClinGen database modeled according to the ClinGen-ACMG Profile**. The diagram is annotated to highlight how the central axis is repeated to result in a two-level structure. 
+_**Figure 6: An example Variant Interpretation record from the ClinGen database modeled according to the ClinGen-ACMG Profile**. The diagram is annotated to highlight how the central axis is repeated to result in a two-level structure._
