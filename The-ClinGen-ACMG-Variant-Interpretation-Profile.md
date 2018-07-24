@@ -83,4 +83,4 @@ Once a profile is informally specified, it can be implemented as a formal schema
 
 TO DO - add text describing this VarInter045 example ClinGen VI record
 
-![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/ClinGen-ACMG-Profile-Data.png)
+![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/ClinGen-ACMG-Example Data.png)
