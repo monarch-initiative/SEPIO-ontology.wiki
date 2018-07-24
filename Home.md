@@ -2,7 +2,7 @@ Scientific assertions are statements made by a particular agent on a particular 
 
 A given assertion is only as strong as the evidence and provenance that supports it. **Evidence** for an assertion includes any information that is used to evaluate the validity of the proposition it puts forth. **Provenance** information describes the process history behind the assertion, including how and by whom it was made, and how the information used as evidence was generated. An ability to evaluate the accumulated evidence and provenance behind an assertion is critical to the evolution and application of scientific knowledge - as it is on this foundation that an assertion may be accepted as fact and acted upon in research and clinical settings.
 
-### The SEPIO Framework
+## The SEPIO Framework
 The **Scientific Evidence and Provenance Information Ontology** (**SEPIO**) was developed to support rich, computable representations of the evidence and provenance behind scientific assertions. The core ontology defines a flexible and generic model that can be applied in any domain and extended with domain-specific features. The ontological model is the foundation of a larger Framework that provides mechanisms for creating custom schema for specific applications that leverage modern semantic web standards. The framework is comprised of four main components:
 
 1. **[SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology)**: a computable, 'open-world' domain model encoded in the OWL description logic language.
@@ -14,7 +14,7 @@ Rooting of SEPIO data models in ontologies enables generation of ‘semantically
   
 More information on the components of the SEPIO Framework can be found [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework).
 
-### The SEPIO Model
+## The SEPIO Model
 The SEPIO model describes how information is interpreted as evidence in support of an assertion, and how this information is initially generated, accessed, and curated for use as evidence. It is build around a central, repeatable axis that defines the relationship between an **Assertion**, **Evidence Lines**, and **Evidence Items** - which are decorated by additional elements that capture their provenance. (**Figure 1**).
 
 * **Assertions** are evidence-based statements of purported truth, as made by a particular agent on particular occasion.
@@ -33,10 +33,10 @@ These central **Assertion**, **Evidence Line,** and **Evidence Item** entities a
 
 Collectively these entities and relationships can be used to build models that describe the reasoning tasks performed by agents evaluating evidence to make an assertion, the curation tasks involved in accessing and preparing data for use as evidence, and the experimental processes that generated the data in the first place. 
   
-More information about the **SEPIO Ontology** representation of the core model can be found [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology). Detailed descriptions of each core entity type defined in the ontology can be found in the **Core Concepts** pages [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Core-Concepts). The **SEPIO Information Model** diagram [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model) shows all attributes and relationships possible for each entity types in SEPIO-based data models.
+More information about the representation of this core model in the **SEPIO Ontology** can be found [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology). Detailed descriptions of each core entity type defined in the ontology can be found in the **Core Concepts** pages [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Core-Concepts). The **SEPIO Information Model** diagram [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model) shows all attributes and relationships possible to capture for each entity types in SEPIO-based data models.
 
 
-### Building Complex Evidence Structures using SEPIO
+## Building Complex Evidence Structures using SEPIO
 The SEPIO Framework is designed to support incremental expressivity, where simple or complex data structures can be built from the core SEPIO types and relationships to capture the level of detail desired for a particular dataset or application. This flexibility is supported both by inherent features of the core **SEPIO Model**, and extension mechanisms used to create **SEPIO Profiles**. 
 
 The **SEPIO Model** show in Figure 1, while simple at its core, lends itself to creating rich evidence structures through the potential for both **'horizontal'** and **'vertical'** expansion  (when the data is rich enough to push it in these directions) (**Figure 2**). **Horizontal expansion** is enabled by the one-to-many cardinalities of entities comprising the central axis, and ability to separately describe the provenance of each of these entities. Such features can lead to expansion of a SEPIO model 'outward' to capture arbitrarily many distinct Evidence Lines for a given Assertion, and arbitrarily many Evidence Items supporting each Evidence Line. **Vertical expansion** is enabled by the fact that Evidence Items can in some cases be prior assertions with their own trails of evidence and provenance.  In such cases, an additional instantiation of the central axis can be created below the first to capture this information. This creates the potential for arbitrarily deep expansion of the model that can trace evidence and provenance through multiple levels of prior assertions and their supporting evidence.  The Gene Ontology Example [here](LINK) exemplifies both horizontal expansion and vertical expansion, as the core assertion is supported by multiple evidence lines, where `EvidenceLine004` is a prior assertion with its own evidence lines and items. 
@@ -48,7 +48,7 @@ _**Figure 2: Expansion of the Core SEPIO Structure.** The simple core axis can b
   
 Information on the creation of SEPIO Profiles can be found [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework), and the ClinGen-ACMG Profile described [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile) provides an example that extends SEPIO to support modeling in the domain of ACMG-guided Variant Pathogenicity Interpretations.
 
-### Evidence Lines
+## Evidence Lines
 In SEPIO-based models, Evidence Lines are organizing links between an Assertion and Evidence Items, wherein evidence items that contribute to the same independent argument for some target assertion are grouped under a single evidence line.  SEPIO's organization of evidence information into Evidence Lines is critical, as its allows us to capture exactly how this information is interpreted and applied in making an Assertion:
 
 1. They organize evidence items according to arguments to which they contribute - grouping the individual pieces of information that are collectively interpreted to make one argument for a target assertion.
@@ -57,7 +57,7 @@ In SEPIO-based models, Evidence Lines are organizing links between an Assertion 
 
 The level of organization Evidence Lines provide is critical, as it is at the level of the discrete 'arguments' they represent, not at the level of individual Evidence Items, that we want to evaluate various aspects of the evidence. It is at this level that we want to describe the direction of evidence (does it support or refute), and the relative strength of the argument it makes in that direction (does it provide weak or strong support). It is at this level that we want to quantify how many arguments exist and how diverse they are. And it is at this level that we can understand why existing evidence may be insufficient or in conflict. Ultimately it is the explicit organization of evidence around Evidence Lines that enables the assessment of the overall **quantity**, **quality**, **diversity**, and **concordance** of evidence for a particular assertion - key features that support computational approaches for their evidence and provenance-based evaluation.
 
-### Ontological Foundations
+## Ontological Foundations
 
 In accordance with [OBO Foundry Principles](http://www.obofoundry.org/principles/fp-000-summary.html), the SEPIO model has a basis in objective reality in that its core structure shadows the cognitive workflow of making an evidence-based assertion. This workflow includes the following tasks:
 
@@ -68,15 +68,15 @@ In accordance with [OBO Foundry Principles](http://www.obofoundry.org/principles
 The outputs of these tasks map onto the entities comprising the core axis of the SEPIO model: the first task identifies candidate **Evidence Items**; the second task groups and evaluates these items as independent **Evidence Lines**; and the final task draws a conclusion that is stated as the final **Assertion**.
 
 
-### Use Cases and Competency Questions
+## Use Cases and Competency Questions
 TO DO...
  
 
-### Summary
+## Summary
 TO DO...
  
 
-### Links
+## Links
 
 1. [SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework): Detailed descriptions of the components of the SEPIO Framework and interactions between them.
 
