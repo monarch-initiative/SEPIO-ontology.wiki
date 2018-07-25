@@ -1,17 +1,17 @@
 ## Overview
 
-SEPIO is an ontology-based modeling framework for representing scientific assertions and the evidence and provenance supporting them. It is comprised of four main components:
+The **Scientific Evidence and Provenance Information Ontology** (**SEPIO**) was developed to support rich, computable representations of the evidence and provenance behind scientific assertions. The core ontology defines a generic model that can be applied in any domain and extended with domain-specific features. The ontological model is the foundation of a larger framework that provides mechanisms for creating custom ontology-based schema for specific applications that leverage modern semantic web standards. This framework is comprised of four main components:
 
-1. **[SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology)**: a computable, 'open-world' domain model encoded in the OWL description logic language.
+1. **[SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology)**: a computable, 'open-world' model encoded in the OWL description logic language.
 2. **[SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)**: provides an informal specification for how terms and design patterns defined in the ontology can be applied as a 'closed-world' model for structuring data.
-3. **[SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)**: subsets of the maximal information model that can be customized and extended with domain-specific content to support a particular use case, and implemented in a formal schema language (e.g. JSON schema, ShEx).
-4. **[SEPIO Value Sets](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Value-Sets)**: re-usable collections of terms bound to a particular attribute that can constrain values it can take in a particular Profile.
+3. **[SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)**: customizations of the core ontology and information model that can be extended with domain-specific content to support a particular use case, and implemented in a formal schema language (e.g. JSON schema, ShEx).
+4. **[SEPIO Value Sets](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Value-Sets)**: re-usable collections of terms that can be bound to particular attributes in the information model for a particular Profile.
 
-Rooting a data model in a foundational ontology generates ‘semantically-enhanced’ data, where knowledge encoded in the ontology makes the data better interpretable by humans and machines. Value added includes enhanced search and data exploration, improved integration with external datasets, and support for algorithmic derivation of new knowledge through automated reasoning and semantic analysis approaches. For additional information on the benefits of semantic data, see here (LINK).
+This document describes in detail the individual components of this framework, and the relationships between them.
 
 ## Framework Components 
 
-### 1. The SEPIO Ontology
+### 1. The SEPIO Core Ontology
 
 The [SEPIO Ontology](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/src/ontology/sepio.owl) provides core concepts and relationships to describe how information is interpreted as evidence in the act of making scientific assertion, and how this evidence information was initially generated, retrieved, and curated. While the core model is domain-agnostic, and generally applicable to representing evidence and provenance for any type of assertion, the framework enables extensions to support domain-specific concepts and use cases (LINK). **Figure 1** shows a high-level view of the conceptual model implemented in the SEPIO Ontology. A more detailed description of these classes and relationships can be found [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki). 
 
