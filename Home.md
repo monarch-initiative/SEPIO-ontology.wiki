@@ -22,7 +22,7 @@ More information on the components of the SEPIO Framework can be found [here](ht
 The SEPIO model describes how information is interpreted as evidence in support of an assertion, and how this information is initially generated, accessed, and curated for use as evidence. It is build around a central, repeatable axis that defines the relationship between an **Assertion**, **Evidence Lines**, and **Evidence Items** - which are decorated by additional elements that capture their provenance. (**Figure 1**).
 
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/OntologyCore.png)
-_**Figure 1: Core high-level concepts and relationships in the SEPIO model.** Three informational entities comprise the central axis (blue), and are decorated by entities that describe their provenance (grey). The **"Evidence Item"** term in guillemots (<<>>) indicates that any Information Content Entity contributing to an Evidence Line is **inferred** to be an instance of a SEPIO 'Evidence Item'._
+_**Figure 1: Core high-level concepts and relationships in the SEPIO model.** Three informational entities comprise the central axis (blue). The **"Evidence Item"** term in guillemots (<<>>) indicates that any Information Content Entity contributing to an Evidence Line is **inferred** to be an instance of a SEPIO 'Evidence Item'._
 
 * **Assertions** are evidence-based statements of purported truth, as made by a particular agent on particular occasion.
 * **Evidence Lines** are independent, meaningful arguments relevant to the validity of a target assertion.
