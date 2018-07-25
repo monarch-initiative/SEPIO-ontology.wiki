@@ -1,12 +1,14 @@
 ## Updated Pages
 ### Overview
 1. [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
-2. [The SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework) 
-3. [Use Cases](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases)
-4. [SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Core-Ontology)
-5. [SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)
-6. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)
-7. [SEPIO Value Sets](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Value-Sets)
+2. [Use Cases](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases)
+3. [The SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework) 
+
+### SEPIO Framework Components
+1. [SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Core-Ontology)
+2. [SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)
+3. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)
+4. [SEPIO Value Sets](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Value-Sets)
 
 ### Core Concept Pages
 1. [Core Concept Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Core-Concepts)
