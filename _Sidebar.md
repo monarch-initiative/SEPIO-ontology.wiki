@@ -8,7 +8,7 @@
 6. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)
 7. [SEPIO Value Sets](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Value-Sets)
 
-### SEPIO Core Concepts
+### Core Concepts
 1. [Core Concept Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Core-Concepts)
 2. [Evidence Lines](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Lines)
 
