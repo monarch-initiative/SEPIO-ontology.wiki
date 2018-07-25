@@ -1,4 +1,4 @@
-## Updated Pages/Stubs
+## Updated Pages
 ### Overview
 1. [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
 2. [The SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework) 
