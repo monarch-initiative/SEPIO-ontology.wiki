@@ -4,7 +4,7 @@
 2. [Use Cases](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases)
 3. [The SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework) 
 
-### SEPIO Framework Components
+### Framework Components
 1. [SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Core-Ontology)
 2. [SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)
 3. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)
