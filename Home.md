@@ -26,7 +26,7 @@ The SEPIO model describes how information is interpreted as evidence in support 
 * **Evidence Items** are the individual informational artifacts that are interpreted to build the arguments represented by Evidence Lines. These can be primary data items, statistical calculations derived from primary data, tables or figures depicting these data, statements summarizing the results of a particular study, or other assertions describing prior evidence-based conclusions.  
 
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/OntologyCore.png)
-_**Figure 1: The core high-level concepts and relationships in the SEPIO model.** Three informational entities comprise the central axis (blue), and are decorated by entities that capture their provenance (grey). The **"Evidence Item"** term in guillemots (<< >>) indicates that any Information Content Entity contributing to an Evidence Line is **inferred** to be an instance of a SEPIO Evidence Item._
+_**Figure 1: Core high-level concepts in the SEPIO model.** Three informational entities comprise the central axis (blue), and are decorated by entities that describe their provenance (grey). The **"Evidence Item"** term in guillemots (<<>>) indicates that any Information Content Entity contributing to an Evidence Line is **inferred** to be an instance of a SEPIO 'Evidence Item'._
 
 These central **Assertion**, **Evidence Line,** and **Evidence Item** entities are further described by elements that capture their provenance - who contributed to them, when, and how. 
 
