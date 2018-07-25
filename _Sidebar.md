@@ -12,9 +12,8 @@
 
 ## Obsolete Pages
 ### Overview (obsolete)
-1. [SEPIO Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology)
-2. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
-3. [Concept-Attribute Tables](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables)
+1. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
+2. [Concept-Attribute Tables](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables)
 
 ### Core Concepts (obsolete)
 1. [Information Content Entities](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Information-Content-Entity-(aka-Information))
