@@ -1,4 +1,4 @@
-`DEVELOPER NOTE: SEPIO Wiki Pages are currently being refactored and replaced by updated content, which can be found in the 'Updated Pages' section of the Wiki Table of Contents. Older pages are retained during refactoring process in the 'Obsolete Pages' section, but may contain outdated information. Thanks for your patience!`
+`DEVELOPER NOTE: SEPIO Wiki Pages are currently being refactored and replaced by updated content, which can be found in the 'Updated Pages' section of the Table of Contents to the right. Older pages can be found in the 'Obsolete Pages' section, but may contain outdated information.`
 
 -------
 
