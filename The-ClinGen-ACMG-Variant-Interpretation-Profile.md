@@ -11,7 +11,7 @@ SEPIO provides an ontology-based modeling framework for representing scientific 
 1. **[SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology)**: a computable, 'open-world' model encoded in the OWL description logic language.
 2. **[SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)**: provides an informal specification for how terms and design patterns defined in the ontology can be applied as a 'closed-world' model for structuring data.
 3. **[SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)**: customizations of the core ontology and information model that can be extended with domain-specific content to support a particular use case, and implemented in a formal schema language (e.g. JSON schema, ShEx).
-4. **[SEPIO Value Sets](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Value-Sets)**: re-usable collections of terms that can be bound to particular attributes in the information model for a particular Profile.
+4. **[SEPIO Value Sets](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Value-Sets)**: re-usable collections of terms that can be bound to attributes in a particular Profile to constrain data entry.
 
 Additional information about these components and their interactions can be found [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework).
 
