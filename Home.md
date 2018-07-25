@@ -24,13 +24,13 @@ The SEPIO model describes how information is interpreted as evidence in support 
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/OntologyCore.png)
 _**Figure 1: Core high-level concepts and relationships in the SEPIO model.** Three informational entities comprise the central axis (blue). The **"Evidence Item"** term in guillemots (<<>>) indicates that any Information Content Entity contributing to an Evidence Line is **inferred** to be an instance of a SEPIO 'Evidence Item'._
 
-* **Assertions** are evidence-based statements of purported truth, as made by a particular agent on particular occasion.
-* **Evidence Lines** are independent, meaningful arguments relevant to the validity of a target assertion.
-* **Evidence Items** are the individual informational artifacts that are interpreted to build the arguments represented by Evidence Lines. These can be primary data items, statistical calculations derived from primary data, tables or figures depicting these data, statements summarizing the results of a particular study, or other assertions describing prior evidence-based conclusions.  
+* **Assertions** are evidence-based statements of purported truth, as made by a particular agent on particular occasion _(e.g. Counsyl Genetics' 2015 assertion that the BRCA2:c.8023A>G variant is pathogenic for a Breast Cancer)_.
+* **Evidence Lines** are independent, meaningful arguments relevant to the validity of a target assertion _(e.g. the argument made for the BRCA2:c.8023A>G variant's pathogenicity by its absence in healthy populations)_. 
+* **Evidence Items** are the individual informational artifacts that are interpreted to build the arguments represented by Evidence Lines _(e.g. the raw count and calculated population frequency data items about the BRCA2:c.8023A>G variant)_.  Evidence Items can be primary data, statistical calculations derived from primary data, tables or figures depicting these data, statements summarizing the results of a particular study, or other assertions describing prior evidence-based conclusions.  
 
 These central **Assertion**, **Evidence Line,** and **Evidence Item** entities are further described by elements that capture their provenance - who contributed to them, when, and how. 
 
-* **Activities** include the reasoning and evaluation tasks involved in making an assertion, or the research processes that generate data used as evidence (e.g.performing experiments, analyzing, curating, and managing data).
+* **Activities** include the reasoning and evaluation tasks involved in making an assertion, or the research processes that generate data used as evidence (e.g. performing experiments, analyzing, curating, and managing data).
 * **Agents** are the persons, organizations, or computational tools that conceive of and perform these Activities.
 * **Methods** are directive specifications that guide Agents in the execution of such Activities.
 * **Documents** are physical or digital artifacts made to capture and share information, including narrative publications and reports, or structured records in a database.
