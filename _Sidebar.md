@@ -11,9 +11,7 @@
 10. [Use Cases](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases)
 
 ## Obsolete Pages
-### Overview (obsolete)
-1. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
-2. [Concept-Attribute Tables](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables)
+
 
 ### Core Concepts (obsolete)
 1. [Information Content Entities](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Information-Content-Entity-(aka-Information))
@@ -25,6 +23,7 @@
 7. [Contribution](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Contribution)
 8. [Statements](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Statements)
 9. [Proposition](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Proposition)
+10: [Concept-Attribute Tables](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Concept-Attribute-Tables)
 
 ### Data Examples (obsolete)
 1. [ZFIN G2P Association](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ZFIN-G2P-Association)
