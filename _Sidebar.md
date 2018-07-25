@@ -1,4 +1,16 @@
-### Overview
+## Updated Pages
+1. [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
+2. [The SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework) 
+3. [SEPIO Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology)
+4. [SEPIO Core Concepts](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Core-Concepts)
+5. [SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)
+6. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)
+7. [SEPIO Value Sets](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Value-Sets)
+8. [The ClinGen-ACMG Variant Interpretation Profile'](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
+9. [Evidence Lines](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Lines)
+10. [Use Cases](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases)
+
+## Obsolete Pages
 1. [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
 2. [SEPIO Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology)
 3. [FAQ](https://github.com/monarch-initiative/SEPIO-ontology/wiki/FAQ)
@@ -15,7 +27,7 @@
 8. [Statements](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Statements)
 9. [Proposition](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Proposition)
 
-### Real Data Examples
+### Data Examples
 1. [ZFIN G2P Association](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ZFIN-G2P-Association)
 2. [IMPC G2P Association](https://github.com/monarch-initiative/SEPIO-ontology/wiki/IMPC-G2P-Association)
 3. [CIViC Variant Interpretation](https://github.com/monarch-initiative/SEPIO-ontology/wiki/CIViC-Variant-Interpretation)
@@ -23,14 +35,4 @@
 5. [ClinGen Variant Interpretation](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation)
 6. [Panepinto et al. Publication](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Panepinto-et-al.-Publication)
 
-### Updated Pages
-1. [Home](https://github.com/monarch-initiative/SEPIO-ontology/wiki) 
-2. [The SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework) 
-3. [SEPIO Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology)
-4. [SEPIO Core Concepts](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Core-Concepts)
-5. [SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)
-6. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)
-7. [SEPIO Value Sets](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Value-Sets)
-8. [The ClinGen-ACMG Variant Interpretation Profile'](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
-9. [Evidence Lines](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Lines)
-10. [Use Cases](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases)
+
