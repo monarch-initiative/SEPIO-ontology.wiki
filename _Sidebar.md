@@ -18,8 +18,8 @@
 3. [ClinGen-ACMG Variant Interpretation](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation-Example)
 
 ### Profile Implementations
-1. [The ClinGen-ACMG Profile](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
-2. [The ClinGen-ACMG Profile](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Profile)
+1. [ClinGen-ACMG Profile](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
+2. [GO Annotation Profile](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Profile)
 
 ## Obsolete Pages
 
