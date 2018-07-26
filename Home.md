@@ -30,9 +30,9 @@ _**Figure 1: Core high-level concepts and relationships in the SEPIO model.** Th
 
 These central **Assertion**, **Evidence Line,** and **Evidence Item** entities are further described by elements that capture their provenance - who contributed to them, when, and how. 
 
-* **Activities** include the reasoning and evaluation tasks involved in making an assertion, or the research processes that generate data used as evidence (e.g. performing experiments, analyzing, curating, and managing data).
-* **Agents** are the persons, organizations, or computational tools that conceive of and perform these Activities.
-* **Methods** are directive specifications that guide Agents in the execution of such Activities.
+* **Agents** are the persons, organizations, or computational tools that conceive of and create Assertions, Evidence Lines, and information used as Evidence Items.
+* **Methods** are directive specifications that guide Agents in the creation of these artifacts.
+* **Activities** include the research and curation processes that generate data, and the reasoning and evaluation tasks that apply it as evidence to make an Assertion.
 * **Documents** are physical or digital artifacts made to capture and share information, including narrative publications and reports, or structured records in a database.
 
 Collectively these entities and relationships can be used to build models that describe the reasoning tasks performed by agents evaluating evidence to make an assertion, the curation tasks involved in accessing and preparing data for use as evidence, and the experimental processes that generated the data in the first place. 
