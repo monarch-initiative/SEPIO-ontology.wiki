@@ -19,6 +19,13 @@ SEPIO Profiles can be re-used by different communities or applications that wish
 
 ---------------------------------
 
+## Text to Expand/Integrate
+
 ### Shortcut relation text:
 
 In addition to this potential for *expansion*, 'shortcut relations' provided by SEPIO enable *contraction* of the model to support simpler structures in cases there minimal evidence and provenance metadata is provided. These relations can 'bybpass' intervening nodes to directly link objects that are connected by more than one relationship in a fully normalized model - allowing for more concise modeling that captures only the information pertinent for a given application. The [GO Annotation](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example) example referenced above applies several shortcut relations, and also exemplifies both horizontal expansion and vertical expansion - as its core Assertion is supported by multiple Evidence Lines, and `EvidenceLine004` is a prior assertion with its own Evidence Lines and Items.
+
+### Profile Overview
+**SEPIO Profiles** build on the inherent capacity of the core model to support flexible evidence structures, by providing mechanisms for domain-specific complexity to be built into the model. Here, developers can define a profile that includes only the elements of the maximal information model relevant for their application, extend these elements with domain-specific specializations of core SEPIO concepts, and define custom value sets to bind to 'codeable' attributes in the model. SEPIO provides standard mechanisms for implementing and documenting domain-specific customizations to encourage re-use of profiles with in a domain, and facilitate maximal interoperability between them. In this way, profile implementations can define simple or sophisticated models match the nuance and complexity in their data, and leverage existing standards used in their domain.
+
+The ClinGen-ACMG Profile described [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile) provides an example that extends SEPIO to support modeling in the domain of ACMG-guided Variant Pathogenicity Interpretations. Further information about how to create SEPIO Profiles can be found [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles).
