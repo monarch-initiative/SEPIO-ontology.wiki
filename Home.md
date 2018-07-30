@@ -1,4 +1,4 @@
-`DEVELOPER NOTE: Wiki pages are currently being refactored and replaced by updated content. New pages under development are  in the 'Updated Pages' section of the ToC to the right. Older pages are under 'Obsolete Pages', and may contain outdated information.`
+`DEVELOPER NOTE: Wiki pages are currently being refactored and replaced by updated content. New pages under development are  in the 'Updated Pages' section of the Table of Contents to the right. Older pages are under 'Obsolete Pages', and may contain outdated information.`
 
 -------
 
