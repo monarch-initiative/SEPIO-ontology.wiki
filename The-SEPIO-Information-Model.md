@@ -1,6 +1,4 @@
-### To Do
-- add more detailed description (extending text below copied from in SEPIO Framework page)
-- update and add more diagrams (hierarchical model and associative model)
+**To Do:** Content below is minimal text copied from the 'SEPIO Framework' page - expand here with additional info, including updated text and more diagrams (e.g. hierarchical model and associative model)
 
 ------------------
 
