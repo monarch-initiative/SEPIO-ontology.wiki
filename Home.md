@@ -47,7 +47,7 @@ _**Figure 2: UML diagram of the maximal SEPIO Information model**. Boxes represe
 
 Collectively, the concepts and relationships defined in the SEPIO model can be applied to represent the reasoning tasks performed by agents evaluating evidence to make an assertion, the curation tasks involved in accessing and preparing data for use as evidence, and the experimental processes that generated the data in the first place. The features of the SEPIO Model and Framework outlined above support **incremental expressivity**, where simple or complex data structures can be built to capture the level of detail desired for a particular dataset or application. This flexibility is supported both by inherent features of the core SEPIO Model, and extension mechanisms used to create SEPIO Profiles, and is critical to facilitate utility and adoption of the model across diverse domains and communities of practice.  
 
-# Links
+## Links
 As noted above, the best way to appreciate these features in action is to explore the data examples provided in this Wiki, starting with the [GO Annotation example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example), and moving on to examples in other domains. Deeper dives into the following topics can be found on Wiki pages dedicated to each:
 - [SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework)
 - [SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Core-Ontology)
