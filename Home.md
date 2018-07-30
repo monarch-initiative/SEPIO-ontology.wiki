@@ -18,6 +18,8 @@ Rooting of SEPIO data models in ontologies enables generation of ‘semantically
   
 To gain a deeper understanding of the features and utility of SEPIO Modeling Framework, begin with the high-level overview and orientation provided by text and figures below. We then recommend exploring the data examples provided in this Wiki, starting with this [GO Annotation example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example), and a review of pages presenting deeper dives into specific topics and components of the framework. A list of links to important pages is provided below.
 
+-----------
+
 ## The SEPIO Core Ontology 
 The SEPIO model describes how information is interpreted as evidence in support of an assertion, and how this information is initially generated, accessed, and curated for use as evidence. It is built around a central, repeatable axis that defines the relationship between an **Assertion**, **Evidence Lines**, and **Evidence Items** - which are decorated by additional elements that capture their provenance. (**Figure 1**).
 
