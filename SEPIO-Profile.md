@@ -1,4 +1,6 @@
-**To Do:** Content below is minimal text copied from the 'SEPIO Framework' page - expand here with additional info, including guidelines/instructions for implementing Profiles.
+**To Do:** Content below is minimal text copied from the 'SEPIO Framework' page - expand here with additional info including:
+- deeper discussion of potential for incremental expressivity to match detail of data / use cases for a particular application (horizontal and vertical expansion., shortcut relations, domain-specific extensions/specializations)
+- guidelines/instructions for implementing Profiles
 
 -------
 
