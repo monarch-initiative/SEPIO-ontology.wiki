@@ -1,6 +1,6 @@
 ## Using the Wiki
 
-Welcome to the SEPIO Wiki! To begin exploring the features and utility of SEPIO Modeling Framework, read the high-level overview and orientation provided below. We then recommend exploring the data examples provided in the Wiki, starting with the GO Annotation example [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example). Users are also encouraged to review pages that present deeper dives into specific topics and components of the framework. All Wiki pages are linked in the Table of Contents to the right, and recommended path for exploring these is provided at the bottom of this document.
+The SEPIO Wiki documents the features and utility of SEPIO Modeling Framework. Begin by reading the high-level overview provided below, then explore some data examples starting with the GO Annotation example[here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example). Additional Wiki pages linked in the Table of Contents to the right present deeper dives into specific topics and components of the framework. A recommended path for starting to explorie these pages is provided at the bottom of this document.
 
 **DEVELOPER NOTE**: The Wiki pages are currently being refactored and replaced by updated content. New pages under development are  in the 'Updated Pages' section of the Table of Contents. Older pages are under 'Obsolete Pages', and may contain outdated information.
 
