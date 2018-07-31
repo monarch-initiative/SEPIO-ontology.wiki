@@ -50,16 +50,16 @@ Collectively, the concepts and relationships defined in the SEPIO model can be a
 ## Links
 As noted above, the best way to appreciate these features in action is to explore the data examples provided in this Wiki, starting with the [GO Annotation example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example), and moving on to examples in other domains. Deeper dives into the following topics can be found on Wiki pages dedicated to each. We recommend starting with those below:
 1. [SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework)
-2. [SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Core-Ontology)
-3. [SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)
-4. [SEPIO Core Concept Pages](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Core-Concepts)
-5. [SEPIO Evidence Lines](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Lines)
-6. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)
-7. [ClinGen-ACMG SEPIO Profile](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
-- [SEPIO Use Cases](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases)
-- [SEPIO GO Annotation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example)
-- [SEPIO ClinGen-ACMG Variant Interpretation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation-Example)
-- [SEPIO CIViC Somatic Variant Interpretation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/CIViC-Variant-Interpretation-Example)
+2. [SEPIO Use Cases](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases)
+3. [SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Core-Ontology)
+4. [SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)
+5. [SEPIO Core Concept Pages](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Core-Concepts)
+6. [SEPIO Evidence Lines](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Lines)
+7. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)
+8. [ClinGen-ACMG SEPIO Profile](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
+9. [SEPIO GO Annotation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example)
+10.[SEPIO ClinGen-ACMG Variant Interpretation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation-Example)
+11. [SEPIO CIViC Somatic Variant Interpretation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/CIViC-Variant-Interpretation-Example)
 
 
 
