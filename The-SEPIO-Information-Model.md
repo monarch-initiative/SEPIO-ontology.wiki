@@ -1,4 +1,8 @@
-**To Do:** Content below is minimal text copied from the 'SEPIO Framework' page - expand here with additional info, including updated text and more diagrams (e.g. hierarchical model and associative model)
+**To Do:** Content below is minimal text copied from the 'SEPIO Framework' page - expand here with additional info: 
+- updated text and more diagrams (e.g. hierarchical model and associative model)
+- description of shortcut relations and how they 'expand.
+- sub-properties of starred attributes.
+- description of Qualified Contribution alternative approach (along with modified Info Model Diagram.
 
 ------------------
 
