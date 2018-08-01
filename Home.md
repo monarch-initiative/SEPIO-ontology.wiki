@@ -45,20 +45,20 @@ Each concept defined in the core SEPIO model above can be characterized in detai
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/InfoModel.png)
 _**Figure 2: UML Diagram of the Mmaximal SEPIO Information Model**. Boxes represent data model types, holding attributes SEPIO can describe for each. Edges in the diagram represent key relationships between core data types. Attributes in orange are 'shortcut relations' that can be used to directly link objects connected by more than one relationship in a fully normalized model. Attributes with asterisks (*) are those for which sub-properties are defined in the ontology allowing more precise relationships to be captured. See [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model) more detailed view and discussion of the Information model._
 
-Collectively, the concepts and relationships defined in the SEPIO model can be applied to represent the reasoning tasks performed by agents evaluating evidence to make an assertion, the curation tasks involved in accessing and preparing data for use as evidence, and the experimental processes that generated the data in the first place. The features of the SEPIO Model and Framework outlined above support _**incremental expressivity**_, where simple or complex data structures can be built to capture the level of detail desired for a particular dataset or application. This flexibility is supported both by inherent features of the core SEPIO Model, and extension mechanisms used to create SEPIO Profiles, and is critical to facilitate utility and adoption of the model across diverse domains and communities of practice.  
+Collectively, the concepts and relationships defined in the SEPIO model can be applied to represent the reasoning tasks performed by agents evaluating evidence to make an assertion, the curation tasks involved in accessing and preparing data for use as evidence, and the experimental processes that generated the data in the first place. The features of the SEPIO Model and Framework outlined above support _incremental expressivity_, where simple or complex data structures can be built to capture the level of detail desired for a particular dataset or application. This flexibility is supported both by inherent features of the core SEPIO Model, and extension mechanisms used to create SEPIO Profiles, and is critical to facilitate utility and adoption of the model across diverse domains and communities of practice.  
 
 ## Links
 As noted above, the best way to appreciate these features in action is to explore the data examples provided in this Wiki, starting with the [GO Annotation example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example), and moving on to examples in other domains. Deeper dives into the following topics can be found on Wiki pages dedicated to each. We recommend starting with those below:
-1. [SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework)
-2. [SEPIO Use Cases](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases)
-3. [SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Core-Ontology)
-4. [SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)
-5. [SEPIO Core Concept Pages](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Core-Concepts)
-6. [SEPIO Evidence Lines](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Lines)
-7. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)
-8. [ClinGen-ACMG SEPIO Profile](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
-9. [SEPIO GO Annotation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example)
-10.[SEPIO ClinGen-ACMG Variant Interpretation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation-Example)
+1. [SEPIO GO Annotation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example) (TO DO)
+2. [SEPIO Framework](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Framework)
+3. [SEPIO Use Cases](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Use-Cases) (TO DO)
+4. [SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Core-Ontology)
+5. [SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)
+6. [SEPIO Core Concept Pages](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Core-Concepts) (TO DO)
+7. [SEPIO Evidence Lines](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Lines) (TO DO)
+8. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles) (TO DO)
+9. [ClinGen-ACMG SEPIO Profile](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
+10.[SEPIO ClinGen-ACMG Variant Interpretation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation-Example) (TO DO)
 11. [SEPIO CIViC Somatic Variant Interpretation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/CIViC-Variant-Interpretation-Example)
 
 
