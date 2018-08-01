@@ -58,7 +58,7 @@ As noted above, the best way to appreciate these features in action is to explor
 7. [SEPIO Evidence Lines](https://github.com/monarch-initiative/SEPIO-ontology/wiki/Evidence-Lines) (TO DO)
 8. [SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles) (TO DO)
 9. [ClinGen-ACMG SEPIO Profile](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-ClinGen-ACMG-Variant-Interpretation-Profile)
-10.[SEPIO ClinGen-ACMG Variant Interpretation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation-Example) (TO DO)
+10. [SEPIO ClinGen-ACMG Variant Interpretation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/ClinGen-ACMG-Variant-Interpretation-Example) (TO DO)
 11. [SEPIO CIViC Somatic Variant Interpretation Example](https://github.com/monarch-initiative/SEPIO-ontology/wiki/CIViC-Variant-Interpretation-Example)
 
 
