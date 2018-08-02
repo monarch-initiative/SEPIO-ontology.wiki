@@ -4,7 +4,7 @@ The **Scientific Evidence and Provenance Information Ontology** (**SEPIO**) was 
 
 1. **[SEPIO Core Ontology](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Ontology)**: defines the core, domain-agnostic model using the 'open world' OWL description logic language.
 2. **[SEPIO Information Model](https://github.com/monarch-initiative/SEPIO-ontology/wiki/The-SEPIO-Information-Model)**: provides a UML-like view of the ontology with the constraints of a 'closed world' data model, specifying how terms and design patterns defined in SEPIO may be used to structure data.
-3. **[SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)**: application specific data models refine the maximal information model, and can extended it with domain-specific content to support custom schema for a particular use case.
+3. **[SEPIO Profiles](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Profiles)**: application specific data models that refine the maximal information model, and can extended it with domain-specific content to support custom schema for a particular use case.
 4. **[SEPIO Value Sets](https://github.com/monarch-initiative/SEPIO-ontology/wiki/SEPIO-Value-Sets)**: re-usable collections of terms that can be bound to attributes in a particular Profile to constrain data entry.
 
 This document describes in detail the individual components of this framework, and the relationships between them.
