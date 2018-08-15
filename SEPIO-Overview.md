@@ -1,9 +1,3 @@
-## Using the Wiki
-
-The SEPIO Wiki documents the features and utility of **SEPIO Modeling Framework**. Begin by reading the high-level overview provided below, then explore some data examples starting with the GO Annotation scenario [here](https://github.com/monarch-initiative/SEPIO-ontology/wiki/GO-Annotation-Example). Additional Wiki pages linked in the Table of Contents to the right present deeper dives into specific topics and components of the framework. A recommended path for starting to explore these pages is provided at the bottom of this document.
-
-**DEVELOPER NOTE**: The Wiki pages are currently being refactored and replaced by updated content. New pages under development are  in the 'Updated Pages' section of the Table of Contents. Older pages are under 'Obsolete Pages', and may contain outdated information.
-
 ## Background
 **Scientific assertions** are statements made by a particular agent on a particular occasion, based on the evaluation of evidence for and against the proposition it puts forth as true. Across scientific domains, assertions are generated in a variety of ways and called by a variety of names, including "**annotations**" (e.g. Gene Ontology annotations [[1]](http://amigo.geneontology.org/amigo/search/annotation?q=vegfa) stating that a gene has a particular function), "**associations**" (e.g. genotype-to-phenotype (G2P) associations [[2]](http://www.phenoscanner.medschl.cam.ac.uk/phenoscanner) stating that a genotype causes a particular phenotype), and "**interpretations**" (e.g. clinical variant interpretations [[3]](https://civicdb.org/home) stating that a genetic variant predicts a particular clinical outcome). What these all have in common as scientific assertions is that they *draw conclusions* about the world that are based on the *interpretation of information as evidence*.
 
