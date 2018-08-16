@@ -1,4 +1,4 @@
-The diagram below shows the SEPIO RDF representation of evidence and provenance information for [this Variant interpretation record](http://datamodel.clinicalgenome.org/interpretation/master/tech/details/details.html#VarInterp045) from the ClinGen Variant Curation dataset. 
+The diagram below shows the SEPIO RDF representation of evidence and provenance information for [this Variant interpretation record](http://dataexchange.clinicalgenome.org/interpretation/entities/details/details.html#CGEX:VarInterp045) from the ClinGen Variant Curation dataset. 
   
   
 
