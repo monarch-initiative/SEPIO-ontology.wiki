@@ -83,5 +83,6 @@ Once a profile is informally specified, it can be implemented as a formal schema
 ![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/ClinGen-ACMG-Example-Data.png)
 _**Figure 6: An example Variant Interpretation record from the ClinGen database modeled according to the ClinGen-ACMG Profile**. The diagram is annotated to highlight how the central axis is repeated to result in a two-level structure._
 
-TO DO - add text describing this VarInter045 example ClinGen VI record
+TO DO - add text describing this VarInter045 example ClinGen VI record.  
+  
 The JSON for this example record, as published by ClinGen, can be found [here](http://dataexchange.clinicalgenome.org/interpretation/entities/details/details.html#CGEX:VarInterp045). The JSON-LD context file that maps types and attributes names used in this JSON data to SEPIO classes and properties can be found [here](http://dataexchange.clinicalgenome.org/interpretation/json/context). 
