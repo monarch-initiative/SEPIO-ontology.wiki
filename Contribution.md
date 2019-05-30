@@ -1,15 +1,15 @@
-![](https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/SEPIO_Contributions.png)
+<img src="https://github.com/monarch-initiative/SEPIO-ontology/blob/master/docs/New%20Wiki%20Images/SEPIO_Contributions.png" width="624">
 
 **Definition:** The actions taken by a particular Agent in the creation, modification, assessment, or deprecation of an artifact.
   
 **Supertypes:** `Activity`
 
-**Description**: 
+**Description:** 
 The 'Qualified Contribution' model uses separate Contribution instances to organize information about the specific contributions a given Agent made to an artifact, including when, where, how, and on whose behalf they were performed. The scope of a given 'contribution' instance includes only the actions of a single agent in contributing to a particular artifact - which may be performed in one continuous effort, or multiple discrete sessions of work.  This agent can be a single individual, or an organization of multiple individuals acting together to make the contribution. 
 
-## Attributes
+## Information Model
 
-| Property | Value Type| Cardinality | Description |
+| Attribute | Value | Cardinality | Description |
 |------|---------|---------|---------------------|
 | _has_agent_ | Agent | 1..1 | The Agent making the Contribution. |
 | _activity_date_ | xsd:dateTime | 1..1 | The date the Contribution was made. |
