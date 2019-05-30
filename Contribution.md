@@ -14,9 +14,9 @@ The 'Qualified Contribution' model shown above uses instances of the Contributio
 | _has_agent_ | Agent | 1..1 | The Agent making the Contribution. |
 | _activity_date_ | xsd:dateTime | 1..1 | The date the Contribution was made. |
 | _activity_location_ | string | 1..m | A description of the location or locations where the contribution was made |
-| _realizes_  | Agent Role | 1..m | A role indicating a specific type of contribution made by the agent (e.g. Creator, Validator, Curator). | 
+| _realizes_  | Agent Role | 1..m | A role indicating a specific type of contribution made by the agent (e.g. 'creator', 'validator', 'curator'). | 
 | _is_specified_by_ | Method | 0..m | A Method that describes how all or part of the contribution was performed |
-| _agent_for_ | Agent | 0..m | A separate Agent, typically an organization, on whose behalf an Agent makes a Contribution. |
+| _agent_for_ | Agent | 0..m | A separate Agent, typically an Organization, on whose behalf an Agent makes a Contribution. |
 
 
 ## Implementation Guidance 
