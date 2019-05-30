@@ -5,7 +5,7 @@
 **Supertypes:** `Activity`
 
 **Description:** 
-The 'Qualified Contribution' model uses separate Contribution instances to organize information about the specific contributions a given Agent made to an artifact, including when, where, how, and on whose behalf they were performed. The scope of a given 'contribution' instance includes only the actions of a single agent in contributing to a particular artifact - which may be performed in one continuous effort, or multiple discrete sessions of work.  This agent can be a single individual, or an organization of multiple individuals acting together to make the contribution. 
+The 'Qualified Contribution' model shown above uses instances of the Contribution class to organize information about the way an Agent contributed to an artifact - including when, where, how, and on whose behalf contributions were made. The scope of a Contribution instance includes only the actions of a single agent in contributing to a particular artifact - which may be performed in one continuous effort, or multiple discrete sessions of work.  The contributing agent can be a single individual, or an organization of multiple individuals acting together. 
 
 ## Information Model
 
